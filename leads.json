@@ -51,8 +51,15 @@
             "source": "rijnmond.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Politiewagen botst op voetganger, slachtoffer naar ziekenhuis | Man met brandbare vloeistof ...",
+                    "source": "rijnmond.nl",
+                    "link": "https://www.rijnmond.nl/nieuws/2289301/politiewagen-botst-op-voetganger-slachtoffer-naar-ziekenhuis-man-met-brandbare-vloeistof-aangehouden-in-rotterdam",
+                    "publishedDate": "28/11/2026 17:52"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -213,6 +220,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Fietser geschept bij oversteken en ernstig gewond afgevoerd naar ziekenhuis - Cedar News",
+            "link": "https://cedarnews.net/nederlands/1207414/fietser-geschept-oversteken-ernstig-gewond-afgevoerd-ziekenhuis/",
+            "publishedDate": "28/11/2026 17:28",
+            "source": "112nederland.nl, cedarnews.net",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Fietser geschept bij oversteken en ernstig gewond afgevoerd naar ziekenhuis",
+                    "source": "112nederland.nl",
+                    "link": "https://112nederland.nl/2026/11/28/video/fietser-geschept-bij-oversteken-en-ernstig-gewond-afgevoerd-naar-ziekenhuis/",
+                    "publishedDate": "28/11/2026 16:53"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "In Afghanistan mogen vrouwen in ziekenhuizen niet langer eigen naam dragen, maar zijn ...",
             "link": "https://www.dekrantenkoppen.be/detail/4012903/in-afghanistan-mogen-vrouwen-in-ziekenhuizen-niet-langer-eigen-naam-dragen-maar-zijn-ze-allemaal-bibi.html",
             "publishedDate": "28/11/2026 17:26",
@@ -268,17 +293,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Fietser geschept bij oversteken en ernstig gewond afgevoerd naar ziekenhuis",
-            "link": "https://112nederland.nl/2026/11/28/video/fietser-geschept-bij-oversteken-en-ernstig-gewond-afgevoerd-naar-ziekenhuis/",
-            "publishedDate": "28/11/2026 16:53",
-            "source": "112nederland.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nederlander Willem S. (58) die in Indonesi\u00eb levenslang kon krijgen, overlijdt kort voor uitspraak",
             "link": "https://www.telegraaf.nl/binnenland/nederlander-willem-s.-58-die-in-indonesie-levenslang-kon-krijgen-overlijdt-kort-voor-uitspraak-ineens-zuurstoftekort/165219759.html",
             "publishedDate": "28/11/2026 16:44",
@@ -327,17 +341,6 @@
                     "publishedDate": "28/11/2026 07:07"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Fietser met spoed naar ziekenhuis na ongeluk met auto aan Westerblokker in Blokker | Rodi",
-            "link": "https://www.rodi.nl/hoorn/112-nieuws/513897/fietser-met-spoed-naar-ziekenhuis-na-ongeluk-met-auto-aan-westerblokker-in-blokker",
-            "publishedDate": "28/11/2026 16:15",
-            "source": "rodi.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -443,10 +446,10 @@
             "title": "Zorgpersoneel ggz Venray legt een uur het werk neer: 'De eerste actie, maar zeker niet de laatste'",
             "link": "https://www.l1nieuws.nl/nieuws/3279541/zorgpersoneel-ggz-venray-legt-een-uur-het-werk-neer-de-eerste-actie-maar-zeker-niet-de-laatste",
             "publishedDate": "28/11/2026 14:44",
-            "source": "l1nieuws.nl, lad.nl, limburger.nl, nu91.nl",
+            "source": "l1nieuws.nl, limburger.nl, nu91.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Cao-onderhandelingen in de ggz lopen vast: medewerkers Vincent van Gogh in ... - De Limburger",
@@ -459,12 +462,6 @@
                     "source": "nu91.nl",
                     "link": "https://nu91.nl/nieuws/774-zorgprofessionals-ggz-vincent-van-gogh-leggen-dinsdag-het-werk-neer",
                     "publishedDate": "27/11/2026 09:36"
-                },
-                {
-                    "title": "Donderdag 10 december actiedag voor betere Cao GGZ",
-                    "source": "lad.nl",
-                    "link": "https://www.lad.nl/donderdag-10-december-actiedag-voor-betere-cao-ggz-2/",
-                    "publishedDate": "26/11/2026 16:03"
                 }
             ],
             "belangrijkheid": 1
@@ -879,8 +876,14 @@
             "source": "open.overheid.nl, tweedekamer.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
+                    "publishedDate": "27/11/2026 17:18"
+                },
                 {
                     "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
                     "source": "open.overheid.nl",
@@ -932,16 +935,9 @@
             "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Apothekers machteloos door voortdurende medicijngeweld | Nieuws - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/apothekers-machteloos-door-voortdurende-medicijngeweld-90250947",
-                    "publishedDate": "27/11/2026 22:14"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Zorgorganisatie met ruim 15.000 cli\u00ebnten gehackt, mogelijk zijn ook medische dossiers gestolen",
@@ -977,6 +973,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Apothekers machteloos door voortdurende medicijngeweld | Nieuws - Head Topics",
+            "link": "https://nl.headtopics.com/news/apothekers-machteloos-door-voortdurende-medicijngeweld-90250947",
+            "publishedDate": "27/11/2026 22:14",
+            "source": "nl.headtopics.com",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Toegang tot zorg moet de prioriteit blijven - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/dossier/EAKbe2648S48_00",
             "publishedDate": "27/11/2026 22:12",
@@ -994,17 +1001,6 @@
             "source": "hartstichting.nl",
             "category": "Overig",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Jason (1998-2026) hoopte op meer erkenning voor andere jongeren - YouTube",
-            "link": "https://www.youtube.com/watch?v=Y4SeIu-4Xl4",
-            "publishedDate": "27/11/2026 20:45",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1072,17 +1068,6 @@
                     "publishedDate": "27/11/2026 17:28"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
-            "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-            "publishedDate": "27/11/2026 17:18",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1154,7 +1139,7 @@
                     "publishedDate": "27/11/2026 16:07"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Klacht over werkwijze Valys",
@@ -1225,6 +1210,24 @@
                 }
             ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Donderdag 10 december actiedag voor betere Cao GGZ",
+            "link": "https://www.lad.nl/donderdag-10-december-actiedag-voor-betere-cao-ggz-2/",
+            "publishedDate": "26/11/2026 16:03",
+            "source": "cnv.nl, lad.nl",
+            "category": "Vakbonden",
+            "feed_label": "LAD (vakbond)",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[CNV] Landelijke actiedag GGZ: 10 december 2026",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/landelijke-actiedag-ggz-10-december-2026/",
+                    "publishedDate": "24/11/2026 07:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Paul Blokhuis benoemd tot nieuwe bestuursvoorzitter Vereniging Gehandicaptenzorg Nederland",
@@ -1542,17 +1545,6 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Landelijke actiedag GGZ: 10 december 2026",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/landelijke-actiedag-ggz-10-december-2026/",
-            "publishedDate": "24/11/2026 07:00",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[Artikel] Reablement wint terrein, maar de praktijk vraagt om meer",
