@@ -1,6 +1,28 @@
 {
     "artikelen": [
         {
+            "title": "Joke (80) belandt in het ziekenhuis door puddingpoep van muskuseenden - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/joke-verhart-80-belandt-in-het-ziekenhuis-door-puddingpoep-van-muskuseenden.-het-loopt-de-spuigaten-uit/164862402.html",
+            "publishedDate": "28/11/2026 23:18",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Brandweer schaalt op naar middelbrand bij brand in ziekenhuis | 112 Nieuws Nederland",
+            "link": "https://112nieuws.net/2026/11/28/brandweer-schaalt-op-naar-middelbrand-bij-brand-in-ziekenhuis/",
+            "publishedDate": "28/11/2026 23:06",
+            "source": "112nieuws.net",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Cybercriminelen stelen mogelijk persoonsgegevens bij zorggroep, zo herken jij een oplichter - AD",
             "link": "https://www.ad.nl/epe/cybercriminelen-stelen-mogelijk-persoonsgegevens-bij-zorggroep-zo-herken-jij-een-oplichter~ada32e21/",
             "publishedDate": "28/11/2026 22:56",
@@ -315,34 +337,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Nederlander Willem S. (58) die in Indonesi\u00eb levenslang kon krijgen, overlijdt kort voor uitspraak",
-            "link": "https://www.telegraaf.nl/binnenland/nederlander-willem-s.-58-die-in-indonesie-levenslang-kon-krijgen-overlijdt-kort-voor-uitspraak-ineens-zuurstoftekort/165219759.html",
-            "publishedDate": "28/11/2026 16:44",
-            "source": "telegraaf.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Buitenhof 29 november 2026: Wilma Borgman, Mirjam Sterk, Jeroen Dijsselbloem, Nicolaas Veul",
             "link": "https://www.vpro.nl/buitenhof/artikelen/buitenhof-29-november-2026",
             "publishedDate": "28/11/2026 16:33",
             "source": "vpro.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Buiten het ziekenhuis was Gommers geliefd, maar op zijn ic ging het mis - Destentor",
-            "link": "https://www.destentor.nl/politiek/buiten-het-ziekenhuis-was-gommers-geliefd-maar-op-zijn-ic-ging-het-mis-hij-moest-al-vaak-sorry-zeggen~adc4db564/",
-            "publishedDate": "28/11/2026 16:29",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -396,7 +396,7 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Compliment van provincie over raming jeugdzorg - Ridderkerks Dagblad",
@@ -468,12 +468,25 @@
             "title": "Zorgpersoneel ggz Venray legt een uur het werk neer: 'De eerste actie, maar zeker niet de laatste'",
             "link": "https://www.l1nieuws.nl/nieuws/3279541/zorgpersoneel-ggz-venray-legt-een-uur-het-werk-neer-de-eerste-actie-maar-zeker-niet-de-laatste",
             "publishedDate": "28/11/2026 14:44",
-            "source": "l1nieuws.nl",
+            "source": "l1nieuws.nl, limburger.nl, nu91.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Cao-onderhandelingen in de ggz lopen vast: medewerkers Vincent van Gogh in ... - De Limburger",
+                    "source": "limburger.nl",
+                    "link": "https://www.limburger.nl/regio/venray/cao-onderhandelingen-in-de-ggz-lopen-vast-medewerkers-vincent-van-gogh-in-venray-leggen-dinsdag-kortstondig-werk-neer/165243275.html",
+                    "publishedDate": "28/11/2026 13:55"
+                },
+                {
+                    "title": "[NU'91] Zorgprofessionals ggz Vincent van Gogh leggen dinsdag het werk neer",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/774-zorgprofessionals-ggz-vincent-van-gogh-leggen-dinsdag-het-werk-neer",
+                    "publishedDate": "27/11/2026 09:36"
+                }
+            ],
+            "belangrijkheid": 0
         },
         {
             "title": "Het advies van onze psycholoog: 'Informeer je vooraf goed over de prijs van therapie'",
@@ -529,24 +542,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Cao-onderhandelingen in de ggz lopen vast: medewerkers Vincent van Gogh in ... - De Limburger",
-            "link": "https://www.limburger.nl/regio/venray/cao-onderhandelingen-in-de-ggz-lopen-vast-medewerkers-vincent-van-gogh-in-venray-leggen-dinsdag-kortstondig-werk-neer/165243275.html",
-            "publishedDate": "28/11/2026 13:55",
-            "source": "limburger.nl, nu91.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[NU'91] Zorgprofessionals ggz Vincent van Gogh leggen dinsdag het werk neer",
-                    "source": "nu91.nl",
-                    "link": "https://nu91.nl/nieuws/774-zorgprofessionals-ggz-vincent-van-gogh-leggen-dinsdag-het-werk-neer",
-                    "publishedDate": "27/11/2026 09:36"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Zeeuwse bevolking blijft de komende jaren fors groeien, aantal 80-plussers verdubbelt bijna",
@@ -892,8 +887,14 @@
             "source": "open.overheid.nl, tweedekamer.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
+                    "publishedDate": "27/11/2026 17:18"
+                },
                 {
                     "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
                     "source": "open.overheid.nl",
@@ -947,7 +948,7 @@
             "feed_label": "Alert apotheker",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Noordoostpolder en Dronten sluiten aan, Urk ondertekent: regeling Flevoland Leert in de ...",
@@ -1056,17 +1057,6 @@
                     "publishedDate": "27/11/2026 17:28"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
-            "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-            "publishedDate": "27/11/2026 17:18",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1187,8 +1177,14 @@
             "source": "cnv.nl, fnv.nl",
             "category": "Vakbonden",
             "feed_label": "FNV zorg",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
+                {
+                    "title": "[FNV] Werknemers bloedbank Sanquin voeren actie: 'wachten al bijna jaar op inflatiecorrectie'",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/11/werknemers-bloedbank-sanquin-voeren-actie-wachten",
+                    "publishedDate": "26/11/2026 14:32"
+                },
                 {
                     "title": "[CNV] Sanquin: aanbieden van de kaarten verplaatst naar 1 december",
                     "source": "cnv.nl",
@@ -1230,24 +1226,6 @@
                     "source": "vgn.nl",
                     "link": "https://www.vgn.nl/nieuws/paul-blokhuis-voorgedragen-als-nieuwe-bestuursvoorzitter-vereniging-gehandicaptenzorg-nederland",
                     "publishedDate": "19/11/2026 10:38"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[FNV] Werknemers bloedbank Sanquin voeren actie: 'wachten al bijna jaar op inflatiecorrectie'",
-            "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/11/werknemers-bloedbank-sanquin-voeren-actie-wachten",
-            "publishedDate": "26/11/2026 14:32",
-            "source": "cnv.nl, fnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "FNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[CNV] Meedoen op 1 december: wat we met Sanquin hebben afgesproken",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/meedoen-op-1-december-wat-we-met-sanquin-hebben-afgesproken-2026-11-26/",
-                    "publishedDate": "26/11/2026 09:29"
                 }
             ],
             "belangrijkheid": 0
@@ -1314,6 +1292,17 @@
             "source": "fnv.nl",
             "category": "Vakbonden",
             "feed_label": "FNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] Meedoen op 1 december: wat we met Sanquin hebben afgesproken",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/meedoen-op-1-december-wat-we-met-sanquin-hebben-afgesproken-2026-11-26/",
+            "publishedDate": "26/11/2026 09:29",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
