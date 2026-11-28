@@ -77,30 +77,11 @@
             "title": "Coronavirus neemt toe in Nederland - Westlanders.nu",
             "link": "https://westlanders.nu/zorg/coronavirus-neemt-toe-in-nederland/",
             "publishedDate": "28/11/2026 19:56",
-            "source": "destentor.nl, gelderlander.nl, gld.nl, westlanders.nu",
+            "source": "westlanders.nu",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-                    "source": "gelderlander.nl",
-                    "link": "https://www.gelderlander.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
-                    "publishedDate": "28/11/2026 18:29"
-                },
-                {
-                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - Destentor",
-                    "source": "destentor.nl",
-                    "link": "https://www.destentor.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
-                    "publishedDate": "28/11/2026 18:14"
-                },
-                {
-                    "title": "Corona wint weer terrein: dit moet je weten - Omroep Gelderland",
-                    "source": "gld.nl",
-                    "link": "https://www.gld.nl/nieuws/8552498/corona-wint-weer-terrein-dit-moet-je-weten",
-                    "publishedDate": "28/11/2026 06:21"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -167,6 +148,24 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+            "link": "https://www.gelderlander.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
+            "publishedDate": "28/11/2026 18:29",
+            "source": "destentor.nl, gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - Destentor",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
+                    "publishedDate": "28/11/2026 18:14"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -444,10 +443,10 @@
             "title": "Zorgpersoneel ggz Venray legt een uur het werk neer: 'De eerste actie, maar zeker niet de laatste'",
             "link": "https://www.l1nieuws.nl/nieuws/3279541/zorgpersoneel-ggz-venray-legt-een-uur-het-werk-neer-de-eerste-actie-maar-zeker-niet-de-laatste",
             "publishedDate": "28/11/2026 14:44",
-            "source": "l1nieuws.nl, limburger.nl, nu91.nl",
+            "source": "l1nieuws.nl, lad.nl, limburger.nl, nu91.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Cao-onderhandelingen in de ggz lopen vast: medewerkers Vincent van Gogh in ... - De Limburger",
@@ -460,6 +459,12 @@
                     "source": "nu91.nl",
                     "link": "https://nu91.nl/nieuws/774-zorgprofessionals-ggz-vincent-van-gogh-leggen-dinsdag-het-werk-neer",
                     "publishedDate": "27/11/2026 09:36"
+                },
+                {
+                    "title": "Donderdag 10 december actiedag voor betere Cao GGZ",
+                    "source": "lad.nl",
+                    "link": "https://www.lad.nl/donderdag-10-december-actiedag-voor-betere-cao-ggz-2/",
+                    "publishedDate": "26/11/2026 16:03"
                 }
             ],
             "belangrijkheid": 1
@@ -506,7 +511,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "HospitalMaternity &amp; Child Health HospitalVIPOutpatient - Xi'an Ziekenhuizen",
@@ -780,6 +785,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Corona wint weer terrein: dit moet je weten - Omroep Gelderland",
+            "link": "https://www.gld.nl/nieuws/8552498/corona-wint-weer-terrein-dit-moet-je-weten",
+            "publishedDate": "28/11/2026 06:21",
+            "source": "gld.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Huisarts Thierry Dalewyn (70) voelt zich thuis in Waregem: \u201cIk heb nog steeds een goed ...",
             "link": "https://kw.be/nieuws/samenleving/huisarts-thierry-dalewyn-70-voelt-zich-thuis-in-waregem-ik-heb-nog-steeds-een-goed-contact-met-vincent-mannaert/",
             "publishedDate": "28/11/2026 06:03",
@@ -863,14 +879,8 @@
             "source": "open.overheid.nl, tweedekamer.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-                    "publishedDate": "27/11/2026 17:18"
-                },
                 {
                     "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
                     "source": "open.overheid.nl",
@@ -884,17 +894,6 @@
                     "publishedDate": "27/11/2026 17:18"
                 }
             ],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Informatieavond: laatste levensfase - Lokale Omroep Volendam Edam",
-            "link": "https://www.rtvlove.nl/gemist/video/informatieavond-laatste-levensfase/",
-            "publishedDate": "28/11/2026 00:32",
-            "source": "rtvlove.nl",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -930,22 +929,16 @@
             "title": "Apothekers eisen einde preferentiebeleid na zware medicijntekorten | Health - Head Topics",
             "link": "https://nl.headtopics.com/news/apothekers-eisen-einde-preferentiebeleid-na-zware-90251445",
             "publishedDate": "27/11/2026 23:10",
-            "source": "nl.headtopics.com, rtvdrenthe.nl",
+            "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 6,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Apothekers machteloos door voortdurende medicijngeweld | Nieuws - Head Topics",
                     "source": "nl.headtopics.com",
                     "link": "https://nl.headtopics.com/news/apothekers-machteloos-door-voortdurende-medicijngeweld-90250947",
                     "publishedDate": "27/11/2026 22:14"
-                },
-                {
-                    "title": "Medicijntekorten houden aan, apothekers zijn het zat: 'Soms heel schrijnend' - RTV Drenthe",
-                    "source": "rtvdrenthe.nl",
-                    "link": "https://www.rtvdrenthe.nl/nieuws/18986382/medicijntekorten-houden-aan-apothekers-zijn-het-zat-soms-heel-schrijnend",
-                    "publishedDate": "27/11/2026 22:08"
                 }
             ],
             "belangrijkheid": 1
@@ -1082,12 +1075,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Dolphyn in Middelburg is groot, glamoureus en serveert een kaart vol tosti's \u00e9n kreeft - AD",
-            "link": "https://www.ad.nl/middelburg/dolphyn-in-middelburg-is-groot-glamoureus-en-serveert-een-kaart-vol-tostis-en-kreeft~a279a1f2/",
-            "publishedDate": "27/11/2026 17:19",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert apotheker",
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
+            "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
+            "publishedDate": "27/11/2026 17:18",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1137,7 +1130,7 @@
                     "publishedDate": "27/11/2026 16:42"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Sluiskandidatenbrief eerste helft 2027",
@@ -1231,25 +1224,7 @@
                     "publishedDate": "24/11/2026 10:38"
                 }
             ],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Donderdag 10 december actiedag voor betere Cao GGZ",
-            "link": "https://www.lad.nl/donderdag-10-december-actiedag-voor-betere-cao-ggz-2/",
-            "publishedDate": "26/11/2026 16:03",
-            "source": "cnv.nl, lad.nl",
-            "category": "Vakbonden",
-            "feed_label": "LAD (vakbond)",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[CNV] Landelijke actiedag GGZ: 10 december 2026",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/landelijke-actiedag-ggz-10-december-2026/",
-                    "publishedDate": "24/11/2026 07:00"
-                }
-            ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Paul Blokhuis benoemd tot nieuwe bestuursvoorzitter Vereniging Gehandicaptenzorg Nederland",
@@ -1333,7 +1308,7 @@
             "feed_label": "FNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Huisarts onthouden van werk na alcoholgebruik: tuchtzaak 8 december",
@@ -1567,6 +1542,17 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] Landelijke actiedag GGZ: 10 december 2026",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/landelijke-actiedag-ggz-10-december-2026/",
+            "publishedDate": "24/11/2026 07:00",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[Artikel] Reablement wint terrein, maar de praktijk vraagt om meer",
