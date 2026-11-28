@@ -863,18 +863,11 @@
             "title": "Afschrift reactie op de brief van Onderwijscoalitie Zuid-West over de noodzaak om ... - Tweede Kamer",
             "link": "https://www.tweedekamer.nl/kamerstukken/brieven_regering/detail?id=2026Z26691&did=2026D61799",
             "publishedDate": "28/11/2026 00:39",
-            "source": "open.overheid.nl, tweedekamer.nl",
+            "source": "tweedekamer.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-                    "publishedDate": "27/11/2026 17:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -912,21 +905,17 @@
             "publishedDate": "27/11/2026 23:10",
             "source": "nl.headtopics.com",
             "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "HIV-infecties in Midden-Oosten en Noord-Afrika met 78 procent gestegen | Marokko Nieuws",
-            "link": "https://nieuws.marokko.nl/119581/hiv-infecties-in-midden-oosten-en-noord-afrika-met-78-procent-gestegen/",
-            "publishedDate": "27/11/2026 22:47",
-            "source": "nieuws.marokko.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Apothekers machteloos door voortdurende medicijngeweld | Nieuws - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/apothekers-machteloos-door-voortdurende-medicijngeweld-90250947",
+                    "publishedDate": "27/11/2026 22:14"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Noordoostpolder en Dronten sluiten aan, Urk ondertekent: regeling Flevoland Leert in de ...",
@@ -936,17 +925,6 @@
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Apothekers machteloos door voortdurende medicijngeweld | Nieuws - Head Topics",
-            "link": "https://nl.headtopics.com/news/apothekers-machteloos-door-voortdurende-medicijngeweld-90250947",
-            "publishedDate": "27/11/2026 22:14",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1035,6 +1013,17 @@
                     "publishedDate": "27/11/2026 17:28"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
+            "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
+            "publishedDate": "27/11/2026 17:18",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1258,18 +1247,11 @@
             "title": "[CNV] Derde onderhandelingsdag cao Ziekenhuizen: verschillende beelden bij duurzame inzetbaarheid",
             "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ziekenhuizen/nieuws/derde-onderhandelingsdag-cao-ziekenhuizen-verschillende-beelden-bij-duurzame-inzetbaarheid-2026-11-26/",
             "publishedDate": "26/11/2026 11:35",
-            "source": "cnv.nl, fnv.nl",
+            "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[FNV] Cao Ziekenhuizen: erkenning, maar geen concrete afspraken",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/11/cao-ziekenhuizen-erkenning-geen-concrete-afspraken",
-                    "publishedDate": "26/11/2026 09:31"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1290,6 +1272,17 @@
             "source": "lhv.nl",
             "category": "Overig",
             "feed_label": "LHV Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[FNV] Cao Ziekenhuizen: erkenning, maar geen concrete afspraken",
+            "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/11/cao-ziekenhuizen-erkenning-geen-concrete-afspraken",
+            "publishedDate": "26/11/2026 09:31",
+            "source": "fnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "FNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
