@@ -168,18 +168,7 @@
             "title": "Brandweer schaalt op naar middelbrand bij brand in ziekenhuis | 112 Nieuws Nederland",
             "link": "https://112nieuws.net/2026/11/28/brandweer-schaalt-op-naar-middelbrand-bij-brand-in-ziekenhuis/",
             "publishedDate": "28/11/2026 23:06",
-            "source": "112nieuws.net",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Brand in technische ruimte ZGT in Hengelo: geen gevolgen voor pati\u00ebnten - 1Twente",
-            "link": "https://www.1twente.nl/artikel/6446393/brand-in-technische-ruimte-zgt-in-hengelo-geen-gevolgen-voor-patienten",
-            "publishedDate": "28/11/2026 22:58",
-            "source": "1twente.nl, tubantia.nl",
+            "source": "112nieuws.net, tubantia.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 2,
@@ -191,6 +180,17 @@
                     "publishedDate": "28/11/2026 21:55"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Brand in technische ruimte ZGT in Hengelo: geen gevolgen voor pati\u00ebnten - 1Twente",
+            "link": "https://www.1twente.nl/artikel/6446393/brand-in-technische-ruimte-zgt-in-hengelo-geen-gevolgen-voor-patienten",
+            "publishedDate": "28/11/2026 22:58",
+            "source": "1twente.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -316,12 +316,31 @@
             "title": "Coronavirus neemt toe in Nederland - Westlanders.nu",
             "link": "https://westlanders.nu/zorg/coronavirus-neemt-toe-in-nederland/",
             "publishedDate": "28/11/2026 19:56",
-            "source": "westlanders.nu",
+            "source": "destentor.nl, gelderlander.nl, nl.headtopics.com, westlanders.nu",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
+                    "publishedDate": "28/11/2026 18:29"
+                },
+                {
+                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - Destentor",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
+                    "publishedDate": "28/11/2026 18:14"
+                },
+                {
+                    "title": "Coronagevallen nemen toe maar GGD en huisartsen zien geen aanleiding tot zorg",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/coronagevallen-nemen-toe-maar-ggd-en-huisartsen-zien-geen-90258028",
+                    "publishedDate": "28/11/2026 07:55"
+                }
+            ],
+            "belangrijkheid": 0
         },
         {
             "title": "Belgische cryptomiljardair bereikt akkoord met regering van Cara\u00efbische eilandstaat en is ...",
@@ -365,24 +384,6 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - De Gelderlander",
-            "link": "https://www.gelderlander.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
-            "publishedDate": "28/11/2026 18:29",
-            "source": "destentor.nl, gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "\u00c9n corona \u00e9n griep: beide virussen gaan rond, moeten we ons zorgen maken? - Destentor",
-                    "source": "destentor.nl",
-                    "link": "https://www.destentor.nl/gezond/en-corona-en-griep-beide-virussen-gaan-rond-moeten-we-ons-zorgen-maken~a4a458d6/",
-                    "publishedDate": "28/11/2026 18:14"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
@@ -544,7 +545,7 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Compliment van provincie over raming jeugdzorg - Ridderkerks Dagblad",
@@ -879,34 +880,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Coronagevallen nemen toe maar GGD en huisartsen zien geen aanleiding tot zorg",
-            "link": "https://nl.headtopics.com/news/coronagevallen-nemen-toe-maar-ggd-en-huisartsen-zien-geen-90258028",
-            "publishedDate": "28/11/2026 07:55",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Renpart Klassiek Vastgoed IV verwerft kantoorpand in Enschede - PropertyNL",
             "link": "https://propertynl.com/renpart-klassiek-vastgoed-iv-verwerft-kantoorpand-in-enschede/",
             "publishedDate": "28/11/2026 07:48",
             "source": "propertynl.com",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Compressiekousen in het vliegtuig: werken ze en wie heeft ze nodig? - Vlucht-Vertraagd.nl",
-            "link": "https://www.vlucht-vertraagd.nl/blog/2026/11/27/compressiekousen-vliegtuig-werken-ze",
-            "publishedDate": "28/11/2026 07:06",
-            "source": "vlucht-vertraagd.nl",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1081,14 +1060,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over sluiskandidaten eerste helft 2027",
+            "link": "https://open.overheid.nl/details/402af1d2-6940-4397-b352-584392416105",
+            "publishedDate": "27/11/2026 16:07",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over sluiskandidaten eerste helft 2027",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/402af1d2-6940-4397-b352-584392416105",
-                    "publishedDate": "27/11/2026 16:07"
-                },
                 {
                     "title": "Kamerbrief over sluiskandidaten eerste helft 2027",
                     "source": "open.overheid.nl",
@@ -1145,13 +1129,19 @@
             "source": "cnv.nl, fnv.nl",
             "category": "Vakbonden",
             "feed_label": "FNV zorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[FNV] Werknemers bloedbank Sanquin voeren actie: 'wachten al bijna jaar op inflatiecorrectie'",
                     "source": "fnv.nl",
                     "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/11/werknemers-bloedbank-sanquin-voeren-actie-wachten",
                     "publishedDate": "26/11/2026 14:32"
+                },
+                {
+                    "title": "[CNV] Meedoen op 1 december: wat we met Sanquin hebben afgesproken",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/meedoen-op-1-december-wat-we-met-sanquin-hebben-afgesproken-2026-11-26/",
+                    "publishedDate": "26/11/2026 09:29"
                 },
                 {
                     "title": "[CNV] Sanquin: aanbieden van de kaarten verplaatst naar 1 december",
@@ -1242,17 +1232,6 @@
             "source": "fnv.nl",
             "category": "Vakbonden",
             "feed_label": "FNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Meedoen op 1 december: wat we met Sanquin hebben afgesproken",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/meedoen-op-1-december-wat-we-met-sanquin-hebben-afgesproken-2026-11-26/",
-            "publishedDate": "26/11/2026 09:29",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
