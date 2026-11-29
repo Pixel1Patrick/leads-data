@@ -176,6 +176,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Resultaten - Give a Brick",
+            "link": "https://giveabrick.nl/resultaten/",
+            "publishedDate": "29/11/2026 20:01",
+            "source": "giveabrick.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Wijzigingen verordeningen Jeugd en Wmo 2027 - RTV Midden-Groningen",
             "link": "https://www.middengroningennieuws.nl/wijzigingen-verordeningen-jeugd-en-wmo-2027/",
             "publishedDate": "29/11/2026 19:54",
@@ -252,22 +263,17 @@
             "title": "Brand bij zorginstelling in Meppel - Meppeler Courant",
             "link": "https://www.meppelercourant.nl/regio/brand-bij-zorginstelling-in-meppel/165283100.html",
             "publishedDate": "29/11/2026 18:44",
-            "source": "meppelercourant.nl",
+            "source": "drimble.nl, meppelercourant.nl, numeppel.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Brand in appartement van zorginstelling aan de Kuyperstraat in Meppel | Fotografie",
-            "link": "https://drimble.nl/dossiers/fotografie/108750569/brand-in-appartement-van-zorginstelling-aan-de-kuyperstraat-in-meppel.html",
-            "publishedDate": "29/11/2026 18:35",
-            "source": "drimble.nl, numeppel.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
+                {
+                    "title": "Brand in appartement van zorginstelling aan de Kuyperstraat in Meppel | Fotografie",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/dossiers/fotografie/108750569/brand-in-appartement-van-zorginstelling-aan-de-kuyperstraat-in-meppel.html",
+                    "publishedDate": "29/11/2026 18:35"
+                },
                 {
                     "title": "Brand in appartement van zorginstelling aan de Kuyperstraat in Meppel - Numeppel",
                     "source": "numeppel.nl",
@@ -559,17 +565,6 @@
             "source": "dvhn.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Minister Bejjij wil vertrouwen van Marokkanen in openbare ziekenhuizen herstellen",
-            "link": "https://nieuws.marokko.nl/118860/minister-bejjij-wil-vertrouwen-van-marokkanen-in-openbare-ziekenhuizen-herstellen/s/ea2fbe9f50045238a1facd19eb297491/",
-            "publishedDate": "29/11/2026 13:00",
-            "source": "nieuws.marokko.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
