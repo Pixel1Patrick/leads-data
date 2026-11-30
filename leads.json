@@ -64,7 +64,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Voetganger steekt weg over in Oss en wordt twee keer aangereden, politie op zoek naar bestuurder",
@@ -1091,14 +1091,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
+            "link": "https://open.overheid.nl/details/4cedd73f-10bc-483d-b9d0-31461f8e6850",
+            "publishedDate": "27/11/2026 17:18",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/4cedd73f-10bc-483d-b9d0-31461f8e6850",
-                    "publishedDate": "27/11/2026 17:18"
-                },
                 {
                     "title": "Kamerbrief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
                     "source": "open.overheid.nl",
@@ -1153,7 +1158,7 @@
                     "publishedDate": "27/11/2026 16:42"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Sluiskandidatenbrief eerste helft 2027",
