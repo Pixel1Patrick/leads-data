@@ -9,7 +9,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - ZORG",
@@ -68,28 +68,16 @@
             "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
             "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
             "publishedDate": "01/12/2026 19:17",
-            "source": "binnenlandsbestuur.nl, drimble.nl, gemeente.nu, huisartsvandaag.nl, nrc.nl, parool.nl",
+            "source": "binnenlandsbestuur.nl, gemeente.nu, huisartsvandaag.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 9,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
                     "source": "binnenlandsbestuur.nl",
                     "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
                     "publishedDate": "01/12/2026 16:37"
-                },
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/binnenlands-nieuws/108769763/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg.html",
-                    "publishedDate": "01/12/2026 15:19"
-                },
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-                    "publishedDate": "01/12/2026 15:01"
                 },
                 {
                     "title": "Kabinet blijft vasthouden aan plan voor eigen bijdrage in de jeugdzorg - Huisartsvandaag.nl",
@@ -193,7 +181,7 @@
             "source": "leidschdagblad.nl",
             "category": "Regionale Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -241,6 +229,17 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Multraships nieuwe patrouilleschip Enforcer is een ware krachtpatser op zee | Regio | AD.nl",
+            "link": "https://www.ad.nl/vlissingen/multraships-nieuwe-patrouilleschip-enforcer-is-een-ware-krachtpatser-op-zee~a1174a9f/",
+            "publishedDate": "01/12/2026 17:48",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -301,25 +300,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
                     "publishedDate": "01/12/2026 17:08"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
-                    "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
-                    "publishedDate": "01/12/2026 14:32"
                 }
             ],
             "belangrijkheid": 0
@@ -350,11 +337,18 @@
             "title": "Kijkers leven mee met Anouk na ziekenhuisbezoek in De Bondgenoten, maar uiten ook kritiek",
             "link": "https://www.rtl.nl/boulevard/artikel/5668102/kijkers-verdeeld-over-ziekenhuisbezoek-anouk-de-bondgenoten",
             "publishedDate": "01/12/2026 17:02",
-            "source": "rtl.nl",
+            "source": "rtl.nl, telegraaf.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "De bondgenoten-Anouk blijft langer in ziekenhuis na onderzoeken - De Telegraaf",
+                    "source": "telegraaf.nl",
+                    "link": "https://www.telegraaf.nl/entertainment/sterren/anouk-uit-de-bondgenoten-blijft-langer-in-het-ziekenhuis-niet-schrikken-ze-doen-wat-onderzoekjes/165375072.html",
+                    "publishedDate": "01/12/2026 15:45"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -427,11 +421,18 @@
             "title": "Nieuw in Belgi\u00eb: donorhart blijft kloppen tot transplantatie. \u201cHet was spectaculair, zelfs voor ons\u201d",
             "link": "https://www.gva.be/binnenland/nieuw-in-belgie-donorhart-blijft-kloppen-tot-transplantatie.-het-was-spectaculair-zelfs-voor-ons/165384953.html",
             "publishedDate": "01/12/2026 16:31",
-            "source": "gva.be",
+            "source": "despecialist.eu, gva.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Belgische primeur: UZ Gent laat donorhart buiten lichaam opnieuw kloppen - De Specialist",
+                    "source": "despecialist.eu",
+                    "link": "https://www.despecialist.eu/nl/nieuws/belgische-primeur-uz-gent-laat-donorhart-buiten-lichaam-opnieuw-kloppen.html",
+                    "publishedDate": "01/12/2026 14:38"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -526,18 +527,11 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "assistentensite.nl, zorgkrant.nl",
+            "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-                    "source": "assistentensite.nl",
-                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-                    "publishedDate": "01/12/2026 15:10"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -571,7 +565,7 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
@@ -589,17 +583,6 @@
                     "publishedDate": "01/12/2026 15:47"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "De bondgenoten-Anouk blijft langer in ziekenhuis na onderzoeken - De Telegraaf",
-            "link": "https://www.telegraaf.nl/entertainment/sterren/anouk-uit-de-bondgenoten-blijft-langer-in-het-ziekenhuis-niet-schrikken-ze-doen-wat-onderzoekjes/165375072.html",
-            "publishedDate": "01/12/2026 15:45",
-            "source": "telegraaf.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -716,6 +699,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - Drimble",
+            "link": "https://drimble.nl/binnenlands-nieuws/108769763/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg.html",
+            "publishedDate": "01/12/2026 15:19",
+            "source": "drimble.nl, nrc.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+                    "source": "nrc.nl",
+                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+                    "publishedDate": "01/12/2026 15:01"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Medicijnrobots in het M\u00e1xima rechtstreeks gekoppeld aan pati\u00ebntendossier",
             "link": "https://www.prinsesmaximacentrum.nl/nl/nieuws/medicijnrobots-in-het-maxima-rechtstreeks-gekoppeld-aan-patientendossier",
             "publishedDate": "01/12/2026 15:16",
@@ -731,6 +732,17 @@
                     "publishedDate": "01/12/2026 15:16"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+            "publishedDate": "01/12/2026 15:10",
+            "source": "assistentensite.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -807,17 +819,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Belgische primeur: UZ Gent laat donorhart buiten lichaam opnieuw kloppen - De Specialist",
-            "link": "https://www.despecialist.eu/nl/nieuws/belgische-primeur-uz-gent-laat-donorhart-buiten-lichaam-opnieuw-kloppen.html",
-            "publishedDate": "01/12/2026 14:38",
-            "source": "despecialist.eu",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
             "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_134",
             "publishedDate": "01/12/2026 14:37",
@@ -826,6 +827,24 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
+            "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
+            "publishedDate": "01/12/2026 14:32",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
+                    "publishedDate": "01/12/2026 14:32"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1302,7 +1321,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1678,7 +1697,7 @@
                     "publishedDate": "30/11/2026 13:30"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
