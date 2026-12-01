@@ -18,28 +18,16 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-                    "publishedDate": "30/11/2026 13:55"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
@@ -116,7 +104,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Student Julius Siepmeijer (VVD) maakt debuut in commissievergadering - Voorburgs Dagblad",
@@ -173,42 +161,11 @@
             "title": "Ziekenhuis koopt robot van erfenis van witloftelers - GroentenNieuws.nl",
             "link": "https://www.groentennieuws.nl/article/9898208/ziekenhuis-koopt-robot-van-erfenis-van-witloftelers/",
             "publishedDate": "01/12/2026 12:01",
-            "source": "groentennieuws.nl, jeugdjournaal.nl, omroepzeeland.nl, radiosd.nl, reddit.com, rijnmond.nl",
+            "source": "groentennieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
-                    "source": "jeugdjournaal.nl",
-                    "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
-                    "publishedDate": "01/12/2026 10:34"
-                },
-                {
-                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
-                    "source": "rijnmond.nl",
-                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
-                    "publishedDate": "01/12/2026 09:49"
-                },
-                {
-                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
-                    "source": "radiosd.nl",
-                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
-                    "publishedDate": "01/12/2026 09:17"
-                },
-                {
-                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
-                    "source": "omroepzeeland.nl",
-                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
-                    "publishedDate": "01/12/2026 06:27"
-                },
-                {
-                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
-                    "source": "reddit.com",
-                    "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
-                    "publishedDate": "01/12/2026 01:07"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -231,7 +188,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Ommelander Ziekenhuis Groningen opent Digipunt - OldambtNu.nl",
@@ -260,7 +217,7 @@
                     "publishedDate": "01/12/2026 11:30"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
@@ -348,6 +305,42 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
+            "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
+            "publishedDate": "01/12/2026 10:34",
+            "source": "jeugdjournaal.nl, omroepzeeland.nl, radiosd.nl, reddit.com, rijnmond.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
+                    "source": "rijnmond.nl",
+                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
+                    "publishedDate": "01/12/2026 09:49"
+                },
+                {
+                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
+                    "source": "radiosd.nl",
+                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
+                    "publishedDate": "01/12/2026 09:17"
+                },
+                {
+                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
+                    "source": "omroepzeeland.nl",
+                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
+                    "publishedDate": "01/12/2026 06:27"
+                },
+                {
+                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
+                    "source": "reddit.com",
+                    "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
+                    "publishedDate": "01/12/2026 01:07"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -487,7 +480,7 @@
             "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Auto botst tegen boom in Emmen, passagier gewond naar het ziekenhuis - DVHN",
@@ -989,7 +982,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Dorpsdokter Henk Brouwer uit Elim trotseert nazi's in oorlog | Dagblad van het Noorden",
@@ -1033,7 +1026,7 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Hoge opkomst in Peel en Maas voor borstkankeronderzoek - Omroep P&amp;M",
@@ -1097,20 +1090,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1118,7 +1117,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Arnhem stopt wildgroei aan overlastgevende woonvormen met vergunningsplicht",
@@ -1162,7 +1161,7 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "LAD en SBOH komen tot een nieuwe cao",
@@ -1174,17 +1173,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Met vijfdelige serie 'Ongekend' wil VGN gehandicaptenzorg zichtbaar maken",
-            "link": "https://www.vgn.nl/nieuws/met-vijfdelige-serie-ongekend-wil-vgn-gehandicaptenzorg-zichtbaar-maken",
-            "publishedDate": "30/11/2026 15:55",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
@@ -1311,17 +1299,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Meer zicht op vakbekwaamheid met een criteriumgericht interview",
-            "link": "https://www.vgn.nl/nieuws/meer-zicht-op-vakbekwaamheid-met-een-criteriumgericht-interview",
-            "publishedDate": "30/11/2026 14:27",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Dit zijn de beste zorgverzekeringen voor chronisch zieken in 2027 - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/dit-zijn-de-beste-zorgverzekeringen-voor-chronisch-zieken-in-2027",
             "publishedDate": "30/11/2026 14:02",
@@ -1341,6 +1318,24 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+            "publishedDate": "30/11/2026 13:55",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1611,24 +1606,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Paul Blokhuis benoemd tot nieuwe bestuursvoorzitter Vereniging Gehandicaptenzorg Nederland",
-            "link": "https://www.vgn.nl/nieuws/paul-blokhuis-benoemd-tot-nieuwe-bestuursvoorzitter-vereniging-gehandicaptenzorg-nederland",
-            "publishedDate": "26/11/2026 15:42",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Paul Blokhuis voorgedragen als nieuwe bestuursvoorzitter Vereniging Gehandicaptenzorg Nederland",
-                    "source": "vgn.nl",
-                    "link": "https://www.vgn.nl/nieuws/paul-blokhuis-voorgedragen-als-nieuwe-bestuursvoorzitter-vereniging-gehandicaptenzorg-nederland",
-                    "publishedDate": "19/11/2026 10:38"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Ledenvergadering: niet-gecontracteerde zorg en bekostiging centraal",
             "link": "https://www.lhv.nl/nieuws/ledenvergadering-niet-gecontracteerde-zorg-en-bekostiging-centraal/",
             "publishedDate": "26/11/2026 13:05",
@@ -1739,45 +1716,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Jeugdbranches: maak scherpe keuzes voor inrichting jeugdstelsel",
-            "link": "https://www.vgn.nl/nieuws/jeugdbranches-maak-scherpe-keuzes-voor-inrichting-jeugdstelsel",
-            "publishedDate": "25/11/2026 17:17",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Nieuws] Jeugdbranches: investeren in preventie en regie op specialistische jeugdzorg noodzakelijk",
             "link": "https://www.jeugdzorgnederland.nl/actueel/jeugdbranches-investeren-in-preventie-en-regie-op-specialistische-jeugdzorg-noodzakelijk/",
             "publishedDate": "25/11/2026 16:54",
             "source": "jeugdzorgnederland.nl",
             "category": "Overig",
             "feed_label": "Jeugdzorg Nederland",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Handreiking Duurzaamheid in de strategie",
-            "link": "https://www.vgn.nl/nieuws/handreiking-duurzaamheid-de-strategie",
-            "publishedDate": "25/11/2026 15:32",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Meerjarig kader moet meebewegen met zorgvraag",
-            "link": "https://www.vgn.nl/nieuws/meerjarig-kader-moet-meebewegen-met-zorgvraag",
-            "publishedDate": "25/11/2026 14:49",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1822,17 +1766,6 @@
             "source": "actiz.nl",
             "category": "Brancheverenigingen",
             "feed_label": "Actiz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Gezocht: zorgorganisaties die werk willen maken van gebiedsgericht werken",
-            "link": "https://www.vgn.nl/nieuws/gezocht-zorgorganisaties-die-werk-willen-maken-van-gebiedsgericht-werken",
-            "publishedDate": "24/11/2026 17:28",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
