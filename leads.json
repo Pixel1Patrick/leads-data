@@ -42,7 +42,7 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Innovatie waardevol als de pati\u00ebnt profiteert - UMC Utrecht",
@@ -128,7 +128,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
@@ -368,18 +368,11 @@
             "title": "Wapens niet welkom - RD",
             "link": "https://www.rd.nl/artikel/wapens-niet-welkom",
             "publishedDate": "01/12/2026 02:57",
-            "source": "rd.nl, reddit.com",
+            "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "r/cybersecurity on Reddit: VS bereidt zich voor op een 'black-level' cyberaanval die banken ...",
-                    "source": "reddit.com",
-                    "link": "https://www.reddit.com/r/cybersecurity/comments/1y8h5es/us_prepares_for_blacklevel_cyberattack_that_could/?tl=nl",
-                    "publishedDate": "01/12/2026 01:16"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -422,6 +415,17 @@
             "source": "idnfinancials.com",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "r/cybersecurity on Reddit: VS bereidt zich voor op een 'black-level' cyberaanval die banken ...",
+            "link": "https://www.reddit.com/r/cybersecurity/comments/1y8h5es/us_prepares_for_blacklevel_cyberattack_that_could/?tl=nl",
+            "publishedDate": "01/12/2026 01:16",
+            "source": "reddit.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -477,15 +481,19 @@
             "source": "nl.indeed.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
-                    "source": "nl.indeed.com",
-                    "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
-                    "publishedDate": "30/11/2026 23:52"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
+            "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
+            "publishedDate": "30/11/2026 23:52",
+            "source": "nl.indeed.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -558,10 +566,10 @@
             "title": "Liselotte (11) heeft al weken een graatje in haar keel, denkt haar moeder - PZC",
             "link": "https://www.pzc.nl/gezond/liselotte-11-heeft-al-weken-een-graatje-in-haar-keel-denkt-haar-moeder-dokter-rutger-wil-haar-niet-bang-maken~a5b9a606/",
             "publishedDate": "30/11/2026 22:17",
-            "source": "ad.nl, bndestem.nl, ed.nl, gelderlander.nl, news.thomasmore.be, pzc.nl",
+            "source": "ad.nl, bndestem.nl, ed.nl, gelderlander.nl, pzc.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 6,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Liselotte (11) heeft al weken een graatje in haar keel, denkt haar moeder - AD",
@@ -586,12 +594,6 @@
                     "source": "bndestem.nl",
                     "link": "https://www.bndestem.nl/gezond/liselotte-11-heeft-al-weken-een-graatje-in-haar-keel-denkt-haar-moeder-dokter-rutger-wil-haar-niet-bang-maken~a5b9a606/",
                     "publishedDate": "30/11/2026 16:17"
-                },
-                {
-                    "title": "&quot;In december is het al bijna te laat&quot;: 1.000 studenten van Thomas More op grootste ...",
-                    "source": "news.thomasmore.be",
-                    "link": "https://news.thomasmore.be/in-december-is-het-al-bijna-te-laat-1000-studenten-van-thomas-more-op-grootste-zorgbeurs-van-de-kempen",
-                    "publishedDate": "30/11/2026 09:37"
                 }
             ],
             "belangrijkheid": 0
@@ -600,25 +602,19 @@
             "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
             "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
             "publishedDate": "30/11/2026 22:13",
-            "source": "drimble.nl, nos.nl, parool.nl",
+            "source": "drimble.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
                     "source": "parool.nl",
                     "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
                     "publishedDate": "30/11/2026 21:50"
-                },
-                {
-                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-                    "publishedDate": "30/11/2026 18:05"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Gerda (62) zet gasflessen in de bus van twee 'aardige jongens', dan rijdt de politie ze klem",
@@ -668,17 +664,22 @@
             "title": "'Rotterdam, ga in gesprek met de huisartsenposten' | Regio | AD.nl",
             "link": "https://www.ad.nl/rotterdam/rotterdam-ga-in-gesprek-met-de-huisartsenposten~a9ccbc18/",
             "publishedDate": "30/11/2026 20:35",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
+            "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
+            "publishedDate": "30/11/2026 20:31",
             "source": "ad.nl, bd.nl, pzc.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
-                {
-                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
-                    "publishedDate": "30/11/2026 20:31"
-                },
                 {
                     "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
                     "source": "pzc.nl",
@@ -766,6 +767,17 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+            "publishedDate": "30/11/2026 18:05",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Zorgorganisatie Antonia bindt bijna 200 vrijwilligers in Achterhoek - Head Topics",
@@ -1501,6 +1513,17 @@
             "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "&quot;In december is het al bijna te laat&quot;: 1.000 studenten van Thomas More op grootste ...",
+            "link": "https://news.thomasmore.be/in-december-is-het-al-bijna-te-laat-1000-studenten-van-thomas-more-op-grootste-zorgbeurs-van-de-kempen",
+            "publishedDate": "30/11/2026 09:37",
+            "source": "news.thomasmore.be",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
