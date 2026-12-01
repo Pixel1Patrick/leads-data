@@ -90,7 +90,7 @@
                     "publishedDate": "30/11/2026 18:05"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorgpolis, BKR-gegevens en energiecontract: deze drie dingen check je nu beter even",
@@ -162,11 +162,18 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "zorgkrant.nl",
+            "source": "assistentensite.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+                    "source": "assistentensite.nl",
+                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+                    "publishedDate": "01/12/2026 15:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -184,18 +191,11 @@
             "title": "Minister Hermans gaat over de locaties van ziekenhuizen. Maar door haar toedoen ...",
             "link": "https://www.nd.nl/opinie/opinie/1340852/minister-hermans-gaat-over-de-locaties-van-ziekenhuizen-maar-door-haar-toedoen-verdwijnt-er-nu-zorg",
             "publishedDate": "01/12/2026 15:52",
-            "source": "ad.nl, nd.nl",
+            "source": "nd.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - AD",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/vlissingen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
-                    "publishedDate": "01/12/2026 12:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -350,17 +350,6 @@
                     "publishedDate": "01/12/2026 15:16"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-            "publishedDate": "01/12/2026 15:10",
-            "source": "assistentensite.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -820,6 +809,17 @@
             "source": "winq.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - AD",
+            "link": "https://www.ad.nl/vlissingen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
+            "publishedDate": "01/12/2026 12:01",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1540,20 +1540,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
