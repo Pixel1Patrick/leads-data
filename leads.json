@@ -608,13 +608,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
+                },
+                {
+                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+                    "publishedDate": "30/11/2026 13:55"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -1572,7 +1584,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Arnhem stopt wildgroei aan overlastgevende woonvormen met vergunningsplicht",
@@ -1619,24 +1631,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-            "publishedDate": "30/11/2026 13:55",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
             "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
             "publishedDate": "30/11/2026 12:08",
@@ -1674,7 +1668,7 @@
             "feed_label": "Medisch Contact",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[Artikel] De buurt als fundament voor waardevol ouder worden",
