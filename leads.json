@@ -27,7 +27,25 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
+        },
+        {
+            "title": "CellGemma voorspelt hoe cellen reageren op medicijnen - AI Wereld",
+            "link": "https://aiwereld.nl/nieuws/google-cellgemma-cellen-medicijnen-kankeronderzoek",
+            "publishedDate": "01/12/2026 22:41",
+            "source": "aiwereld.nl, pasqualepillitteri.it",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "DeepMind lanceert CellGemma, een open model dat celreacties op medicijnen voorspelt",
+                    "source": "pasqualepillitteri.it",
+                    "link": "https://pasqualepillitteri.it/nl/news/38406/cellgemma-deepmind-open-model-celreacties-medicijnen",
+                    "publishedDate": "01/12/2026 22:32"
+                }
+            ],
+            "belangrijkheid": 0
         },
         {
             "title": "Lezersreacties: Jeugdzorg aanpassen is beter dan er geld voor vragen - Drimble",
@@ -45,17 +63,6 @@
                     "publishedDate": "01/12/2026 22:14"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "DeepMind lanceert CellGemma, een open model dat celreacties op medicijnen voorspelt",
-            "link": "https://pasqualepillitteri.it/nl/news/38406/cellgemma-deepmind-open-model-celreacties-medicijnen",
-            "publishedDate": "01/12/2026 22:32",
-            "source": "pasqualepillitteri.it",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -207,15 +214,8 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-                    "publishedDate": "01/12/2026 19:58"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -241,6 +241,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+            "publishedDate": "01/12/2026 19:58",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Beleidsregels indicatiestelling Wlz 2027",
             "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_27",
             "publishedDate": "01/12/2026 19:41",
@@ -255,24 +266,11 @@
             "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
             "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
             "publishedDate": "01/12/2026 19:40",
-            "source": "drimble.nl, nl.headtopics.com, rtvnoord.nl",
+            "source": "rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/groningen/groningen-stad/108761028/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp.html",
-                    "publishedDate": "30/11/2026 19:52"
-                },
-                {
-                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp | Nederland",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-90322484",
-                    "publishedDate": "30/11/2026 18:39"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -421,7 +419,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Antonius kijkt over ziekenhuisgrenzen heen: fusie met Nij Smellinghe moet ... - Omroep Flevoland",
@@ -605,25 +603,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
                     "publishedDate": "01/12/2026 17:08"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
-                    "publishedDate": "01/12/2026 15:47"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
-                    "publishedDate": "01/12/2026 15:47"
                 }
             ],
             "belangrijkheid": 0
@@ -853,6 +839,24 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
+            "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
+            "publishedDate": "01/12/2026 15:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
+                    "publishedDate": "01/12/2026 15:47"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1115,11 +1119,18 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl",
+            "source": "drimble.nl, noordhollandsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+                    "source": "noordhollandsdagblad.nl",
+                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+                    "publishedDate": "01/12/2026 13:22"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1129,17 +1140,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-            "publishedDate": "01/12/2026 13:22",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1641,17 +1641,6 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Arnhem stopt wildgroei aan overlastgevende woonvormen met vergunningsplicht",
-            "link": "https://stadszaken.nl/artikel/9701/arnhem-stopt-wildgroei-aan-overlastgevende-woonvormen-met-vergunningsplicht",
-            "publishedDate": "30/11/2026 16:27",
-            "source": "stadszaken.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1663,7 +1652,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
