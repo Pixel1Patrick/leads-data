@@ -115,7 +115,7 @@
                     "publishedDate": "01/12/2026 09:34"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Ziekenhuis koopt robot van erfenis van witloftelers - GroentenNieuws.nl",
@@ -305,7 +305,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
@@ -316,7 +316,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Niet-planbare zorg: slimme afspraken voor de huisartsenpraktijk - Artsenkrant",
@@ -417,30 +417,11 @@
             "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
             "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
             "publishedDate": "01/12/2026 07:27",
-            "source": "drimble.nl, gemeente.nu, nos.nl, parool.nl",
+            "source": "gemeente.nu",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
-                    "publishedDate": "30/11/2026 22:13"
-                },
-                {
-                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
-                    "source": "parool.nl",
-                    "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
-                    "publishedDate": "30/11/2026 21:50"
-                },
-                {
-                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-                    "publishedDate": "30/11/2026 18:05"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -748,6 +729,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
+            "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
+            "publishedDate": "30/11/2026 22:13",
+            "source": "drimble.nl, parool.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
+                    "source": "parool.nl",
+                    "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
+                    "publishedDate": "30/11/2026 21:50"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Gerda (62) zet gasflessen in de bus van twee 'aardige jongens', dan rijdt de politie ze klem",
             "link": "https://www.ad.nl/nunspeet/gerda-62-zet-gasflessen-in-de-bus-van-twee-aardige-jongens-dan-rijdt-de-politie-ze-klem~aebdb2a8/",
             "publishedDate": "30/11/2026 21:57",
@@ -898,6 +897,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+            "publishedDate": "30/11/2026 18:05",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Zorgorganisatie Antonia bindt bijna 200 vrijwilligers in Achterhoek - Head Topics",
@@ -1126,11 +1136,18 @@
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1151,17 +1168,6 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-            "publishedDate": "30/11/2026 15:30",
-            "source": "infinance.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
