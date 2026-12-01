@@ -746,11 +746,18 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "zorgkrant.nl",
+            "source": "assistentensite.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+                    "source": "assistentensite.nl",
+                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+                    "publishedDate": "01/12/2026 15:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -896,17 +903,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-            "publishedDate": "01/12/2026 15:10",
-            "source": "assistentensite.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Passende Zorg: zorgt die bijdraagt aan kwaliteit van leven - UMCG",
             "link": "https://www.umcg.nl/-/over-het-umcg/passende-zorg",
             "publishedDate": "01/12/2026 15:08",
@@ -997,13 +993,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
+                },
+                {
+                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+                    "publishedDate": "30/11/2026 13:55"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -1272,22 +1280,18 @@
             "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
             "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
             "publishedDate": "01/12/2026 11:33",
-            "source": "lad.nl",
+            "source": "fbz.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
-            "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-            "publishedDate": "01/12/2026 11:30",
-            "source": "fbz.nl",
-            "category": "Vakbonden",
-            "feed_label": "Alert Gehandicaptenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
+                    "source": "fbz.nl",
+                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+                    "publishedDate": "01/12/2026 11:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1409,7 +1413,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1681,24 +1685,6 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-            "publishedDate": "30/11/2026 13:55",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
