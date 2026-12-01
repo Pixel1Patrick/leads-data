@@ -9,7 +9,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
@@ -615,10 +615,10 @@
             "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
             "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
             "publishedDate": "30/11/2026 20:31",
-            "source": "ad.nl, bd.nl, pzc.nl",
+            "source": "ad.nl, bd.nl, pzc.nl, rodi.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
@@ -631,6 +631,12 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/altena/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
                     "publishedDate": "30/11/2026 16:06"
+                },
+                {
+                    "title": "Rijdende bus als huisartsenpost in Andijk? De dorpsraad noemt het een dieptepunt | Rodi",
+                    "source": "rodi.nl",
+                    "link": "https://www.rodi.nl/medemblik/nieuws/513936/rijdende-bus-als-huisartsenpost-in-andijk-de-dorpsraad-noemt-het-een-dieptepunt",
+                    "publishedDate": "30/11/2026 14:44"
                 }
             ],
             "belangrijkheid": 0
@@ -1115,17 +1121,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Rijdende bus als huisartsenpost in Andijk? De dorpsraad noemt het een dieptepunt | Rodi",
-            "link": "https://www.rodi.nl/medemblik/nieuws/513936/rijdende-bus-als-huisartsenpost-in-andijk-de-dorpsraad-noemt-het-een-dieptepunt",
-            "publishedDate": "30/11/2026 14:44",
-            "source": "rodi.nl",
-            "category": "Overig",
-            "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "&quot;Neem kleine stapjes als het moet, maar zet een stap\u201d - EpilepsieNL",
             "link": "https://www.epilepsie.nl/ervaringsverhalen/ervaringsverhaal-ashan/",
             "publishedDate": "30/11/2026 14:32",
@@ -1154,7 +1149,7 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1286,11 +1281,18 @@
             "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
             "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
             "publishedDate": "30/11/2026 12:38",
-            "source": "veluwefm.nl",
+            "source": "putten.nl, veluwefm.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
+                    "source": "putten.nl",
+                    "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
+                    "publishedDate": "30/11/2026 09:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1466,34 +1468,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Gardeners maakt medicijnkloof tastbaar voor Aidsfonds - Marketing Report",
-            "link": "https://marketingreport.nl/gardeners-maakt-medicijnkloof-tastbaar-voor-aidsfonds",
-            "publishedDate": "30/11/2026 10:23",
-            "source": "marketingreport.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Achter de voordeur van pleegzorg: Haarlemse expositie vertelt persoonlijke verhalen | Rodi",
             "link": "https://www.rodi.nl/haarlem/nieuws/513941/achter-de-voordeur-van-pleegzorg-haarlemse-expositie-vertelt-persoonlijke-verhalen",
             "publishedDate": "30/11/2026 10:20",
             "source": "rodi.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "UCB op recordkoers na tegenvaller bij rivaliserend Novartis-medicijn - De Tijd",
-            "link": "https://www.tijd.be/ondernemen/farma-biotech/ucb-op-recordkoers-na-tegenvaller-bij-rivaliserend-novartis-medicijn/10707486.html",
-            "publishedDate": "30/11/2026 10:13",
-            "source": "tijd.be",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1532,23 +1512,23 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
-            "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
-            "publishedDate": "30/11/2026 09:11",
-            "source": "putten.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Yunis begon achter een parkeerplaats, maar is nu volgeboekt: 'Werkendammers sluiten je ...",
             "link": "https://www.bd.nl/altena/yunis-begon-achter-een-parkeerplaats-maar-is-nu-volgeboekt-werkendammers-sluiten-je-in-hun-hart-als-je-hard-werkt~a5d3a9119/",
             "publishedDate": "30/11/2026 08:54",
             "source": "bd.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Longfonds investeert 1,2 miljoen in longweefselherstel",
+            "link": "https://www.longfonds.nl/nieuws/longfonds-investeert-12-miljoen-longweefselherstel",
+            "publishedDate": "30/11/2026 08:34",
+            "source": "longfonds.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
