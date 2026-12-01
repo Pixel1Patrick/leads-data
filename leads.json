@@ -53,7 +53,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
@@ -485,7 +485,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
@@ -655,19 +655,25 @@
             "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
             "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
             "publishedDate": "30/11/2026 22:13",
-            "source": "drimble.nl, parool.nl",
+            "source": "drimble.nl, nos.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
                     "source": "parool.nl",
                     "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
                     "publishedDate": "30/11/2026 21:50"
+                },
+                {
+                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+                    "publishedDate": "30/11/2026 18:05"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Gerda (62) zet gasflessen in de bus van twee 'aardige jongens', dan rijdt de politie ze klem",
@@ -817,20 +823,9 @@
             "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-            "publishedDate": "30/11/2026 18:05",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorgorganisatie Antonia bindt bijna 200 vrijwilligers in Achterhoek - Head Topics",
@@ -1064,7 +1059,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Met vijfdelige serie 'Ongekend' wil VGN gehandicaptenzorg zichtbaar maken",
@@ -1081,11 +1076,18 @@
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1106,17 +1108,6 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-            "publishedDate": "30/11/2026 15:30",
-            "source": "infinance.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1352,17 +1343,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "FvD blikt terug op roerige raadsvergadering: zwembad De Hoorn, jeugdzorg en ... - nieuws in alphen",
-            "link": "https://www.nieuwsinalphen.nl/regio-nieuws/params/post/5356508/fvd-blikt-terug-op-roerige-raadsvergadering-zwembad-de-hoorn-jeugdzorg-en-v",
-            "publishedDate": "30/11/2026 12:40",
-            "source": "nieuwsinalphen.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
             "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
             "publishedDate": "30/11/2026 12:38",
@@ -1466,17 +1446,6 @@
                     "publishedDate": "30/11/2026 12:08"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ter Tafel \u2013 Te weinig scholen in Ede, maar ook te weinig geld naar jeugdzorg - XON",
-            "link": "https://xon.nu/nieuws/ter-tafel-te-weinig-scholen-in-ede-maar-ook-te-weinig-geld-naar-jeugdzorg/",
-            "publishedDate": "30/11/2026 12:03",
-            "source": "xon.nu",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1598,7 +1567,7 @@
             "feed_label": "Alert zorgpersoneel",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[Artikel] De buurt als fundament voor waardevol ouder worden",
