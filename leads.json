@@ -403,19 +403,15 @@
             "source": "nl.indeed.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
-            "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
-            "publishedDate": "30/11/2026 23:52",
-            "source": "nl.indeed.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
+                    "source": "nl.indeed.com",
+                    "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
+                    "publishedDate": "30/11/2026 23:52"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -619,10 +615,10 @@
             "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
             "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
             "publishedDate": "30/11/2026 20:31",
-            "source": "ad.nl, bd.nl, pzc.nl, rodi.nl",
+            "source": "ad.nl, bd.nl, pzc.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
@@ -635,12 +631,6 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/altena/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
                     "publishedDate": "30/11/2026 16:06"
-                },
-                {
-                    "title": "Rijdende bus als huisartsenpost in Andijk? De dorpsraad noemt het een dieptepunt | Rodi",
-                    "source": "rodi.nl",
-                    "link": "https://www.rodi.nl/medemblik/nieuws/513936/rijdende-bus-als-huisartsenpost-in-andijk-de-dorpsraad-noemt-het-een-dieptepunt",
-                    "publishedDate": "30/11/2026 14:44"
                 }
             ],
             "belangrijkheid": 0
@@ -1125,6 +1115,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Rijdende bus als huisartsenpost in Andijk? De dorpsraad noemt het een dieptepunt | Rodi",
+            "link": "https://www.rodi.nl/medemblik/nieuws/513936/rijdende-bus-als-huisartsenpost-in-andijk-de-dorpsraad-noemt-het-een-dieptepunt",
+            "publishedDate": "30/11/2026 14:44",
+            "source": "rodi.nl",
+            "category": "Overig",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "&quot;Neem kleine stapjes als het moet, maar zet een stap\u201d - EpilepsieNL",
             "link": "https://www.epilepsie.nl/ervaringsverhalen/ervaringsverhaal-ashan/",
             "publishedDate": "30/11/2026 14:32",
@@ -1285,11 +1286,18 @@
             "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
             "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
             "publishedDate": "30/11/2026 12:38",
-            "source": "veluwefm.nl",
+            "source": "putten.nl, veluwefm.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
+                    "source": "putten.nl",
+                    "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
+                    "publishedDate": "30/11/2026 09:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1509,17 +1517,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Megakerk van George Bush verlaat kerkverband, econoom vreest voor kleine gemeenten",
-            "link": "https://cvandaag.nl/112745-megakerk-van-george-bush-verlaat-kerkverband-econoom-vreest-voor-kleine-gemeenten",
-            "publishedDate": "30/11/2026 09:38",
-            "source": "cvandaag.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "&quot;In december is het al bijna te laat&quot;: 1.000 studenten van Thomas More op grootste ...",
             "link": "https://news.thomasmore.be/in-december-is-het-al-bijna-te-laat-1000-studenten-van-thomas-more-op-grootste-zorgbeurs-van-de-kempen",
             "publishedDate": "30/11/2026 09:37",
@@ -1537,28 +1534,6 @@
             "source": "nieuws.umcg.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kerstworkshop bij Aktief brengt creativiteit en ontmoeting samen - RTV Slingeland",
-            "link": "https://www.rtvslingeland.nl/nieuws/kerstworkshop-bij-aktief-brengt-creativiteit-en-ontmoeting-samen",
-            "publishedDate": "30/11/2026 09:24",
-            "source": "rtvslingeland.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
-            "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
-            "publishedDate": "30/11/2026 09:11",
-            "source": "putten.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
