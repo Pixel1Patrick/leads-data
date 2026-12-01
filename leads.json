@@ -91,7 +91,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Martini Ziekenhuis stopt gedeeltelijk met nieuwe verwijzingen voor gynaecologische klachten",
@@ -102,7 +102,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Katwijkse apotheker reikt de Gouden Zetpil uit aan Zilveren Kruis - Leidsch Dagblad",
@@ -141,10 +141,10 @@
             "title": "Activiteiten failliet Modern Care Jeugdzorg voortgezet door branchegenoot (die zelf ook niet ...",
             "link": "https://drimble.nl/regio/gelderland/achterhoek/108771202/activiteiten-failliet-modern-care-jeugdzorg-voortgezet-door-branchegenoot-die-zelf-ook-niet-al-te-solide-is.html",
             "publishedDate": "01/12/2026 17:49",
-            "source": "drimble.nl, gelderlander.nl, tubantia.nl",
+            "source": "drimble.nl, gelderlander.nl, nl.headtopics.com, tubantia.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Activiteiten failliet Modern Care Jeugdzorg voortgezet door branchegenoot (die zelf ook niet ...",
@@ -157,6 +157,18 @@
                     "source": "gelderlander.nl",
                     "link": "https://www.gelderlander.nl/enschede/activiteiten-failliet-modern-care-jeugdzorg-voortgezet-door-branchegenoot-die-zelf-ook-niet-al-te-solide-is~aa9215a3/",
                     "publishedDate": "01/12/2026 17:34"
+                },
+                {
+                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/groningen/groningen-stad/108761028/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp.html",
+                    "publishedDate": "30/11/2026 19:52"
+                },
+                {
+                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp | Nederland",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-90322484",
+                    "publishedDate": "30/11/2026 18:39"
                 }
             ],
             "belangrijkheid": 0
@@ -208,7 +220,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 10,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
@@ -227,42 +239,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
                     "publishedDate": "01/12/2026 15:47"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
-                    "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
-                    "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-                    "publishedDate": "30/11/2026 13:55"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
-                    "publishedDate": "30/11/2026 12:08"
-                },
-                {
-                    "title": "Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/41034746-d0bf-486d-85b2-caffdb4421e8",
-                    "publishedDate": "30/11/2026 12:08"
                 }
             ],
             "belangrijkheid": 0
@@ -465,11 +441,24 @@
             "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
             "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
             "publishedDate": "01/12/2026 16:11",
-            "source": "metronieuws.nl",
+            "source": "metronieuws.nl, persportaal.anp.nl, zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
+                    "source": "zorgwijzer.nl",
+                    "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
+                    "publishedDate": "01/12/2026 14:04"
+                },
+                {
+                    "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed of heb je minder keuze",
+                    "source": "persportaal.anp.nl",
+                    "link": "https://persportaal.anp.nl/artikel/a738d632-beac-4999-892e-0bfa447367fe/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-of-heb-je-minder-keuze",
+                    "publishedDate": "01/12/2026 06:15"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -521,7 +510,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Keijzer stelt vragen over medicijntekorten | Tweede Kamer der Staten-Generaal",
@@ -532,7 +521,7 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "De bondgenoten-Anouk blijft langer in ziekenhuis na onderzoeken - De Telegraaf",
@@ -691,28 +680,16 @@
             "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit - AD",
             "link": "https://www.ad.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
             "publishedDate": "01/12/2026 15:01",
-            "source": "ad.nl, fbz.nl, lad.nl, tubantia.nl",
+            "source": "ad.nl, tubantia.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit",
                     "source": "tubantia.nl",
                     "link": "https://www.tubantia.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
                     "publishedDate": "01/12/2026 13:02"
-                },
-                {
-                    "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
-                    "source": "lad.nl",
-                    "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-                    "publishedDate": "01/12/2026 11:33"
-                },
-                {
-                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
-                    "source": "fbz.nl",
-                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-                    "publishedDate": "01/12/2026 11:30"
                 }
             ],
             "belangrijkheid": 1
@@ -773,6 +750,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
+            "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
+            "publishedDate": "01/12/2026 14:32",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
+                    "publishedDate": "01/12/2026 14:32"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Opinie: 'Betaalbare zorgpremie betekent keuzes maken' | Praat mee | AD.nl",
             "link": "https://www.ad.nl/praat-mee/opinie-betaalbare-zorgpremie-betekent-keuzes-maken~a60e0070/",
             "publishedDate": "01/12/2026 14:31",
@@ -828,24 +823,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
-            "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
-            "publishedDate": "01/12/2026 14:04",
-            "source": "persportaal.anp.nl, zorgwijzer.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed of heb je minder keuze",
-                    "source": "persportaal.anp.nl",
-                    "link": "https://persportaal.anp.nl/artikel/a738d632-beac-4999-892e-0bfa447367fe/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-of-heb-je-minder-keuze",
-                    "publishedDate": "01/12/2026 06:15"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nieuw kennisplatform SPARKHub helpt onderzoekers met verduurzamen - NWO",
             "link": "https://www.nwo.nl/nieuws/nieuw-kennisplatform-sparkhub-helpt-onderzoekers-met-verduurzamen",
             "publishedDate": "01/12/2026 14:04",
@@ -893,11 +870,18 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl",
+            "source": "drimble.nl, noordhollandsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+                    "source": "noordhollandsdagblad.nl",
+                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+                    "publishedDate": "01/12/2026 13:22"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -907,17 +891,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-            "publishedDate": "01/12/2026 13:22",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1099,6 +1072,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
+            "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+            "publishedDate": "01/12/2026 11:33",
+            "source": "fbz.nl, lad.nl",
+            "category": "Vakbonden",
+            "feed_label": "LAD (vakbond)",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
+                    "source": "fbz.nl",
+                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+                    "publishedDate": "01/12/2026 11:30"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
             "link": "https://www.omroepvenray.nl/nieuws/item/5349-venray-woont-20-2-km-van-de-huisartsenpost-verst-van-limburg",
             "publishedDate": "01/12/2026 11:27",
@@ -1228,7 +1219,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1530,44 +1521,32 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - Drimble",
-            "link": "https://drimble.nl/regio/groningen/groningen-stad/108761028/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp.html",
-            "publishedDate": "30/11/2026 19:52",
-            "source": "drimble.nl, nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp | Nederland",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-90322484",
-                    "publishedDate": "30/11/2026 18:39"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
             "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
             "publishedDate": "30/11/2026 16:34",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1575,7 +1554,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Arnhem stopt wildgroei aan overlastgevende woonvormen met vergunningsplicht",
@@ -1608,6 +1587,42 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+            "publishedDate": "30/11/2026 13:55",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
+            "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
+            "publishedDate": "30/11/2026 12:08",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/41034746-d0bf-486d-85b2-caffdb4421e8",
+                    "publishedDate": "30/11/2026 12:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
