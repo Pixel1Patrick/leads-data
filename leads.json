@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Beleidsregels indicatiestelling Wlz 2027",
+            "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_11",
+            "publishedDate": "01/12/2026 11:48",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende",
             "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
             "publishedDate": "01/12/2026 11:33",
@@ -18,17 +29,6 @@
             "source": "omroepvenray.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
-            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_124",
-            "publishedDate": "01/12/2026 11:19",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -81,42 +81,11 @@
             "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
             "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
             "publishedDate": "01/12/2026 10:34",
-            "source": "jeugdjournaal.nl, nl.headtopics.com, nos.nl, omroepzeeland.nl, reddit.com, rijnmond.nl",
+            "source": "jeugdjournaal.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
-                    "source": "rijnmond.nl",
-                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
-                    "publishedDate": "01/12/2026 09:49"
-                },
-                {
-                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
-                    "source": "omroepzeeland.nl",
-                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
-                    "publishedDate": "01/12/2026 06:27"
-                },
-                {
-                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
-                    "source": "reddit.com",
-                    "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
-                    "publishedDate": "01/12/2026 01:07"
-                },
-                {
-                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2641740-ziekenhuis-op-goeree-overflakkee-krijgt-operatierobot-dankzij-erfenis-witloftelers",
-                    "publishedDate": "01/12/2026 00:39"
-                },
-                {
-                    "title": "Erkenning van Hagens-broers: Chirurgenrobot voor Van Weel-Bethesda Ziekenhuis",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/erkenning-van-hagens-broers-chirurgenrobot-voor-van-90329588",
-                    "publishedDate": "01/12/2026 00:58"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -128,7 +97,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
@@ -137,6 +106,17 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
+            "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
+            "publishedDate": "01/12/2026 09:49",
+            "source": "rijnmond.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -251,18 +231,11 @@
             "title": "Auto botst tegen boom in Emmen, passagier gewond naar het ziekenhuis - DVHN",
             "link": "https://www.dvhn.nl/regio/groningen/auto-botst-tegen-boom-in-emmen-passagier-gewond-naar-het-ziekenhuis/158547837.html",
             "publishedDate": "01/12/2026 07:07",
-            "source": "dvhn.nl, rtvdrenthe.nl",
+            "source": "dvhn.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Auto botst tegen boom in Emmen, man (80) ernstig gewond - RTV Drenthe",
-                    "source": "rtvdrenthe.nl",
-                    "link": "https://www.rtvdrenthe.nl/nieuws/18990885/auto-botst-tegen-boom-in-emmen-man-80-ernstig-gewond",
-                    "publishedDate": "01/12/2026 03:21"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -272,6 +245,17 @@
             "source": "eenvandaag.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
+            "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
+            "publishedDate": "01/12/2026 06:27",
+            "source": "omroepzeeland.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -372,6 +356,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Auto botst tegen boom in Emmen, man (80) ernstig gewond - RTV Drenthe",
+            "link": "https://www.rtvdrenthe.nl/nieuws/18990885/auto-botst-tegen-boom-in-emmen-man-80-ernstig-gewond",
+            "publishedDate": "01/12/2026 03:21",
+            "source": "rtvdrenthe.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Wapens niet welkom - RD",
             "link": "https://www.rd.nl/artikel/wapens-niet-welkom",
             "publishedDate": "01/12/2026 02:57",
@@ -449,10 +444,39 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
+            "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
+            "publishedDate": "01/12/2026 01:07",
+            "source": "nos.nl, reddit.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641740-ziekenhuis-op-goeree-overflakkee-krijgt-operatierobot-dankzij-erfenis-witloftelers",
+                    "publishedDate": "01/12/2026 00:39"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Nieuwe houten kinderambulance van RZ Tienen maakt ziekenhuisrit voor pati\u00ebntjes minder ...",
             "link": "https://www.nieuwsblad.be/regio/vlaams-brabant/oost-brabant/tienen/nieuwe-houten-kinderambulance-van-rz-tienen-maakt-ziekenhuisrit-voor-patientjes-minder-spannend/165144372.html",
             "publishedDate": "01/12/2026 01:04",
             "source": "nieuwsblad.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Erkenning van Hagens-broers: Chirurgenrobot voor Van Weel-Bethesda Ziekenhuis",
+            "link": "https://nl.headtopics.com/news/erkenning-van-hagens-broers-chirurgenrobot-voor-van-90329588",
+            "publishedDate": "01/12/2026 00:58",
+            "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
@@ -920,26 +944,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-            "publishedDate": "30/11/2026 16:30",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+                    "publishedDate": "30/11/2026 16:30"
+                },
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
