@@ -1,6 +1,39 @@
 {
     "artikelen": [
         {
+            "title": "Beleidsregels indicatiestelling Wlz 2027",
+            "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_14",
+            "publishedDate": "01/12/2026 12:54",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
+            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_128",
+            "publishedDate": "01/12/2026 12:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Uitstelbrief op Kamervragen van de leden Neijenhuis (D66) en Patijn (PRO) over het FNV-rapport 'Onderzoek PTSS in Zorg en Welzijn'",
+            "link": "https://open.overheid.nl/details/6893e759-f6be-45cc-be1f-32b414e221db",
+            "publishedDate": "01/12/2026 12:36",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Uitstelbrief antwoorden Kamervragen over de brief Reactie op een burgerbrief over noodkreet Noodklok uit de verpleeghuiszorg 18 zorgvragers 1 verzorgende Is dit het nieuwe normaal?",
             "link": "https://open.overheid.nl/details/5a57657f-0043-4fc4-bd04-9dcc141aefba",
             "publishedDate": "01/12/2026 12:21",
@@ -18,17 +51,6 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
-            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_126",
-            "publishedDate": "01/12/2026 12:03",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -53,7 +75,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
@@ -70,11 +92,18 @@
             "title": "Ziekenhuis en winkelcentrum straks makkelijker bereikbaar door nieuwe buurtbus",
             "link": "https://www.omroepwest.nl/verkeer/5178563/ziekenhuis-en-winkelcentrum-straks-makkelijker-bereikbaar-door-nieuwe-buurtbus",
             "publishedDate": "01/12/2026 11:06",
-            "source": "omroepwest.nl",
+            "source": "omroepwest.nl, veluwefm.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
+                    "source": "veluwefm.nl",
+                    "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
+                    "publishedDate": "30/11/2026 12:38"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -125,11 +154,30 @@
             "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
             "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
             "publishedDate": "01/12/2026 10:34",
-            "source": "jeugdjournaal.nl",
+            "source": "jeugdjournaal.nl, omroepzeeland.nl, reddit.com, rijnmond.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
+                    "source": "rijnmond.nl",
+                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
+                    "publishedDate": "01/12/2026 09:49"
+                },
+                {
+                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
+                    "source": "omroepzeeland.nl",
+                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
+                    "publishedDate": "01/12/2026 06:27"
+                },
+                {
+                    "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
+                    "source": "reddit.com",
+                    "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
+                    "publishedDate": "01/12/2026 01:07"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -150,17 +198,6 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
-            "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
-            "publishedDate": "01/12/2026 09:49",
-            "source": "rijnmond.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -275,11 +312,18 @@
             "title": "Auto botst tegen boom in Emmen, passagier gewond naar het ziekenhuis - DVHN",
             "link": "https://www.dvhn.nl/regio/groningen/auto-botst-tegen-boom-in-emmen-passagier-gewond-naar-het-ziekenhuis/158547837.html",
             "publishedDate": "01/12/2026 07:07",
-            "source": "dvhn.nl",
+            "source": "dvhn.nl, rtvdrenthe.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Auto botst tegen boom in Emmen, man (80) ernstig gewond - RTV Drenthe",
+                    "source": "rtvdrenthe.nl",
+                    "link": "https://www.rtvdrenthe.nl/nieuws/18990885/auto-botst-tegen-boom-in-emmen-man-80-ernstig-gewond",
+                    "publishedDate": "01/12/2026 03:21"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -289,17 +333,6 @@
             "source": "eenvandaag.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
-            "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
-            "publishedDate": "01/12/2026 06:27",
-            "source": "omroepzeeland.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -400,17 +433,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Auto botst tegen boom in Emmen, man (80) ernstig gewond - RTV Drenthe",
-            "link": "https://www.rtvdrenthe.nl/nieuws/18990885/auto-botst-tegen-boom-in-emmen-man-80-ernstig-gewond",
-            "publishedDate": "01/12/2026 03:21",
-            "source": "rtvdrenthe.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Wapens niet welkom - RD",
             "link": "https://www.rd.nl/artikel/wapens-niet-welkom",
             "publishedDate": "01/12/2026 02:57",
@@ -485,18 +507,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
-            "link": "https://www.reddit.com/r/nietdespeld/comments/1y9o6k9/ziekenhuis_op_goereeoverflakkee_krijgt/",
-            "publishedDate": "01/12/2026 01:07",
-            "source": "reddit.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Nieuwe houten kinderambulance van RZ Tienen maakt ziekenhuisrit voor pati\u00ebntjes minder ...",
@@ -538,19 +549,15 @@
             "source": "nl.indeed.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
-            "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
-            "publishedDate": "30/11/2026 23:52",
-            "source": "nl.indeed.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Gelre ziekenhuizen--salarissen in Nederland | Indeed.com",
+                    "source": "nl.indeed.com",
+                    "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries?job_category=socialscience",
+                    "publishedDate": "30/11/2026 23:52"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -604,19 +611,15 @@
             "source": "kijk.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Medisch Centrum West: De ALS-diagnose van zijn vrouw zet de wereld van Ferry op zijn kop - KIJK",
-            "link": "https://www.kijk.nl/programmas/medisch-centrum-west/kKbmMjpxAEsNbl",
-            "publishedDate": "30/11/2026 22:23",
-            "source": "kijk.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Medisch Centrum West: De ALS-diagnose van zijn vrouw zet de wereld van Ferry op zijn kop - KIJK",
+                    "source": "kijk.nl",
+                    "link": "https://www.kijk.nl/programmas/medisch-centrum-west/kKbmMjpxAEsNbl",
+                    "publishedDate": "30/11/2026 22:23"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -659,19 +662,25 @@
             "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
             "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
             "publishedDate": "30/11/2026 22:13",
-            "source": "drimble.nl, parool.nl",
+            "source": "drimble.nl, nos.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
                     "source": "parool.nl",
                     "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
                     "publishedDate": "30/11/2026 21:50"
+                },
+                {
+                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+                    "publishedDate": "30/11/2026 18:05"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Gerda (62) zet gasflessen in de bus van twee 'aardige jongens', dan rijdt de politie ze klem",
@@ -824,17 +833,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-            "publishedDate": "30/11/2026 18:05",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Zorgorganisatie Antonia bindt bijna 200 vrijwilligers in Achterhoek - Head Topics",
@@ -1062,17 +1060,24 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1093,17 +1098,6 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-            "publishedDate": "30/11/2026 15:30",
-            "source": "infinance.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1323,17 +1317,6 @@
             "source": "nieuwsblad.be",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
-            "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
-            "publishedDate": "30/11/2026 12:38",
-            "source": "veluwefm.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1592,17 +1575,6 @@
                     "publishedDate": "27/11/2026 17:28"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
-            "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-            "publishedDate": "27/11/2026 17:18",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
