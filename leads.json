@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
+            "link": "https://nu91.nl/nieuws/775-opiniestuk-overlevingsstand-belemmert-toekomstbestendige-zorg",
+            "publishedDate": "01/12/2026 13:55",
+            "source": "nu91.nl",
+            "category": "Vakbonden",
+            "feed_label": "NU91",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Beleidsregels indicatiestelling Wlz 2027",
             "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_16",
             "publishedDate": "01/12/2026 13:16",
@@ -92,52 +103,16 @@
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - AD",
             "link": "https://www.ad.nl/vlissingen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
             "publishedDate": "01/12/2026 12:01",
-            "source": "ad.nl, pzc.nl",
+            "source": "ad.nl, pzc.nl, reddit.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
                     "source": "pzc.nl",
                     "link": "https://www.pzc.nl/terneuzen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
                     "publishedDate": "01/12/2026 09:34"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ziekenhuis koopt robot van erfenis van witloftelers - GroentenNieuws.nl",
-            "link": "https://www.groentennieuws.nl/article/9898208/ziekenhuis-koopt-robot-van-erfenis-van-witloftelers/",
-            "publishedDate": "01/12/2026 12:01",
-            "source": "groentennieuws.nl, jeugdjournaal.nl, omroepzeeland.nl, radiosd.nl, reddit.com, rijnmond.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
-                    "source": "jeugdjournaal.nl",
-                    "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
-                    "publishedDate": "01/12/2026 10:34"
-                },
-                {
-                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
-                    "source": "rijnmond.nl",
-                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
-                    "publishedDate": "01/12/2026 09:49"
-                },
-                {
-                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
-                    "source": "radiosd.nl",
-                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
-                    "publishedDate": "01/12/2026 09:17"
-                },
-                {
-                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
-                    "source": "omroepzeeland.nl",
-                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
-                    "publishedDate": "01/12/2026 06:27"
                 },
                 {
                     "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
@@ -146,6 +121,17 @@
                     "publishedDate": "01/12/2026 01:07"
                 }
             ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Ziekenhuis koopt robot van erfenis van witloftelers - GroentenNieuws.nl",
+            "link": "https://www.groentennieuws.nl/article/9898208/ziekenhuis-koopt-robot-van-erfenis-van-witloftelers/",
+            "publishedDate": "01/12/2026 12:01",
+            "source": "groentennieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -267,6 +253,36 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
+            "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
+            "publishedDate": "01/12/2026 10:34",
+            "source": "jeugdjournaal.nl, omroepzeeland.nl, radiosd.nl, rijnmond.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
+                    "source": "rijnmond.nl",
+                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
+                    "publishedDate": "01/12/2026 09:49"
+                },
+                {
+                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
+                    "source": "radiosd.nl",
+                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
+                    "publishedDate": "01/12/2026 09:17"
+                },
+                {
+                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
+                    "source": "omroepzeeland.nl",
+                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
+                    "publishedDate": "01/12/2026 06:27"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -401,11 +417,30 @@
             "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
             "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
             "publishedDate": "01/12/2026 07:27",
-            "source": "gemeente.nu",
+            "source": "drimble.nl, gemeente.nu, nos.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
+                    "publishedDate": "30/11/2026 22:13"
+                },
+                {
+                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
+                    "source": "parool.nl",
+                    "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
+                    "publishedDate": "30/11/2026 21:50"
+                },
+                {
+                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+                    "publishedDate": "30/11/2026 18:05"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -713,24 +748,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
-            "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
-            "publishedDate": "30/11/2026 22:13",
-            "source": "drimble.nl, parool.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
-                    "source": "parool.nl",
-                    "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
-                    "publishedDate": "30/11/2026 21:50"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Gerda (62) zet gasflessen in de bus van twee 'aardige jongens', dan rijdt de politie ze klem",
             "link": "https://www.ad.nl/nunspeet/gerda-62-zet-gasflessen-in-de-bus-van-twee-aardige-jongens-dan-rijdt-de-politie-ze-klem~aebdb2a8/",
             "publishedDate": "30/11/2026 21:57",
@@ -881,17 +898,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-            "publishedDate": "30/11/2026 18:05",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Zorgorganisatie Antonia bindt bijna 200 vrijwilligers in Achterhoek - Head Topics",
