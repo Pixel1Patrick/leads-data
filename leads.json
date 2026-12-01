@@ -1,12 +1,34 @@
 {
     "artikelen": [
         {
+            "title": "Uitstelbrief antwoorden Kamervragen over de brief Reactie op een burgerbrief over noodkreet Noodklok uit de verpleeghuiszorg 18 zorgvragers 1 verzorgende Is dit het nieuwe normaal?",
+            "link": "https://open.overheid.nl/details/5a57657f-0043-4fc4-bd04-9dcc141aefba",
+            "publishedDate": "01/12/2026 12:21",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Bertho Nieboer benoemd tot nieuwe voorzitter LAD",
             "link": "https://www.lad.nl/bertho-nieboer-nieuwe-voorzitter-lad/",
             "publishedDate": "01/12/2026 12:05",
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
+            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_126",
+            "publishedDate": "01/12/2026 12:03",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -23,17 +45,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Beleidsregels indicatiestelling Wlz 2027",
-            "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_11",
-            "publishedDate": "01/12/2026 11:48",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
             "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
             "publishedDate": "01/12/2026 11:33",
@@ -42,7 +53,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
@@ -141,7 +152,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
@@ -691,7 +702,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Noord-Beveland geeft alle meisjes van 14 tot 18 jaar gratis persoonlijk noodalarm - AD",
@@ -951,20 +962,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1038,7 +1055,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Met vijfdelige serie 'Ongekend' wil VGN gehandicaptenzorg zichtbaar maken",
@@ -1151,7 +1168,7 @@
                     "publishedDate": "30/11/2026 15:06"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Personeelstekort raakt reformatorische gehandicaptenzorg: \u201eBelangrijk dat bewoners met ... - RD",
@@ -1235,7 +1252,7 @@
                     "publishedDate": "30/11/2026 13:30"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen en eerdere toezeggingen",
@@ -1253,7 +1270,7 @@
                     "publishedDate": "30/11/2026 13:47"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Is de term 'persoon met onbegrepen gedrag' altijd terecht? - Actief Media",
@@ -1443,7 +1460,7 @@
                     "publishedDate": "30/11/2026 12:08"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Ter Tafel \u2013 Te weinig scholen in Ede, maar ook te weinig geld naar jeugdzorg - XON",
@@ -1609,17 +1626,6 @@
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over verzoek reactie op Onderwijscoalitie Zuid-West",
             "link": "https://open.overheid.nl/details/c162df85-bc3a-4816-8312-5e8bdddd26e3",
-            "publishedDate": "27/11/2026 17:18",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Reactie op brief over noodzaak om te investeren in onderwijs gedurende de transformatie van de gesloten jeugdhulp",
-            "link": "https://open.overheid.nl/details/4cedd73f-10bc-483d-b9d0-31461f8e6850",
             "publishedDate": "27/11/2026 17:18",
             "source": "open.overheid.nl",
             "category": "VWS",
