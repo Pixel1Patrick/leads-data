@@ -29,25 +29,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
                     "publishedDate": "01/12/2026 15:47"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen en eerdere toezeggingen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/cab3cc93-e486-4757-8354-325b5672476d",
-                    "publishedDate": "30/11/2026 13:47"
-                },
-                {
-                    "title": "[Kamer-antwoorden] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen en eerdere toezeggingen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
-                    "publishedDate": "30/11/2026 13:47"
                 }
             ],
             "belangrijkheid": 0
@@ -141,7 +129,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "'Niemand sluit iemand voor zijn plezier op', hoogleraar kijkt hoe dwang in de ggz minder kan | ED.nl",
@@ -774,7 +762,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -924,7 +912,7 @@
             "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Auto botst tegen boom in Emmen, passagier gewond naar het ziekenhuis - DVHN",
@@ -1164,7 +1152,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Noord-Beveland geeft alle meisjes van 14 tot 18 jaar gratis persoonlijk noodalarm - AD",
@@ -1470,17 +1458,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "DSW-topman waarschuwt voor zorgpremie van 200 euro: 'Waar eindigt dit?' - YouTube",
-            "link": "https://www.youtube.com/watch?v=ArG8-d60t0k",
-            "publishedDate": "30/11/2026 16:01",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "LAD en SBOH komen tot een nieuwe cao",
             "link": "https://www.lad.nl/lad-en-sboh-komen-tot-een-nieuwe-cao/",
             "publishedDate": "30/11/2026 15:55",
@@ -1500,24 +1477,6 @@
             "feed_label": "VGN Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
-            "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
-            "publishedDate": "30/11/2026 15:53",
-            "source": "infinance.nl, overstappen.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-                    "source": "infinance.nl",
-                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-                    "publishedDate": "30/11/2026 15:30"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
@@ -1598,17 +1557,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Dit zijn de beste zorgverzekeringen voor chronisch zieken in 2027 - Zorgwijzer",
-            "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/dit-zijn-de-beste-zorgverzekeringen-voor-chronisch-zieken-in-2027",
-            "publishedDate": "30/11/2026 14:02",
-            "source": "zorgwijzer.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
             "link": "https://www.lad.nl/zorg-van-de-zaak-colbe-maakt-inzet-bekend-voor-nieuwe-cao/",
             "publishedDate": "30/11/2026 14:01",
@@ -1633,6 +1581,24 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
                     "publishedDate": "30/11/2026 13:30"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen en eerdere toezeggingen",
+            "link": "https://open.overheid.nl/details/cab3cc93-e486-4757-8354-325b5672476d",
+            "publishedDate": "30/11/2026 13:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Kamer-antwoorden] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen en eerdere toezeggingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
+                    "publishedDate": "30/11/2026 13:47"
                 }
             ],
             "belangrijkheid": 0
@@ -1666,17 +1632,6 @@
             "source": "rug.nl",
             "category": "Overig",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "The Family ontwikkelt merkcampagne voor ONVZ - Marketing Report",
-            "link": "https://marketingreport.nl/the-family-ontwikkelt-merkcampagne-voor-onvz",
-            "publishedDate": "30/11/2026 12:34",
-            "source": "marketingreport.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1719,17 +1674,6 @@
                     "publishedDate": "30/11/2026 12:08"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "'Ook een kleine betalingsachterstand zorgpremie kan overstappen blokkeren'",
-            "link": "https://persportaal.anp.nl/artikel/d068ec8e-5245-4bd5-bca1-65fdb73adca3/ook-een-kleine-betalingsachterstand-zorgpremie-kan-overstappen-blokkeren",
-            "publishedDate": "30/11/2026 10:55",
-            "source": "persportaal.anp.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
