@@ -92,33 +92,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
-                    "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
-                    "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dd4c3f05-4494-487d-8fdf-736336cb1339",
-                    "publishedDate": "30/11/2026 16:27"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -180,16 +155,28 @@
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - AD",
             "link": "https://www.ad.nl/vlissingen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
             "publishedDate": "01/12/2026 12:01",
-            "source": "ad.nl, pzc.nl, reddit.com",
+            "source": "ad.nl, omroepzeeland.nl, pzc.nl, radiosd.nl, reddit.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
                     "source": "pzc.nl",
                     "link": "https://www.pzc.nl/terneuzen/vgz-sluit-ziekenhuis-in-knokke-uit-en-dat-kan-zeeuwse-patienten-geld-kosten~a3124504/",
                     "publishedDate": "01/12/2026 09:34"
+                },
+                {
+                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
+                    "source": "radiosd.nl",
+                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
+                    "publishedDate": "01/12/2026 09:17"
+                },
+                {
+                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
+                    "source": "omroepzeeland.nl",
+                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
+                    "publishedDate": "01/12/2026 06:27"
                 },
                 {
                     "title": "Ziekenhuis op Goeree-Overflakkee krijgt operatierobot dankzij erfenis witloftelers - Reddit",
@@ -354,30 +341,11 @@
             "title": "Ziekenhuis krijgt peperdure operatierobot cadeau van overleden broers",
             "link": "https://jeugdjournaal.nl/artikel/2641777-ziekenhuis-krijgt-peperdure-operatierobot-cadeau-van-overleden-broers",
             "publishedDate": "01/12/2026 10:34",
-            "source": "jeugdjournaal.nl, omroepzeeland.nl, radiosd.nl, rijnmond.nl",
+            "source": "jeugdjournaal.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
-                    "source": "rijnmond.nl",
-                    "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
-                    "publishedDate": "01/12/2026 09:49"
-                },
-                {
-                    "title": "Ziekenhuis in Dirksland koopt operatierobot van erfenis 'witlofbroers'",
-                    "source": "radiosd.nl",
-                    "link": "https://www.radiosd.nl/nieuwsbericht/ziekenhuis-in-dirksland-koopt-operatierobot-van-erfenis-witlofbroers/",
-                    "publishedDate": "01/12/2026 09:17"
-                },
-                {
-                    "title": "Witloftelers schenken driekwart miljoen voor hypermoderne robot in ziekenhuis Dirksland",
-                    "source": "omroepzeeland.nl",
-                    "link": "https://www.omroepzeeland.nl/nieuws/18993894/witloftelers-schenken-driekwart-miljoen-voor-hypermoderne-robot-in-ziekenhuis-dirksland",
-                    "publishedDate": "01/12/2026 06:27"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -414,6 +382,17 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Na een sober leven gaat de erfenis van deze broers naar het ziekenhuis: 750.000 euro",
+            "link": "https://www.rijnmond.nl/nieuws/2290323/na-een-sober-leven-gaat-de-erfenis-van-deze-broers-naar-het-ziekenhuis-750000-euro",
+            "publishedDate": "01/12/2026 09:49",
+            "source": "rijnmond.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Niet-planbare zorg: slimme afspraken voor de huisartsenpraktijk - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/dossier/EAKbe2649W30_00",
             "publishedDate": "01/12/2026 08:52",
@@ -439,10 +418,10 @@
             "title": "Reistijd naar dichtstbijzijnde ziekenhuis kan oplopen tot 46 minuten - Eemskrant.nl",
             "link": "https://www.eemskrant.nl/reistijd-naar-dichtstbijzijnde-ziekenhuis-kan-oplopen-tot-46-minuten/",
             "publishedDate": "01/12/2026 08:22",
-            "source": "eemskrant.nl, huisartsvandaag.nl, overstappen.nl",
+            "source": "ad.nl, bd.nl, eemskrant.nl, overstappen.nl, pzc.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Reistijd naar dichtstbijzijnde ziekenhuis kan oplopen tot 46 minuten | Overstappen.nl",
@@ -451,10 +430,22 @@
                     "publishedDate": "01/12/2026 00:06"
                 },
                 {
-                    "title": "Slechts 37% van de ziekenhuizen hebben contractbesprekingen met zorgverzekeraars afgerond",
-                    "source": "huisartsvandaag.nl",
-                    "link": "https://huisartsvandaag.nl/slechts-37-van-de-ziekenhuizen-hebben-contractbesprekingen-met-zorgverzekeraars-afgerond/",
-                    "publishedDate": "01/12/2026 00:06"
+                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
+                    "publishedDate": "30/11/2026 20:31"
+                },
+                {
+                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
+                    "source": "pzc.nl",
+                    "link": "https://www.pzc.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
+                    "publishedDate": "30/11/2026 16:37"
+                },
+                {
+                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ...",
+                    "source": "bd.nl",
+                    "link": "https://www.bd.nl/altena/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
+                    "publishedDate": "30/11/2026 16:06"
                 }
             ],
             "belangrijkheid": 0
@@ -733,6 +724,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Slechts 37% van de ziekenhuizen hebben contractbesprekingen met zorgverzekeraars afgerond",
+            "link": "https://huisartsvandaag.nl/slechts-37-van-de-ziekenhuizen-hebben-contractbesprekingen-met-zorgverzekeraars-afgerond/",
+            "publishedDate": "01/12/2026 00:06",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Gelre ziekenhuizen-Verpleegkundige (m/v)-salarissen in Gelderland | Indeed.com",
             "link": "https://nl.indeed.com/cmp/Gelre-Ziekenhuizen/salaries/Verpleegkundige-(m-v)/Gelderland",
             "publishedDate": "30/11/2026 23:53",
@@ -880,36 +882,6 @@
             "feed_label": "Alert Huisartsenpost",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
-            "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
-            "publishedDate": "30/11/2026 20:31",
-            "source": "ad.nl, bd.nl, infinance.nl, pzc.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
-                    "source": "pzc.nl",
-                    "link": "https://www.pzc.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
-                    "publishedDate": "30/11/2026 16:37"
-                },
-                {
-                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ...",
-                    "source": "bd.nl",
-                    "link": "https://www.bd.nl/altena/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
-                    "publishedDate": "30/11/2026 16:06"
-                },
-                {
-                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-                    "source": "infinance.nl",
-                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-                    "publishedDate": "30/11/2026 15:30"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
@@ -1118,6 +1090,36 @@
             "belangrijkheid": 0
         },
         {
+            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+            "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
+            "publishedDate": "30/11/2026 16:34",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
+                    "publishedDate": "30/11/2026 16:34"
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+                    "publishedDate": "30/11/2026 16:30"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dd4c3f05-4494-487d-8fdf-736336cb1339",
+                    "publishedDate": "30/11/2026 16:27"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Arnhem stopt wildgroei aan overlastgevende woonvormen met vergunningsplicht",
             "link": "https://stadszaken.nl/artikel/9701/arnhem-stopt-wildgroei-aan-overlastgevende-woonvormen-met-vergunningsplicht",
             "publishedDate": "30/11/2026 16:27",
@@ -1187,11 +1189,18 @@
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -2265,17 +2274,6 @@
             "source": "rijksoverheid.nl",
             "category": "Overig",
             "feed_label": "VWS Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "RIVM: Nederland schiet tekort in bevorderen gelijke kansen voor mensen met een beperking",
-            "link": "https://www.vgn.nl/nieuws/rivm-nederland-schiet-tekort-bevorderen-gelijke-kansen-voor-mensen-met-een-beperking",
-            "publishedDate": "17/11/2026 14:45",
-            "source": "vgn.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "VGN Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
