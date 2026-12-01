@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
+            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_124",
+            "publishedDate": "01/12/2026 11:19",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Auto belandt onder vrachtwagen in Naaldwijk, bestuurder naar ziekenhuis",
             "link": "https://www.hartvannederland.nl/112/ongeluk/videos/auto-belandt-onder-vrachtwagen-in-naaldwijk-bestuurder-naar-ziekenhuis",
             "publishedDate": "01/12/2026 10:57",
@@ -20,18 +31,7 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Beleidsregels indicatiestelling Wlz 2027",
-            "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_7",
-            "publishedDate": "01/12/2026 10:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Innovatie waardevol als de pati\u00ebnt profiteert - UMC Utrecht",
@@ -117,7 +117,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
@@ -721,29 +721,24 @@
             "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - Drimble",
             "link": "https://drimble.nl/regio/groningen/groningen-stad/108761028/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp.html",
             "publishedDate": "30/11/2026 19:52",
-            "source": "drimble.nl, nl.headtopics.com",
+            "source": "drimble.nl, limburger.nl, nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp | Nederland",
                     "source": "nl.headtopics.com",
                     "link": "https://nl.headtopics.com/news/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-90322484",
                     "publishedDate": "30/11/2026 18:39"
+                },
+                {
+                    "title": "Weer twee zorgverleners failliet - De Limburger",
+                    "source": "limburger.nl",
+                    "link": "https://www.limburger.nl/ondernemen-in-limburg/weer-twee-zorgverleners-failliet/165319308.html",
+                    "publishedDate": "30/11/2026 18:20"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Weer twee zorgverleners failliet - De Limburger",
-            "link": "https://www.limburger.nl/ondernemen-in-limburg/weer-twee-zorgverleners-failliet/165319308.html",
-            "publishedDate": "30/11/2026 18:20",
-            "source": "limburger.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -907,20 +902,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1011,11 +1012,18 @@
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1036,17 +1044,6 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-            "publishedDate": "30/11/2026 15:30",
-            "source": "infinance.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
