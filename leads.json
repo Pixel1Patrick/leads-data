@@ -118,17 +118,24 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "CellGemma voorspelt hoe cellen reageren op medicijnen - AI Wereld",
             "link": "https://aiwereld.nl/nieuws/google-cellgemma-cellen-medicijnen-kankeronderzoek",
             "publishedDate": "01/12/2026 22:41",
-            "source": "aiwereld.nl",
+            "source": "aiwereld.nl, pasqualepillitteri.it",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "DeepMind lanceert CellGemma, een open model dat celreacties op medicijnen voorspelt",
+                    "source": "pasqualepillitteri.it",
+                    "link": "https://pasqualepillitteri.it/nl/news/38406/cellgemma-deepmind-open-model-celreacties-medicijnen",
+                    "publishedDate": "01/12/2026 22:32"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -147,17 +154,6 @@
                     "publishedDate": "01/12/2026 22:14"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "DeepMind lanceert CellGemma, een open model dat celreacties op medicijnen voorspelt",
-            "link": "https://pasqualepillitteri.it/nl/news/38406/cellgemma-deepmind-open-model-celreacties-medicijnen",
-            "publishedDate": "01/12/2026 22:32",
-            "source": "pasqualepillitteri.it",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -456,11 +452,18 @@
             "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
             "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
             "publishedDate": "01/12/2026 19:14",
-            "source": "nl.headtopics.com",
+            "source": "nl.headtopics.com, rtvnoord.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
+                    "source": "rtvnoord.nl",
+                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
+                    "publishedDate": "01/12/2026 19:06"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -475,25 +478,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
-            "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
-            "publishedDate": "01/12/2026 19:06",
-            "source": "rtvnoord.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Barneveld kleurt blauw tijdens indrukwekkende tocht met 135 voertuigen voor zieke kinderen",
             "link": "https://112vallei.nl/blue-light-4-heroes-135-hulpverleningsvoertuigen-trekken-door-barneveld-voor-zieke-kinderen/",
             "publishedDate": "01/12/2026 19:05",
-            "source": "112vallei.nl",
+            "source": "112inbeeld.nl, 112vallei.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
+                    "source": "112inbeeld.nl",
+                    "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
+                    "publishedDate": "01/12/2026 18:54"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -519,17 +518,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
-            "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
-            "publishedDate": "01/12/2026 18:54",
-            "source": "112inbeeld.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Minister Sterk stelt onderzoek in naar plaatsing jongeren in omstreden gezinshuis Spanje",
             "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668095/minister-sterk-onderzoek-gezinshuis-soria-spanje-marteling",
             "publishedDate": "01/12/2026 18:33",
@@ -538,7 +526,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Antonius kijkt over ziekenhuisgrenzen heen: fusie met Nij Smellinghe moet ... - Omroep Flevoland",
@@ -1625,7 +1613,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[Nieuws] Stagetekort neemt toe, structurele bekostiging van opleiden blijft achter",
