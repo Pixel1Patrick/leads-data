@@ -48,10 +48,10 @@
             "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
             "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
             "publishedDate": "01/12/2026 16:37",
-            "source": "ad.nl, binnenlandsbestuur.nl, drimble.nl, gemeente.nu, nos.nl, nrc.nl, parool.nl",
+            "source": "binnenlandsbestuur.nl, drimble.nl, gemeente.nu, nos.nl, nrc.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 9,
+            "duplicate_count": 8,
             "extra_bronnen": [
                 {
                     "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
@@ -78,19 +78,13 @@
                     "publishedDate": "30/11/2026 21:50"
                 },
                 {
-                    "title": "Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer ... - AD",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/politiek/eigen-bijdrage-voor-bezoek-aan-de-kinderpsycholoog-kabinet-werkt-aan-plan-in-de-kamer-klinkt-scepsis~ae811c68/",
-                    "publishedDate": "30/11/2026 21:37"
-                },
-                {
                     "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
                     "source": "nos.nl",
                     "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
                     "publishedDate": "30/11/2026 18:05"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Zorgpolis, BKR-gegevens en energiecontract: deze drie dingen check je nu beter even",
@@ -1060,7 +1054,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1316,6 +1310,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer ... - AD",
+            "link": "https://www.ad.nl/politiek/eigen-bijdrage-voor-bezoek-aan-de-kinderpsycholoog-kabinet-werkt-aan-plan-in-de-kamer-klinkt-scepsis~ae811c68/",
+            "publishedDate": "30/11/2026 21:37",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Noord-Beveland geeft alle meisjes van 14 tot 18 jaar gratis persoonlijk noodalarm - AD",
             "link": "https://www.ad.nl/vlissingen/noord-beveland-geeft-alle-meisjes-van-14-tot-18-jaar-gratis-persoonlijk-noodalarm~a7b329a1/",
             "publishedDate": "30/11/2026 20:48",
@@ -1540,26 +1545,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-            "publishedDate": "30/11/2026 16:30",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+                    "publishedDate": "30/11/2026 16:30"
+                },
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
