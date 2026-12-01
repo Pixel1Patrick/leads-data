@@ -245,11 +245,23 @@
             "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
             "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
             "publishedDate": "01/12/2026 16:37",
-            "source": "ad.nl, binnenlandsbestuur.nl, drimble.nl, gemeente.nu, parool.nl",
+            "source": "ad.nl, binnenlandsbestuur.nl, drimble.nl, gemeente.nu, nrc.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 6,
+            "duplicate_count": 9,
             "extra_bronnen": [
+                {
+                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/binnenlands-nieuws/108769763/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg.html",
+                    "publishedDate": "01/12/2026 15:19"
+                },
+                {
+                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+                    "source": "nrc.nl",
+                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+                    "publishedDate": "01/12/2026 15:01"
+                },
                 {
                     "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
                     "source": "gemeente.nu",
@@ -391,11 +403,18 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "zorgkrant.nl",
+            "source": "assistentensite.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+                    "source": "assistentensite.nl",
+                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+                    "publishedDate": "01/12/2026 15:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -563,24 +582,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - Drimble",
-            "link": "https://drimble.nl/binnenlands-nieuws/108769763/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg.html",
-            "publishedDate": "01/12/2026 15:19",
-            "source": "drimble.nl, nrc.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-                    "publishedDate": "01/12/2026 15:01"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Medicijnrobots in het M\u00e1xima rechtstreeks gekoppeld aan pati\u00ebntendossier",
             "link": "https://www.prinsesmaximacentrum.nl/nl/nieuws/medicijnrobots-in-het-maxima-rechtstreeks-gekoppeld-aan-patientendossier",
             "publishedDate": "01/12/2026 15:16",
@@ -596,17 +597,6 @@
                     "publishedDate": "01/12/2026 15:16"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-            "publishedDate": "01/12/2026 15:10",
-            "source": "assistentensite.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1339,7 +1329,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[Nieuws] Stagetekort neemt toe, structurele bekostiging van opleiden blijft achter",
@@ -1605,7 +1595,7 @@
                     "publishedDate": "30/11/2026 13:30"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
