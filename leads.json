@@ -220,25 +220,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
                     "publishedDate": "01/12/2026 17:08"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
-                    "publishedDate": "01/12/2026 15:47"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
-                    "publishedDate": "01/12/2026 15:47"
                 }
             ],
             "belangrijkheid": 0
@@ -504,6 +492,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
+            "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
+            "publishedDate": "01/12/2026 15:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
+                    "publishedDate": "01/12/2026 15:47"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "De bondgenoten-Anouk blijft langer in ziekenhuis na onderzoeken - De Telegraaf",
             "link": "https://www.telegraaf.nl/entertainment/sterren/anouk-uit-de-bondgenoten-blijft-langer-in-het-ziekenhuis-niet-schrikken-ze-doen-wat-onderzoekjes/165375072.html",
             "publishedDate": "01/12/2026 15:45",
@@ -660,16 +666,28 @@
             "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit - AD",
             "link": "https://www.ad.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
             "publishedDate": "01/12/2026 15:01",
-            "source": "ad.nl, tubantia.nl",
+            "source": "ad.nl, fbz.nl, lad.nl, tubantia.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit",
                     "source": "tubantia.nl",
                     "link": "https://www.tubantia.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
                     "publishedDate": "01/12/2026 13:02"
+                },
+                {
+                    "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
+                    "source": "lad.nl",
+                    "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+                    "publishedDate": "01/12/2026 11:33"
+                },
+                {
+                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
+                    "source": "fbz.nl",
+                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+                    "publishedDate": "01/12/2026 11:30"
                 }
             ],
             "belangrijkheid": 1
@@ -1078,24 +1096,6 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
-            "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-            "publishedDate": "01/12/2026 11:33",
-            "source": "fbz.nl, lad.nl",
-            "category": "Vakbonden",
-            "feed_label": "LAD (vakbond)",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
-                    "source": "fbz.nl",
-                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-                    "publishedDate": "01/12/2026 11:30"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
