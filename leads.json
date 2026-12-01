@@ -1,6 +1,24 @@
 {
     "artikelen": [
         {
+            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
+            "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
+            "publishedDate": "01/12/2026 15:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over prijsafspraken met Leadiant",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
+                    "publishedDate": "01/12/2026 15:47"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit - AD",
             "link": "https://www.ad.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
             "publishedDate": "01/12/2026 15:01",
@@ -80,25 +98,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-                    "publishedDate": "30/11/2026 13:55"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -985,16 +991,28 @@
             "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ... - Drimble",
             "link": "https://drimble.nl/binnenlands-nieuws/108761653/ouders-mogelijk-vanaf-2460-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch.html",
             "publishedDate": "30/11/2026 22:13",
-            "source": "drimble.nl, parool.nl",
+            "source": "ad.nl, drimble.nl, nos.nl, parool.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Ouders mogelijk vanaf 24,60 euro per maand kwijt aan eigen bijdrage aanvullende ...",
                     "source": "parool.nl",
                     "link": "https://www.parool.nl/nederland/ouders-mogelijk-vanaf-24-60-euro-per-maand-kwijt-aan-eigen-bijdrage-aanvullende-jeugdzorg-kamer-sceptisch~be811c68/",
                     "publishedDate": "30/11/2026 21:50"
+                },
+                {
+                    "title": "Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer ... - AD",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/politiek/eigen-bijdrage-voor-bezoek-aan-de-kinderpsycholoog-kabinet-werkt-aan-plan-in-de-kamer-klinkt-scepsis~ae811c68/",
+                    "publishedDate": "30/11/2026 21:37"
+                },
+                {
+                    "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
+                    "publishedDate": "30/11/2026 18:05"
                 }
             ],
             "belangrijkheid": 0
@@ -1006,17 +1024,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer ... - AD",
-            "link": "https://www.ad.nl/politiek/eigen-bijdrage-voor-bezoek-aan-de-kinderpsycholoog-kabinet-werkt-aan-plan-in-de-kamer-klinkt-scepsis~ae811c68/",
-            "publishedDate": "30/11/2026 21:37",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1136,17 +1143,6 @@
             "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet denkt aan eigen bijdrage van 24,60 euro per maand voor jeugdzorg - NOS",
-            "link": "https://nos.nl/artikel/2641703-kabinet-denkt-aan-eigen-bijdrage-van-24-60-euro-per-maand-voor-jeugdzorg",
-            "publishedDate": "30/11/2026 18:05",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1361,18 +1357,11 @@
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "infinance.nl, overstappen.nl",
+            "source": "overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-                    "source": "infinance.nl",
-                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-                    "publishedDate": "30/11/2026 15:30"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1393,6 +1382,17 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+            "publishedDate": "30/11/2026 15:30",
+            "source": "infinance.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1442,24 +1442,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[Beslisnota] Beslisnota bij Kamervragen over de prijsafspraken met Leadiant",
-            "link": "https://open.overheid.nl/details/91c34856-169b-4eb8-9cca-510b828734c2",
-            "publishedDate": "30/11/2026 15:06",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Kamer-antwoorden] Antwoorden op Kamervragen over de prijsafspraken met Leadiant",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
-                    "publishedDate": "30/11/2026 15:06"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Personeelstekort raakt reformatorische gehandicaptenzorg: \u201eBelangrijk dat bewoners met ... - RD",
             "link": "https://www.rd.nl/artikel/personeelstekort-raakt-reformatorische-gehandicaptenzorg-belangrijk-dat-bewoners-met-eeuwigheidsvragen-bij-iemand-terechtkunnen",
             "publishedDate": "30/11/2026 15:02",
@@ -1501,6 +1483,24 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+            "publishedDate": "30/11/2026 13:55",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
