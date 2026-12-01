@@ -483,25 +483,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
-                },
-                {
-                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-                    "publishedDate": "30/11/2026 13:55"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -958,7 +946,7 @@
                     "publishedDate": "01/12/2026 11:30"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
@@ -1277,7 +1265,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Nieuws] Stagetekort neemt toe, structurele bekostiging van opleiden blijft achter",
@@ -1602,6 +1590,24 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+            "publishedDate": "30/11/2026 13:55",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
