@@ -389,7 +389,7 @@
                     "publishedDate": "01/12/2026 15:47"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "De bondgenoten-Anouk blijft langer in ziekenhuis na onderzoeken - De Telegraaf",
@@ -537,28 +537,16 @@
             "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit - AD",
             "link": "https://www.ad.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
             "publishedDate": "01/12/2026 15:01",
-            "source": "ad.nl, fbz.nl, lad.nl, tubantia.nl",
+            "source": "ad.nl, tubantia.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Ggz-personeel Dimence gaat staken voor betere cao, onduidelijk of Mediant aansluit",
                     "source": "tubantia.nl",
                     "link": "https://www.tubantia.nl/enschede/ggz-personeel-dimence-gaat-staken-voor-betere-cao-onduidelijk-of-mediant-aansluit~aba7deda/",
                     "publishedDate": "01/12/2026 13:02"
-                },
-                {
-                    "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
-                    "source": "lad.nl",
-                    "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-                    "publishedDate": "01/12/2026 11:33"
-                },
-                {
-                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
-                    "source": "fbz.nl",
-                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
-                    "publishedDate": "01/12/2026 11:30"
                 }
             ],
             "belangrijkheid": 1
@@ -616,7 +604,7 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
@@ -625,16 +613,28 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
                     "publishedDate": "01/12/2026 14:32"
+                },
+                {
+                    "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
+                    "publishedDate": "30/11/2026 13:55"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
+                    "publishedDate": "30/11/2026 13:30"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Opinie: 'Betaalbare zorgpremie betekent keuzes maken' | Praat mee | AD.nl",
@@ -729,7 +729,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
@@ -1058,6 +1058,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
+            "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+            "publishedDate": "01/12/2026 11:33",
+            "source": "fbz.nl, lad.nl",
+            "category": "Vakbonden",
+            "feed_label": "LAD (vakbond)",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Eerste voorstel gehandicaptenzorg nog niet voldoende \u2014 FBZ \u2014 Vakbond voor zorgprofessionals",
+                    "source": "fbz.nl",
+                    "link": "https://www.fbz.nl/nieuws/2026/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
+                    "publishedDate": "01/12/2026 11:30"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
             "link": "https://www.omroepvenray.nl/nieuws/item/5349-venray-woont-20-2-km-van-de-huisartsenpost-verst-van-limburg",
             "publishedDate": "01/12/2026 11:27",
@@ -1187,7 +1205,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1601,24 +1619,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-            "link": "https://open.overheid.nl/details/5e5547a4-a295-4aef-bff1-169f3d82ebe3",
-            "publishedDate": "30/11/2026 13:55",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
-                    "publishedDate": "30/11/2026 13:30"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
