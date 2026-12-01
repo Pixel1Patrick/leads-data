@@ -951,20 +951,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1253,7 +1259,7 @@
                     "publishedDate": "30/11/2026 13:47"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Is de term 'persoon met onbegrepen gedrag' altijd terecht? - Actief Media",
