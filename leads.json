@@ -171,7 +171,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
@@ -685,7 +685,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Eigen bijdrage voor bezoek aan de kinderpsycholoog? Kabinet werkt aan plan, in de Kamer ... - AD",
@@ -696,7 +696,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Noord-Beveland geeft alle meisjes van 14 tot 18 jaar gratis persoonlijk noodalarm - AD",
@@ -713,17 +713,22 @@
             "title": "'Rotterdam, ga in gesprek met de huisartsenposten' | Regio | AD.nl",
             "link": "https://www.ad.nl/rotterdam/rotterdam-ga-in-gesprek-met-de-huisartsenposten~a9ccbc18/",
             "publishedDate": "30/11/2026 20:35",
-            "source": "ad.nl, bd.nl, pzc.nl",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
+            "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
+            "publishedDate": "30/11/2026 20:31",
+            "source": "ad.nl, bd.nl, nieuwsplein33.nl, pzc.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Huisartsenpost",
             "duplicate_count": 4,
             "extra_bronnen": [
-                {
-                    "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - AD",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/dordrecht/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
-                    "publishedDate": "30/11/2026 20:31"
-                },
                 {
                     "title": "Twee huisartsenposten, \u00e9\u00e9n gezamenlijke wachtrij: zo zijn pati\u00ebnten uit de regio straks ... - PZC",
                     "source": "pzc.nl",
@@ -735,6 +740,12 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/altena/twee-huisartsenposten-een-gezamenlijke-wachtrij-zo-zijn-patienten-uit-de-regio-straks-sneller-aan-de-beurt~a4e07307/",
                     "publishedDate": "30/11/2026 16:06"
+                },
+                {
+                    "title": "Onbegrepen gedrag op spoedeisende hulp dwingt ziekenhuizen tot meer samenwerking",
+                    "source": "nieuwsplein33.nl",
+                    "link": "https://www.nieuwsplein33.nl/nieuws/4121367/onbegrepen-gedrag-op-spoedeisende-hulp-dwingt-ziekenhuizen-tot-meer-samenwerking",
+                    "publishedDate": "30/11/2026 15:23"
                 }
             ],
             "belangrijkheid": 0
@@ -1016,7 +1027,7 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Dakloze drugsverslaafde beslecht ruzie met mes, bedreigt huisarts en probeert in te breken ...",
@@ -1038,17 +1049,24 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "8 op de 10 blijft bij dezelfde zorgverzekeraar, ondanks premiestijging van \u20ac15 per maand",
             "link": "https://www.overstappen.nl/nieuws/8-op-de-10-blijft-bij-dezelfde-zorgverzekeraar-ondanks-premiestijging-van-15-euro-per-maand/",
             "publishedDate": "30/11/2026 15:53",
-            "source": "overstappen.nl",
+            "source": "infinance.nl, overstappen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
+                    "source": "infinance.nl",
+                    "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
+                    "publishedDate": "30/11/2026 15:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1069,28 +1087,6 @@
             "source": "voorburgsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Acht op tien Nederlanders wil bij zorgverzekeraar blijven - InFinance",
-            "link": "https://infinance.nl/artikel/acht-op-tien-nederlanders-wil-bij-zorgverzekeraar-blijven/",
-            "publishedDate": "30/11/2026 15:30",
-            "source": "infinance.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onbegrepen gedrag op spoedeisende hulp dwingt ziekenhuizen tot meer samenwerking",
-            "link": "https://www.nieuwsplein33.nl/nieuws/4121367/onbegrepen-gedrag-op-spoedeisende-hulp-dwingt-ziekenhuizen-tot-meer-samenwerking",
-            "publishedDate": "30/11/2026 15:23",
-            "source": "nieuwsplein33.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
