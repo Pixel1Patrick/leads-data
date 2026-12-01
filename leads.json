@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Beleidsregels indicatiestelling Wlz 2027",
+            "link": "https://open.overheid.nl/details/oep-ob-d6def9cae7073f1148b6d4228c8cbd426574129b_5",
+            "publishedDate": "01/12/2026 10:20",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
             "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
             "publishedDate": "01/12/2026 10:07",
@@ -21,17 +32,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
-            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_117",
-            "publishedDate": "01/12/2026 09:51",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "VGZ sluit ziekenhuis in Knokke uit en dat kan Zeeuwse pati\u00ebnten geld kosten | Regio - PZC",
@@ -353,6 +353,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "r/cybersecurity on Reddit: VS bereidt zich voor op een 'black-level' cyberaanval die banken ...",
+            "link": "https://www.reddit.com/r/cybersecurity/comments/1y8h5es/us_prepares_for_blacklevel_cyberattack_that_could/?tl=nl",
+            "publishedDate": "01/12/2026 01:16",
+            "source": "reddit.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Aanvullend Zorg- en Welzijnsakkoord (AZWA): naar een werkende agenda - - GGZ Nieuws",
             "link": "https://www.ggznieuws.nl/aanvullend-zorg-en-welzijnsakkoord-azwa-naar-een-werkende-agenda/",
             "publishedDate": "01/12/2026 01:14",
@@ -574,17 +585,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Chique opnamelocaties van hitserie Lupin lijken exclusief, maar zijn gewoon openbaar te bezoeken",
-            "link": "https://www.ad.nl/buitenland/chique-opnamelocaties-van-hitserie-lupin-lijken-exclusief-maar-zijn-gewoon-openbaar-te-bezoeken~a51640b6/",
-            "publishedDate": "30/11/2026 21:19",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1286,18 +1286,11 @@
             "title": "Samen 1 basis levert nieuwe samenwerkingen en idee\u00ebn op voor Putten - Veluwe FM",
             "link": "https://veluwefm.nl/samen-1-basis-levert-nieuwe-samenwerkingen-en-ideeen-op-voor-putten/",
             "publishedDate": "30/11/2026 12:38",
-            "source": "putten.nl, veluwefm.nl",
+            "source": "veluwefm.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
-                    "source": "putten.nl",
-                    "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
-                    "publishedDate": "30/11/2026 09:11"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1534,6 +1527,17 @@
             "source": "nieuws.umcg.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert Universitair medisch centra",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Samen 1 basis: werken aan een gezond en veerkrachtig Putten - gemeente Putten",
+            "link": "https://www.putten.nl/Nieuws/Samen_1_basis_werken_aan_een_gezond_en_veerkrachtig_Putten",
+            "publishedDate": "30/11/2026 09:11",
+            "source": "putten.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
