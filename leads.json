@@ -556,11 +556,18 @@
             "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
             "publishedDate": "01/12/2026 23:10",
-            "source": "zorgwijzer.nl",
+            "source": "metronieuws.nl, zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
+                    "source": "metronieuws.nl",
+                    "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
+                    "publishedDate": "01/12/2026 16:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -826,10 +833,10 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
+            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 8,
+            "duplicate_count": 7,
             "extra_bronnen": [
                 {
                     "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
@@ -842,12 +849,6 @@
                     "source": "gemeente.nu",
                     "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
                     "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-                    "source": "youtube.com",
-                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-                    "publishedDate": "01/12/2026 17:37"
                 },
                 {
                     "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
@@ -989,6 +990,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+            "publishedDate": "01/12/2026 17:37",
+            "source": "youtube.com",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
             "link": "https://www.omroepvenray.nl/nieuws/item/5349-venray-woont-20-2-km-van-de-huisartsenpost-verst-van-limburg",
             "publishedDate": "01/12/2026 17:27",
@@ -1113,17 +1125,6 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
-            "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
-            "publishedDate": "01/12/2026 16:11",
-            "source": "metronieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1764,20 +1765,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
                     "publishedDate": "30/11/2026 13:30"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
-                    "publishedDate": "30/11/2026 12:08"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
+            "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
+            "publishedDate": "30/11/2026 12:08",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
                     "source": "open.overheid.nl",
