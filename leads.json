@@ -81,10 +81,10 @@
             "title": "Bloedbank Sanquin moet zakken donorbloed weggooien vanwege afslankmedicijnen",
             "link": "https://www.trouw.nl/binnenland/bloedbank-sanquin-moet-zakken-donorbloed-weggooien-vanwege-afslankmedicijnen~bf8dcd2a/",
             "publishedDate": "02/12/2026 09:25",
-            "source": "cnv.nl, nos.nl, rtl.nl, rtvutrecht.nl, trouw.nl, welingelichtekringen.nl",
+            "source": "nos.nl, rtl.nl, rtvutrecht.nl, trouw.nl, welingelichtekringen.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 6,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Geef je bloed en gebruik je Ozempic? Daarom gooit Sanquin elke maand donorbloed weg",
@@ -109,12 +109,6 @@
                     "source": "rtl.nl",
                     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668291/bloedbank-sanquin-moet-geregeld-bloed-weggooien-om-ozempic",
                     "publishedDate": "02/12/2026 07:25"
-                },
-                {
-                    "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
-                    "publishedDate": "01/12/2026 10:07"
                 }
             ],
             "belangrijkheid": 1
@@ -201,7 +195,7 @@
                     "publishedDate": "02/12/2026 07:49"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Twee op de drie ziekenhuisartsen staan open voor voorschrijvende ziekenhuisapothekers",
@@ -499,7 +493,7 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
@@ -1362,18 +1356,11 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl, noordhollandsdagblad.nl",
+            "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-                    "publishedDate": "01/12/2026 13:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1383,6 +1370,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+            "publishedDate": "01/12/2026 13:22",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1630,6 +1628,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
+            "publishedDate": "01/12/2026 10:07",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
