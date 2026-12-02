@@ -9,16 +9,16 @@
             "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Bloedbank Sanquin moet zakken donorbloed weggooien vanwege afslankmedicijnen",
             "link": "https://www.trouw.nl/binnenland/bloedbank-sanquin-moet-zakken-donorbloed-weggooien-vanwege-afslankmedicijnen~bf8dcd2a/",
             "publishedDate": "02/12/2026 09:25",
-            "source": "cnv.nl, nos.nl, rtl.nl, rtvutrecht.nl, trouw.nl, welingelichtekringen.nl",
+            "source": "nos.nl, rtl.nl, rtvutrecht.nl, trouw.nl, welingelichtekringen.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 6,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Geef je bloed en gebruik je Ozempic? Daarom gooit Sanquin elke maand donorbloed weg",
@@ -43,12 +43,6 @@
                     "source": "rtl.nl",
                     "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668291/bloedbank-sanquin-moet-geregeld-bloed-weggooien-om-ozempic",
                     "publishedDate": "02/12/2026 07:25"
-                },
-                {
-                    "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
-                    "publishedDate": "01/12/2026 10:07"
                 }
             ],
             "belangrijkheid": 0
@@ -122,7 +116,7 @@
                     "publishedDate": "02/12/2026 00:04"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Man krijgt chemische stof over zich heen en moet naar het ziekenhuis - Omroep Brabant",
@@ -256,7 +250,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "de echte uitdaging ligt niet alleen in besparen, maar in transformeren. | Tom David Van Meel",
@@ -330,7 +324,7 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
@@ -486,7 +480,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "API voor labuitslagen in ziekenhuizen - Kantesti",
@@ -514,11 +508,18 @@
             "title": "Live: oorlog in Oekra\u00efne en Russische aanvallen volgen - Leeuwarder Courant",
             "link": "https://www.lc.nl/buitenland/rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/158543793.html",
             "publishedDate": "01/12/2026 21:43",
-            "source": "lc.nl",
+            "source": "lc.nl, telegraaf.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "LIVE | Alle ontwikkelingen in de Oekra\u00efne-Rusland-oorlog | De Telegraaf",
+                    "source": "telegraaf.nl",
+                    "link": "https://www.telegraaf.nl/buitenland/live-rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/165349908.html",
+                    "publishedDate": "01/12/2026 21:24"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -566,17 +567,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "LIVE | Alle ontwikkelingen in de Oekra\u00efne-Rusland-oorlog | De Telegraaf",
-            "link": "https://www.telegraaf.nl/buitenland/live-rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/165349908.html",
-            "publishedDate": "01/12/2026 21:24",
-            "source": "telegraaf.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Europa Ziekenhuizen",
             "link": "https://www.europaziekenhuizen.be/nl/alle-nieuws/op-het-operatiekwartier-worden-onze-afvalstoffen-waardevolle-grondstoffen",
             "publishedDate": "01/12/2026 21:10",
@@ -602,11 +592,18 @@
             "title": "Nieuwe reeks maatregelen rond langdurig zieken van kracht - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/newsletter/EAKbe2649E02/EAKbe2649S21_00",
             "publishedDate": "01/12/2026 21:06",
-            "source": "artsenkrant.pmg.be",
+            "source": "artsenkrant.pmg.be, visie.net",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
+                    "source": "visie.net",
+                    "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
+                    "publishedDate": "01/12/2026 19:18"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -687,7 +684,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -704,42 +701,11 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
+            "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 8,
-            "extra_bronnen": [
-                {
-                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-                    "publishedDate": "01/12/2026 19:58"
-                },
-                {
-                    "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
-                    "source": "gemeente.nu",
-                    "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-                    "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-                    "source": "youtube.com",
-                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-                    "publishedDate": "01/12/2026 17:37"
-                },
-                {
-                    "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
-                    "source": "binnenlandsbestuur.nl",
-                    "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
-                    "publishedDate": "01/12/2026 16:37"
-                },
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-                    "publishedDate": "01/12/2026 15:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -778,6 +744,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+            "publishedDate": "01/12/2026 19:58",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
             "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
             "publishedDate": "01/12/2026 19:40",
@@ -803,36 +780,30 @@
             "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - ZORG",
             "link": "https://nl.headtopics.com/news/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-90356943",
             "publishedDate": "01/12/2026 19:19",
-            "source": "nl.headtopics.com, oost.nl, sociaalweb.nl",
+            "source": "nl.headtopics.com, oost.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - RTV Oost",
                     "source": "oost.nl",
                     "link": "https://www.oost.nl/amp/nieuws/3725448/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-voor-parkeervergunning",
                     "publishedDate": "01/12/2026 17:02"
-                },
-                {
-                    "title": "Raad van State: kortste route bepalend bij vergunning voor apotheekhoudende huisarts",
-                    "source": "sociaalweb.nl",
-                    "link": "https://sociaalweb.nl/samenvatting/raad-van-state-kortste-route-bepalend-bij-vergunning-voor-apotheekhoudende-huisarts/",
-                    "publishedDate": "01/12/2026 14:58"
                 }
             ],
             "belangrijkheid": 0
         },
         {
-            "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
-            "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
-            "publishedDate": "01/12/2026 19:18",
-            "source": "visie.net",
+            "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
+            "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+            "publishedDate": "01/12/2026 19:17",
+            "source": "gemeente.nu",
             "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Barneveld kleurt blauw tijdens indrukwekkende tocht met 135 voertuigen voor zieke kinderen",
@@ -919,6 +890,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+            "publishedDate": "01/12/2026 17:37",
+            "source": "youtube.com",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Venray woont 20,2 km van de huisartsenpost, verst van Limburg",
             "link": "https://www.omroepvenray.nl/nieuws/item/5349-venray-woont-20-2-km-van-de-huisartsenpost-verst-van-limburg",
             "publishedDate": "01/12/2026 17:27",
@@ -998,6 +980,17 @@
             "source": "eenvandaag.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
+            "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
+            "publishedDate": "01/12/2026 16:37",
+            "source": "binnenlandsbestuur.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1149,12 +1142,34 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+            "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+            "publishedDate": "01/12/2026 15:01",
+            "source": "nrc.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "'Niemand sluit iemand voor zijn plezier op', hoogleraar kijkt hoe dwang in de ggz minder kan | ED.nl",
             "link": "https://www.ed.nl/eindhoven/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan~a1da3885/",
             "publishedDate": "01/12/2026 15:00",
             "source": "ed.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Raad van State: kortste route bepalend bij vergunning voor apotheekhoudende huisarts",
+            "link": "https://sociaalweb.nl/samenvatting/raad-van-state-kortste-route-bepalend-bij-vergunning-voor-apotheekhoudende-huisarts/",
+            "publishedDate": "01/12/2026 14:58",
+            "source": "sociaalweb.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1501,6 +1516,17 @@
             "source": "varnws.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
+            "publishedDate": "01/12/2026 10:07",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
