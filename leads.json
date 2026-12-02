@@ -1068,15 +1068,8 @@
             "source": "metronieuws.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
-                    "source": "metronieuws.nl",
-                    "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
-                    "publishedDate": "01/12/2026 15:01"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1191,6 +1184,17 @@
                 }
             ],
             "belangrijkheid": 1
+        },
+        {
+            "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
+            "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
+            "publishedDate": "01/12/2026 15:01",
+            "source": "metronieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
@@ -1702,7 +1706,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "LAD en SBOH komen tot een nieuwe cao",
