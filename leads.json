@@ -1,6 +1,35 @@
 {
     "artikelen": [
         {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Wijziging van de Embryowet naar aanleiding van de derde wetsevaluatie",
+            "link": "https://open.overheid.nl/details/0299ce57-2eb4-47e5-abb5-0bbc8c63a7d2",
+            "publishedDate": "02/12/2026 11:01",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over Wijziging van de Embryowet naar aanleiding van de derde wetsevaluatie",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/bce904f9-fa63-4e16-b780-1338682bf6b9",
+                    "publishedDate": "02/12/2026 11:01"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nota naar aanleiding van het verslag",
+            "link": "https://open.overheid.nl/details/60f16a14-c696-438b-8816-bd4d3b333096",
+            "publishedDate": "02/12/2026 11:01",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Column 'Over medicijnen': Verder kijken dan dierproeven",
             "link": "https://www.cbg-meb.nl/actueel/nieuws/2026/12/02/column-over-medicijnen-verder-kijken-dan-dierproeven",
             "publishedDate": "02/12/2026 11:00",
@@ -192,15 +221,8 @@
             "source": "tijd.be",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
-                    "source": "tijd.be",
-                    "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
-                    "publishedDate": "02/12/2026 07:49"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -210,6 +232,17 @@
             "source": "tvl.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
+            "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
+            "publishedDate": "02/12/2026 07:49",
+            "source": "tijd.be",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -269,7 +302,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Man krijgt chemische stof over zich heen en moet naar het ziekenhuis - Omroep Brabant",
@@ -510,7 +543,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
@@ -664,7 +697,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "API voor labuitslagen in ziekenhuizen - Kantesti",
@@ -824,10 +857,10 @@
             "title": "Iets doen voor een ander is goed voor je welzijn: 'Denk niet: daar zit niemand op te wachten'",
             "link": "https://www.gelderlander.nl/gezond/iets-doen-voor-een-ander-is-goed-voor-je-welzijn-denk-niet-daar-zit-niemand-op-te-wachten~a6186444/",
             "publishedDate": "01/12/2026 20:46",
-            "source": "bd.nl, bndestem.nl, destentor.nl, gelderlander.nl, tubantia.nl",
+            "source": "actiz.nl, bd.nl, bndestem.nl, destentor.nl, gelderlander.nl, tubantia.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Iets doen voor een ander is goed voor je welzijn: 'Denk niet: daar zit niemand op te wachten'",
@@ -852,6 +885,12 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/gezond/iets-doen-voor-een-ander-is-goed-voor-je-welzijn-denk-niet-daar-zit-niemand-op-te-wachten~a6186444/",
                     "publishedDate": "01/12/2026 19:18"
+                },
+                {
+                    "title": "[Artikel] De buurt als fundament voor waardevol ouder worden",
+                    "source": "actiz.nl",
+                    "link": "https://www.actiz.nl/actueel/de-buurt-als-fundament-voor-waardevol-ouder-worden",
+                    "publishedDate": "30/11/2026 01:00"
                 }
             ],
             "belangrijkheid": 0
@@ -860,36 +899,11 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl",
+            "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 7,
-            "extra_bronnen": [
-                {
-                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-                    "publishedDate": "01/12/2026 19:58"
-                },
-                {
-                    "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
-                    "source": "gemeente.nu",
-                    "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-                    "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
-                    "source": "binnenlandsbestuur.nl",
-                    "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
-                    "publishedDate": "01/12/2026 16:37"
-                },
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-                    "publishedDate": "01/12/2026 15:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -900,6 +914,17 @@
             "category": "Overig",
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+            "publishedDate": "01/12/2026 19:58",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -944,6 +969,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
+            "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+            "publishedDate": "01/12/2026 19:17",
+            "source": "gemeente.nu",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Barneveld kleurt blauw tijdens indrukwekkende tocht met 135 voertuigen voor zieke kinderen",
             "link": "https://112vallei.nl/blue-light-4-heroes-135-hulpverleningsvoertuigen-trekken-door-barneveld-voor-zieke-kinderen/",
             "publishedDate": "01/12/2026 19:05",
@@ -981,7 +1017,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Katwijkse apotheker reikt de Gouden Zetpil uit aan Zilveren Kruis - Leidsch Dagblad",
@@ -1107,6 +1143,17 @@
             "source": "eenvandaag.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
+            "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
+            "publishedDate": "01/12/2026 16:37",
+            "source": "binnenlandsbestuur.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1269,6 +1316,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+            "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+            "publishedDate": "01/12/2026 15:01",
+            "source": "nrc.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "'Niemand sluit iemand voor zijn plezier op', hoogleraar kijkt hoe dwang in de ggz minder kan | ED.nl",
             "link": "https://www.ed.nl/eindhoven/niemand-sluit-iemand-voor-zijn-plezier-op-hoogleraar-kijkt-hoe-dwang-in-de-ggz-minder-kan~a1da3885/",
             "publishedDate": "01/12/2026 15:00",
@@ -1286,17 +1344,6 @@
             "source": "sociaalweb.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Nadere beleidsregel prioriteringsbeleid handhavingsverzoeken IGJ geneesmiddelen en medische technologie",
-            "link": "https://open.overheid.nl/details/oep-ob-3d6cecb4d58b5893643738f4b0694d843587c9a5_134",
-            "publishedDate": "01/12/2026 14:37",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1367,18 +1414,11 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl, noordhollandsdagblad.nl",
+            "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-                    "publishedDate": "01/12/2026 13:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1388,6 +1428,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+            "publishedDate": "01/12/2026 13:22",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1557,7 +1608,7 @@
                     "publishedDate": "01/12/2026 08:35"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Boek | Niet veilig thuis \u2013 Herstellen van trauma in je jeugd - GGZ",
@@ -1725,24 +1776,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-            "publishedDate": "30/11/2026 16:30",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/dd4c3f05-4494-487d-8fdf-736336cb1339",
-                    "publishedDate": "30/11/2026 16:27"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "LAD en SBOH komen tot een nieuwe cao",
             "link": "https://www.lad.nl/lad-en-sboh-komen-tot-een-nieuwe-cao/",
             "publishedDate": "30/11/2026 15:55",
@@ -1819,17 +1852,6 @@
             "category": "Overig",
             "feed_label": "Medisch Contact",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Artikel] De buurt als fundament voor waardevol ouder worden",
-            "link": "https://www.actiz.nl/actueel/de-buurt-als-fundament-voor-waardevol-ouder-worden",
-            "publishedDate": "30/11/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
