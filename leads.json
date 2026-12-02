@@ -128,7 +128,7 @@
                     "publishedDate": "02/12/2026 00:04"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Assense Nikki Weerman (26) finalist Miss Drenthe 2027 - DrentsNieuws.nl",
@@ -997,19 +997,33 @@
             "source": "metronieuws.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
+                    "source": "metronieuws.nl",
+                    "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
+                    "publishedDate": "01/12/2026 15:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "zorgkrant.nl",
+            "source": "assistentensite.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+                    "source": "assistentensite.nl",
+                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+                    "publishedDate": "01/12/2026 15:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1086,17 +1100,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-            "publishedDate": "01/12/2026 15:10",
-            "source": "assistentensite.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Passende Zorg: zorgt die bijdraagt aan kwaliteit van leven - UMCG",
             "link": "https://www.umcg.nl/-/over-het-umcg/passende-zorg",
             "publishedDate": "01/12/2026 15:08",
@@ -1124,17 +1127,6 @@
                 }
             ],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
-            "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
-            "publishedDate": "01/12/2026 15:01",
-            "source": "metronieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "'Niemand sluit iemand voor zijn plezier op', hoogleraar kijkt hoe dwang in de ggz minder kan | ED.nl",
