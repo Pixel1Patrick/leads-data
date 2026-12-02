@@ -49,7 +49,7 @@
                     "publishedDate": "02/12/2026 00:04"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Assense Nikki Weerman (26) finalist Miss Drenthe 2027 - DrentsNieuws.nl",
@@ -520,8 +520,15 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+                    "publishedDate": "01/12/2026 19:58"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -543,17 +550,6 @@
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-            "publishedDate": "01/12/2026 19:58",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -663,11 +659,18 @@
             "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
             "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
             "publishedDate": "01/12/2026 19:06",
-            "source": "rtvnoord.nl",
+            "source": "112inbeeld.nl, rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
+                    "source": "112inbeeld.nl",
+                    "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
+                    "publishedDate": "01/12/2026 18:54"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -693,17 +696,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
-            "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
-            "publishedDate": "01/12/2026 18:54",
-            "source": "112inbeeld.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Minister Sterk stelt onderzoek in naar plaatsing jongeren in omstreden gezinshuis Spanje",
             "link": "https://www.rtl.nl/nieuws/binnenland/artikel/5668095/minister-sterk-onderzoek-gezinshuis-soria-spanje-marteling",
             "publishedDate": "01/12/2026 18:33",
@@ -712,7 +704,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Vijf ziekenhuizen bundelen krachten voor duurzamere zorg - Herautonline.nl",
@@ -1689,7 +1681,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
