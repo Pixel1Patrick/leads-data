@@ -127,7 +127,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
@@ -501,28 +501,16 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
+            "source": "binnenlandsbestuur.nl, nrc.nl, rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 9,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
                     "source": "rd.nl",
                     "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
                     "publishedDate": "01/12/2026 19:58"
-                },
-                {
-                    "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
-                    "source": "gemeente.nu",
-                    "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-                    "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-                    "source": "youtube.com",
-                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-                    "publishedDate": "01/12/2026 17:37"
                 },
                 {
                     "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
@@ -613,6 +601,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
+            "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+            "publishedDate": "01/12/2026 19:17",
+            "source": "gemeente.nu",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
             "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
             "publishedDate": "01/12/2026 19:14",
@@ -649,18 +648,11 @@
             "title": "Barneveld kleurt blauw tijdens indrukwekkende tocht met 135 voertuigen voor zieke kinderen",
             "link": "https://112vallei.nl/blue-light-4-heroes-135-hulpverleningsvoertuigen-trekken-door-barneveld-voor-zieke-kinderen/",
             "publishedDate": "01/12/2026 19:05",
-            "source": "112inbeeld.nl, 112vallei.nl",
+            "source": "112vallei.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
-                    "source": "112inbeeld.nl",
-                    "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
-                    "publishedDate": "01/12/2026 18:54"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -681,6 +673,17 @@
             "source": "nos.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
+            "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
+            "publishedDate": "01/12/2026 18:54",
+            "source": "112inbeeld.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -760,6 +763,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+            "publishedDate": "01/12/2026 17:37",
+            "source": "youtube.com",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1655,7 +1669,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "LAD en SBOH komen tot een nieuwe cao",
@@ -1666,7 +1680,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
