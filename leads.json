@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Diversiteit, inclusie en gelijkwaardigheid: samen werken aan goede zorg en goed werkgeverschap",
+            "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/diversiteit-inclusie-en-gelijkwaardigheid-samen-werken-aan-goede-zorg-en-goed",
+            "publishedDate": "02/12/2026 10:54",
+            "source": "nvz-ziekenhuizen.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "NVZ Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Uitstelbrief antwoorden Kamervragen over het artikel Een goudmijn voor toekomstig medisch onderzoek verdwijnt in de prullenbak",
             "link": "https://open.overheid.nl/details/f5bb7685-93e5-403f-bae1-5e87cb6c7912",
             "publishedDate": "02/12/2026 10:32",
@@ -89,7 +100,7 @@
                     "publishedDate": "02/12/2026 07:25"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Opella en Restore slaan de handen ineen voor duurzaam hergebruik - Ede Stad",
@@ -164,15 +175,8 @@
             "source": "tijd.be",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
-                    "source": "tijd.be",
-                    "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
-                    "publishedDate": "02/12/2026 07:49"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -182,6 +186,17 @@
             "source": "tvl.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
+            "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
+            "publishedDate": "02/12/2026 07:49",
+            "source": "tijd.be",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -212,24 +227,11 @@
             "title": "Anouk deelt boodschap vanuit ziekenhuis aan De Bondgenoten-deelnemers",
             "link": "https://www.vandaaginside.nl/media/tv-programmas/videos/anouk-deelt-boodschap-vanuit-ziekenhuis-aan-de-bondgenoten-deelnemers",
             "publishedDate": "02/12/2026 06:54",
-            "source": "lovereality.nl, vandaaginside.nl",
+            "source": "vandaaginside.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Anouk deelt heftige update vanuit het ziekenhuis - LoveReality",
-                    "source": "lovereality.nl",
-                    "link": "https://lovereality.nl/anouk-deelt-heftige-update-vanuit-haar-ziekenhuis/",
-                    "publishedDate": "02/12/2026 03:40"
-                },
-                {
-                    "title": "De Bondgenoten-Anouk laat van zich horen vanuit het ziekenhuis: 'Niet schrikken...' | Vandaag Inside",
-                    "source": "vandaaginside.nl",
-                    "link": "https://www.vandaaginside.nl/media/tv-programmas/artikelen/de-bondgenoten-anouk-laat-van-zich-horen-vanuit-het-ziekenhuis-niet-schrikk",
-                    "publishedDate": "02/12/2026 02:37"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -248,7 +250,7 @@
                     "publishedDate": "02/12/2026 00:04"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Man krijgt chemische stof over zich heen en moet naar het ziekenhuis - Omroep Brabant",
@@ -325,6 +327,24 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Anouk deelt heftige update vanuit het ziekenhuis - LoveReality",
+            "link": "https://lovereality.nl/anouk-deelt-heftige-update-vanuit-haar-ziekenhuis/",
+            "publishedDate": "02/12/2026 03:40",
+            "source": "lovereality.nl, vandaaginside.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "De Bondgenoten-Anouk laat van zich horen vanuit het ziekenhuis: 'Niet schrikken...' | Vandaag Inside",
+                    "source": "vandaaginside.nl",
+                    "link": "https://www.vandaaginside.nl/media/tv-programmas/artikelen/de-bondgenoten-anouk-laat-van-zich-horen-vanuit-het-ziekenhuis-niet-schrikk",
+                    "publishedDate": "02/12/2026 02:37"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -478,16 +498,16 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
             "link": "https://drimble.nl/regio/drenthe/meppel/108776224/nieuw-clientenportaal-in-de-ouderenzorg-van-treant.html",
             "publishedDate": "02/12/2026 00:03",
-            "source": "de-wolden.nieuws.nl, drenthe.nieuws.nl, drimble.nl, westerwoldeactueel.nl",
+            "source": "de-wolden.nieuws.nl, drimble.nl, westerwoldeactueel.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant - De Wolden",
@@ -500,12 +520,6 @@
                     "source": "westerwoldeactueel.nl",
                     "link": "https://www.westerwoldeactueel.nl/2026/12/01/nieuw-clientenportaal-in-de-ouderenzorg-van-treant/",
                     "publishedDate": "01/12/2026 17:05"
-                },
-                {
-                    "title": "Treant introduceert nieuw cli\u00ebntenportaal in de ouderenzorg - Drenthe.nieuws.nl",
-                    "source": "drenthe.nieuws.nl",
-                    "link": "https://drenthe.nieuws.nl/nieuws/treant-introduceert-nieuw-clientenportaal-in-de-ouderenzorg",
-                    "publishedDate": "01/12/2026 23:03"
                 }
             ],
             "belangrijkheid": 0
@@ -561,6 +575,17 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Treant introduceert nieuw cli\u00ebntenportaal in de ouderenzorg - Drenthe.nieuws.nl",
+            "link": "https://drenthe.nieuws.nl/nieuws/treant-introduceert-nieuw-clientenportaal-in-de-ouderenzorg",
+            "publishedDate": "01/12/2026 23:03",
+            "source": "drenthe.nieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -858,7 +883,7 @@
                     "publishedDate": "01/12/2026 15:01"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Per jaar sterven nog 570.000 mensen aan aids, directeur Aidsfonds kent de redenen - Metro Nieuws",
@@ -949,7 +974,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Katwijkse apotheker reikt de Gouden Zetpil uit aan Zilveren Kruis - Leidsch Dagblad",
@@ -1617,7 +1642,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
@@ -1628,7 +1653,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1734,7 +1759,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "LAD en SBOH komen tot een nieuwe cao",
@@ -1745,7 +1770,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
