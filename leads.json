@@ -111,7 +111,7 @@
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Medicijnrobots in het M\u00e1xima rechtstreeks gekoppeld aan pati\u00ebntendossier",
@@ -135,7 +135,7 @@
                     "publishedDate": "01/12/2026 15:16"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Huisartsen trekken aan alarmbel over Vlaamse besparing op personeel - De Morgen",
@@ -264,7 +264,7 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
@@ -344,24 +344,22 @@
             "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
             "publishedDate": "01/12/2026 23:10",
-            "source": "actueel365.nl, metronieuws.nl, zorgwijzer.nl",
+            "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgverzekering 2027: ruim de helft van de basispolissen kennen beperkingen - Actueel365",
-                    "source": "actueel365.nl",
-                    "link": "https://actueel365.nl/zorgverzekering-2027-beperkingen-basispolissen",
-                    "publishedDate": "01/12/2026 22:50"
-                },
-                {
-                    "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
-                    "source": "metronieuws.nl",
-                    "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
-                    "publishedDate": "01/12/2026 16:11"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgverzekering 2027: ruim de helft van de basispolissen kennen beperkingen - Actueel365",
+            "link": "https://actueel365.nl/zorgverzekering-2027-beperkingen-basispolissen",
+            "publishedDate": "01/12/2026 22:50",
+            "source": "actueel365.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -420,7 +418,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "API voor labuitslagen in ziekenhuizen - Kantesti",
@@ -621,7 +619,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -638,10 +636,10 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl",
+            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 7,
+            "duplicate_count": 8,
             "extra_bronnen": [
                 {
                     "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
@@ -654,6 +652,12 @@
                     "source": "gemeente.nu",
                     "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
                     "publishedDate": "01/12/2026 19:17"
+                },
+                {
+                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+                    "source": "youtube.com",
+                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+                    "publishedDate": "01/12/2026 17:37"
                 },
                 {
                     "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
@@ -868,17 +872,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-            "publishedDate": "01/12/2026 17:37",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Stompwijk krijgt nieuwe buurtbus naar ziekenhuis en Mall of the Netherlands",
             "link": "https://nieuws.feelgoodradio.nl/stompwijk-krijgt-nieuwe-buurtbus-naar-ziekenhuis-en-mall-of-the-netherlands/",
             "publishedDate": "01/12/2026 17:32",
@@ -1025,6 +1018,17 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
+            "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
+            "publishedDate": "01/12/2026 16:11",
+            "source": "metronieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1652,7 +1656,7 @@
                     "publishedDate": "30/11/2026 16:27"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "LAD en SBOH komen tot een nieuwe cao",
