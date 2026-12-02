@@ -78,7 +78,7 @@
                     "publishedDate": "02/12/2026 07:25"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Opella en Restore slaan de handen ineen voor duurzaam hergebruik - Ede Stad",
@@ -153,8 +153,15 @@
             "source": "tijd.be",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
+                    "source": "tijd.be",
+                    "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
+                    "publishedDate": "02/12/2026 07:49"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -164,17 +171,6 @@
             "source": "tvl.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Argenx boekt succes met nieuw medicijn - De Tijd",
-            "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-boekt-succes-met-nieuw-medicijn/10707829.html",
-            "publishedDate": "02/12/2026 07:49",
-            "source": "tijd.be",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -205,42 +201,22 @@
             "title": "Anouk deelt boodschap vanuit ziekenhuis aan De Bondgenoten-deelnemers",
             "link": "https://www.vandaaginside.nl/media/tv-programmas/videos/anouk-deelt-boodschap-vanuit-ziekenhuis-aan-de-bondgenoten-deelnemers",
             "publishedDate": "02/12/2026 06:54",
-            "source": "lovereality.nl, vandaaginside.nl",
+            "source": "vandaaginside.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Anouk deelt heftige update vanuit het ziekenhuis - LoveReality",
-                    "source": "lovereality.nl",
-                    "link": "https://lovereality.nl/anouk-deelt-heftige-update-vanuit-haar-ziekenhuis/",
-                    "publishedDate": "02/12/2026 03:40"
-                },
-                {
-                    "title": "De Bondgenoten-Anouk laat van zich horen vanuit het ziekenhuis: 'Niet schrikken...' | Vandaag Inside",
-                    "source": "vandaaginside.nl",
-                    "link": "https://www.vandaaginside.nl/media/tv-programmas/artikelen/de-bondgenoten-anouk-laat-van-zich-horen-vanuit-het-ziekenhuis-niet-schrikk",
-                    "publishedDate": "02/12/2026 02:37"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "Gronings ziekenhuis stopt verwijzingen naar gynaecologie. Wachttijd was opgelopen tot een jaar",
             "link": "https://huisartsvandaag.nl/gronings-ziekenhuis-stopt-verwijzingen-naar-gynaecologie-wachttijd-was-opgelopen-tot-een-jaar/",
             "publishedDate": "02/12/2026 06:18",
-            "source": "huisartsvandaag.nl, oogtv.nl",
+            "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
-                    "source": "oogtv.nl",
-                    "link": "https://www.oogtv.nl/2026/12/martini-ziekenhuis-stopt-gedeeltelijk-met-nieuwe-verwijzingen-voor-gynaecologische-klachten-wachttijd-loopt-op-tot-bijna-een-jaar/",
-                    "publishedDate": "02/12/2026 00:04"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -321,6 +297,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Anouk deelt heftige update vanuit het ziekenhuis - LoveReality",
+            "link": "https://lovereality.nl/anouk-deelt-heftige-update-vanuit-haar-ziekenhuis/",
+            "publishedDate": "02/12/2026 03:40",
+            "source": "lovereality.nl, vandaaginside.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "De Bondgenoten-Anouk laat van zich horen vanuit het ziekenhuis: 'Niet schrikken...' | Vandaag Inside",
+                    "source": "vandaaginside.nl",
+                    "link": "https://www.vandaaginside.nl/media/tv-programmas/artikelen/de-bondgenoten-anouk-laat-van-zich-horen-vanuit-het-ziekenhuis-niet-schrikk",
+                    "publishedDate": "02/12/2026 02:37"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Medicijnrobots in het M\u00e1xima rechtstreeks gekoppeld aan pati\u00ebntendossier",
             "link": "https://www.prinsesmaximacentrum.nl/nieuws/medicijnrobots-in-het-maxima-rechtstreeks-gekoppeld-aan-patientendossier",
             "publishedDate": "02/12/2026 03:16",
@@ -397,7 +391,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "de echte uitdaging ligt niet alleen in besparen, maar in transformeren. | Tom David Van Meel",
@@ -471,6 +465,17 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
+            "link": "https://www.oogtv.nl/2026/12/martini-ziekenhuis-stopt-gedeeltelijk-met-nieuwe-verwijzingen-voor-gynaecologische-klachten-wachttijd-loopt-op-tot-bijna-een-jaar/",
+            "publishedDate": "02/12/2026 00:04",
+            "source": "oogtv.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -741,18 +746,11 @@
             "title": "Nieuwe reeks maatregelen rond langdurig zieken van kracht - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/newsletter/EAKbe2649E02/EAKbe2649S21_00",
             "publishedDate": "01/12/2026 21:06",
-            "source": "artsenkrant.pmg.be, visie.net",
+            "source": "artsenkrant.pmg.be",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
-                    "source": "visie.net",
-                    "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
-                    "publishedDate": "01/12/2026 19:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -828,11 +826,42 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "rd.nl",
+            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 8,
+            "extra_bronnen": [
+                {
+                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+                    "publishedDate": "01/12/2026 19:58"
+                },
+                {
+                    "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
+                    "source": "gemeente.nu",
+                    "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+                    "publishedDate": "01/12/2026 19:17"
+                },
+                {
+                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+                    "source": "youtube.com",
+                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+                    "publishedDate": "01/12/2026 17:37"
+                },
+                {
+                    "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
+                    "source": "binnenlandsbestuur.nl",
+                    "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
+                    "publishedDate": "01/12/2026 16:37"
+                },
+                {
+                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+                    "source": "nrc.nl",
+                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+                    "publishedDate": "01/12/2026 15:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -843,17 +872,6 @@
             "category": "Overig",
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-            "publishedDate": "01/12/2026 19:58",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -887,13 +905,13 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
-            "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-            "publishedDate": "01/12/2026 19:17",
-            "source": "gemeente.nu",
+            "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
+            "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
+            "publishedDate": "01/12/2026 19:18",
+            "source": "visie.net",
             "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -935,7 +953,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Katwijkse apotheker reikt de Gouden Zetpil uit aan Zilveren Kruis - Leidsch Dagblad",
@@ -966,17 +984,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert apotheker",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-            "publishedDate": "01/12/2026 17:37",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1061,17 +1068,6 @@
             "source": "eenvandaag.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert apotheker",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
-            "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
-            "publishedDate": "01/12/2026 16:37",
-            "source": "binnenlandsbestuur.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1220,7 +1216,7 @@
                     "publishedDate": "01/12/2026 13:02"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
@@ -1229,17 +1225,6 @@
             "source": "metronieuws.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-            "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-            "publishedDate": "01/12/2026 15:01",
-            "source": "nrc.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1343,18 +1328,11 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl, noordhollandsdagblad.nl",
+            "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-                    "publishedDate": "01/12/2026 13:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1364,6 +1342,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+            "publishedDate": "01/12/2026 13:22",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1755,7 +1744,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
@@ -1775,26 +1764,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op rapporten SCP en Stichting Mantelzorgelijk over versterken en ondersteunen van mantelzorg(ers)",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/dec7d0ba-c373-4b37-aec0-fdd96187e17e",
                     "publishedDate": "30/11/2026 13:30"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
-            "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
-            "publishedDate": "30/11/2026 12:08",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3e44d4b4-723f-4b54-aa00-5f24b0ca2401",
+                    "publishedDate": "30/11/2026 12:08"
+                },
                 {
                     "title": "Kamerbrief over Appreciatie motie Wiersma en Van Brenk inzake diclofenac",
                     "source": "open.overheid.nl",
