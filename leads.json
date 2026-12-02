@@ -128,7 +128,7 @@
                     "publishedDate": "02/12/2026 00:04"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Assense Nikki Weerman (26) finalist Miss Drenthe 2027 - DrentsNieuws.nl",
@@ -1005,18 +1005,11 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "assistentensite.nl, zorgkrant.nl",
+            "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-                    "source": "assistentensite.nl",
-                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-                    "publishedDate": "01/12/2026 15:10"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1088,6 +1081,17 @@
             "source": "weblog.independer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+            "publishedDate": "01/12/2026 15:10",
+            "source": "assistentensite.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1231,18 +1235,11 @@
             "title": "De Zorgcirkel vernieuwt Novawhere voor de zorg van morgen | Waterland - Drimble",
             "link": "https://drimble.nl/regio/noord-holland/waterland/108767805/de-zorgcirkel-vernieuwt-novawhere-voor-de-zorg-van-morgen.html",
             "publishedDate": "01/12/2026 13:36",
-            "source": "drimble.nl, noordhollandsdagblad.nl",
+            "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-                    "publishedDate": "01/12/2026 13:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1252,6 +1249,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+            "publishedDate": "01/12/2026 13:22",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1525,7 +1533,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
