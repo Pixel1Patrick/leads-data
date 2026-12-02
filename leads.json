@@ -127,7 +127,7 @@
                     "publishedDate": "01/12/2026 17:34"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
@@ -476,7 +476,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -493,10 +493,10 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl, youtube.com",
+            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 9,
+            "duplicate_count": 8,
             "extra_bronnen": [
                 {
                     "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
@@ -509,12 +509,6 @@
                     "source": "gemeente.nu",
                     "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
                     "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
-                    "source": "youtube.com",
-                    "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
-                    "publishedDate": "01/12/2026 17:37"
                 },
                 {
                     "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
@@ -546,11 +540,24 @@
             "title": "Ziekenhuizen verwachten 'gewone drukte' tijdens jaarwisseling ondanks vuurwerkverbod",
             "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-verwachten-gewone-drukte-tijdens-jaarwisseling-ondanks-vuurwerkverbod",
             "publishedDate": "01/12/2026 19:58",
-            "source": "rtvnoord.nl",
+            "source": "nl.headtopics.com, rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
+                    "publishedDate": "01/12/2026 19:14"
+                },
+                {
+                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
+                    "source": "rtvnoord.nl",
+                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
+                    "publishedDate": "01/12/2026 19:06"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -623,17 +630,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
-            "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
-            "publishedDate": "01/12/2026 19:14",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Anouk uit De Bondgenoten moet langer in ziekenhuis blijven - RTL Nieuws",
             "link": "https://www.rtl.nl/boulevard/artikel/5668187/anouk-de-bondgenoten-ziekenhuisupdate",
             "publishedDate": "01/12/2026 19:12",
@@ -641,17 +637,6 @@
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
-            "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
-            "publishedDate": "01/12/2026 19:06",
-            "source": "rtvnoord.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -704,7 +689,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Antonius kijkt over ziekenhuisgrenzen heen: fusie met Nij Smellinghe moet ... - Omroep Flevoland",
@@ -715,7 +700,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Vijf ziekenhuizen bundelen krachten voor duurzamere zorg - Herautonline.nl",
@@ -775,6 +760,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Het kabinet heeft schijt aan de allerarmsten #jeugdzorg - YouTube",
+            "link": "https://www.youtube.com/watch?v=-4HA4hsYzU0",
+            "publishedDate": "01/12/2026 17:37",
+            "source": "youtube.com",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Stompwijk krijgt nieuwe buurtbus naar ziekenhuis en Mall of the Netherlands",
             "link": "https://nieuws.feelgoodradio.nl/stompwijk-krijgt-nieuwe-buurtbus-naar-ziekenhuis-en-mall-of-the-netherlands/",
             "publishedDate": "01/12/2026 17:32",
@@ -814,13 +810,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
                     "publishedDate": "01/12/2026 17:08"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
+                    "publishedDate": "30/11/2026 16:34"
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
+                    "publishedDate": "30/11/2026 16:34"
                 }
             ],
             "belangrijkheid": 0
@@ -972,11 +980,18 @@
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
-            "source": "zorgkrant.nl",
+            "source": "assistentensite.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
+                    "source": "assistentensite.nl",
+                    "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
+                    "publishedDate": "01/12/2026 15:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1066,17 +1081,6 @@
             "source": "weblog.independer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zwangerschap vraagt bij vijf medicijnen om aangepaste dosering - assistentensite.nl",
-            "link": "https://assistentensite.nl/zwangerschap-vraagt-bij-vijf-medicijnen-om-aangepaste-dosering/",
-            "publishedDate": "01/12/2026 15:10",
-            "source": "assistentensite.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1642,26 +1646,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-            "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
-            "publishedDate": "30/11/2026 16:34",
+            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+            "publishedDate": "30/11/2026 16:30",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
-                    "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-                    "publishedDate": "30/11/2026 16:30"
-                },
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
