@@ -135,7 +135,7 @@
                     "publishedDate": "01/12/2026 15:16"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Huisartsen trekken aan alarmbel over Vlaamse besparing op personeel - De Morgen",
@@ -418,7 +418,7 @@
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "API voor labuitslagen in ziekenhuizen - Kantesti",
@@ -619,7 +619,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -782,11 +782,18 @@
             "title": "Barneveld kleurt blauw tijdens indrukwekkende tocht met 135 voertuigen voor zieke kinderen",
             "link": "https://112vallei.nl/blue-light-4-heroes-135-hulpverleningsvoertuigen-trekken-door-barneveld-voor-zieke-kinderen/",
             "publishedDate": "01/12/2026 19:05",
-            "source": "112vallei.nl",
+            "source": "112inbeeld.nl, 112vallei.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
+                    "source": "112inbeeld.nl",
+                    "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
+                    "publishedDate": "01/12/2026 18:54"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -796,17 +803,6 @@
             "source": "leiderdorpsweekblad.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Barneveld kijkt op van stoet met 135 hulpverleningsvoertuigen voor Blue Light 4 Heroes",
-            "link": "https://112inbeeld.nl/barneveld-kijkt-op-van-stoet-met-135-hulpverleningsvoertuigen-voor-blue-light-4-heroes/",
-            "publishedDate": "01/12/2026 18:54",
-            "source": "112inbeeld.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
