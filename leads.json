@@ -29,7 +29,7 @@
             "source": "prinsesmaximacentrum.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Medicijnrobots in het M\u00e1xima rechtstreeks gekoppeld aan pati\u00ebntendossier",
@@ -271,18 +271,11 @@
             "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
             "publishedDate": "01/12/2026 23:10",
-            "source": "metronieuws.nl, zorgwijzer.nl",
+            "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
-                    "source": "metronieuws.nl",
-                    "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
-                    "publishedDate": "01/12/2026 16:11"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -542,7 +535,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -612,11 +605,24 @@
             "title": "Ziekenhuizen verwachten 'gewone drukte' tijdens jaarwisseling ondanks vuurwerkverbod",
             "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-verwachten-gewone-drukte-tijdens-jaarwisseling-ondanks-vuurwerkverbod",
             "publishedDate": "01/12/2026 19:58",
-            "source": "rtvnoord.nl",
+            "source": "nl.headtopics.com, rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
+                    "publishedDate": "01/12/2026 19:14"
+                },
+                {
+                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
+                    "source": "rtvnoord.nl",
+                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
+                    "publishedDate": "01/12/2026 19:06"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -686,24 +692,6 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
-            "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
-            "publishedDate": "01/12/2026 19:14",
-            "source": "nl.headtopics.com, rtvnoord.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
-                    "source": "rtvnoord.nl",
-                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
-                    "publishedDate": "01/12/2026 19:06"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
@@ -992,6 +980,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
+            "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
+            "publishedDate": "01/12/2026 16:11",
+            "source": "metronieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
+                    "source": "metronieuws.nl",
+                    "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
+                    "publishedDate": "01/12/2026 15:01"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
@@ -1110,17 +1116,6 @@
                 }
             ],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Sluit je geen zorgverzekering af? Dan dreigt 529,74 euro boete: zo voorkom je extra kosten",
-            "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/geen-zorgverzekering-afgesloten-boete/",
-            "publishedDate": "01/12/2026 15:01",
-            "source": "metronieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "'Niemand sluit iemand voor zijn plezier op', hoogleraar kijkt hoe dwang in de ggz minder kan | ED.nl",
