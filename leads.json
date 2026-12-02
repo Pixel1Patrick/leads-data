@@ -45,7 +45,7 @@
                     "publishedDate": "02/12/2026 07:25"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zetten we AI in om de wetenschap betrouwbaarder te maken, of houden we er dierproeven ...",
@@ -104,18 +104,11 @@
             "title": "Gronings ziekenhuis stopt verwijzingen naar gynaecologie. Wachttijd was opgelopen tot een jaar",
             "link": "https://huisartsvandaag.nl/gronings-ziekenhuis-stopt-verwijzingen-naar-gynaecologie-wachttijd-was-opgelopen-tot-een-jaar/",
             "publishedDate": "02/12/2026 06:18",
-            "source": "huisartsvandaag.nl, oogtv.nl",
+            "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
-                    "source": "oogtv.nl",
-                    "link": "https://www.oogtv.nl/2026/12/martini-ziekenhuis-stopt-gedeeltelijk-met-nieuwe-verwijzingen-voor-gynaecologische-klachten-wachttijd-loopt-op-tot-bijna-een-jaar/",
-                    "publishedDate": "02/12/2026 00:04"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -133,11 +126,18 @@
             "title": "De Cocon Hilversum schroeft capaciteit op vrieskou om daklozen te beschermen | Economy",
             "link": "https://nl.headtopics.com/news/de-cocon-hilversum-schroeft-capaciteit-op-vrieskou-om-90368875",
             "publishedDate": "02/12/2026 06:09",
-            "source": "nl.headtopics.com",
+            "source": "nl.headtopics.com, noordhollandsdagblad.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+                    "source": "noordhollandsdagblad.nl",
+                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+                    "publishedDate": "01/12/2026 13:22"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -325,6 +325,17 @@
                 }
             ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Martini Ziekenhuis stopt deels met nieuwe gynaecologische verwijzingen, want wachttijd is ...",
+            "link": "https://www.oogtv.nl/2026/12/martini-ziekenhuis-stopt-gedeeltelijk-met-nieuwe-verwijzingen-voor-gynaecologische-klachten-wachttijd-loopt-op-tot-bijna-een-jaar/",
+            "publishedDate": "02/12/2026 00:04",
+            "source": "oogtv.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
@@ -583,11 +594,18 @@
             "title": "ASGB stelt gratis berekeningstool voor deconventionering ter beschikking - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/newsletter/EAKbe2649E02/EAKbe2649S33_00",
             "publishedDate": "01/12/2026 21:06",
-            "source": "artsenkrant.pmg.be",
+            "source": "artsenkrant.pmg.be, visie.net",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
+                    "source": "visie.net",
+                    "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
+                    "publishedDate": "01/12/2026 19:18"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -749,24 +767,11 @@
             "title": "Ziekenhuizen verwachten 'gewone drukte' tijdens jaarwisseling ondanks vuurwerkverbod",
             "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-verwachten-gewone-drukte-tijdens-jaarwisseling-ondanks-vuurwerkverbod",
             "publishedDate": "01/12/2026 19:58",
-            "source": "nl.headtopics.com, rtvnoord.nl",
+            "source": "rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
-                    "publishedDate": "01/12/2026 19:14"
-                },
-                {
-                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
-                    "source": "rtvnoord.nl",
-                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
-                    "publishedDate": "01/12/2026 19:06"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -795,28 +800,51 @@
             "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - ZORG",
             "link": "https://nl.headtopics.com/news/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-90356943",
             "publishedDate": "01/12/2026 19:19",
-            "source": "nl.headtopics.com, oost.nl",
+            "source": "nl.headtopics.com, oost.nl, open.overheid.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - RTV Oost",
                     "source": "oost.nl",
                     "link": "https://www.oost.nl/amp/nieuws/3725448/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-voor-parkeervergunning",
                     "publishedDate": "01/12/2026 17:02"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
+                    "publishedDate": "01/12/2026 14:32"
+                },
+                {
+                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
+                    "publishedDate": "01/12/2026 14:32"
                 }
             ],
             "belangrijkheid": 0
         },
         {
-            "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
-            "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
-            "publishedDate": "01/12/2026 19:18",
-            "source": "visie.net",
+            "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
+            "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
+            "publishedDate": "01/12/2026 19:14",
+            "source": "nl.headtopics.com",
             "category": "Overig",
-            "feed_label": "Alert huisarts",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
+            "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
+            "publishedDate": "01/12/2026 19:06",
+            "source": "rtvnoord.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1179,24 +1207,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake 3-den Noodkreet mbt  mantelzorger",
-            "link": "https://open.overheid.nl/details/d2b9dd4d-e02a-4bbf-915d-a608549c519e",
-            "publishedDate": "01/12/2026 14:32",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief  inzake 3-den Noodkreet mbt mantelzorger",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9fa56f3b-3dd7-4b71-9d1a-141c4c3357af",
-                    "publishedDate": "01/12/2026 14:32"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Opinie: 'Betaalbare zorgpremie betekent keuzes maken' | Praat mee | AD.nl",
             "link": "https://www.ad.nl/praat-mee/opinie-betaalbare-zorgpremie-betekent-keuzes-maken~a60e0070/",
             "publishedDate": "01/12/2026 14:31",
@@ -1258,17 +1268,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-            "publishedDate": "01/12/2026 13:22",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1526,7 +1525,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
