@@ -144,11 +144,17 @@
             "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant | Meppel - Drimble",
             "link": "https://drimble.nl/regio/drenthe/meppel/108776224/nieuw-clientenportaal-in-de-ouderenzorg-van-treant.html",
             "publishedDate": "02/12/2026 00:03",
-            "source": "drenthe.nieuws.nl, drimble.nl, westerwoldeactueel.nl",
+            "source": "de-wolden.nieuws.nl, drenthe.nieuws.nl, drimble.nl, westerwoldeactueel.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant - De Wolden",
+                    "source": "de-wolden.nieuws.nl",
+                    "link": "https://de-wolden.nieuws.nl/nieuws-uit-de-omliggende-gemeenten-rond-de-wolden/nieuw-clientenportaal-in-de-ouderenzorg-van-treant",
+                    "publishedDate": "02/12/2026 00:01"
+                },
                 {
                     "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant - Westerwolde Actueel",
                     "source": "westerwoldeactueel.nl",
@@ -212,11 +218,18 @@
             "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
             "publishedDate": "01/12/2026 23:10",
-            "source": "zorgwijzer.nl",
+            "source": "metronieuws.nl, zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
+                    "source": "metronieuws.nl",
+                    "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
+                    "publishedDate": "01/12/2026 16:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -476,7 +489,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Wat kunnen ziekenhuizen doen om no-show bij diabetes type 1 te verminderen? | STZ",
@@ -636,8 +649,15 @@
             "source": "rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kijkers leven mee met Anouk na ziekenhuisbezoek in De Bondgenoten, maar uiten ook kritiek",
+                    "source": "rtl.nl",
+                    "link": "https://www.rtl.nl/boulevard/artikel/5668102/kijkers-verdeeld-over-ziekenhuisbezoek-anouk-de-bondgenoten",
+                    "publishedDate": "01/12/2026 17:02"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -689,7 +709,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Antonius kijkt over ziekenhuisgrenzen heen: fusie met Nij Smellinghe moet ... - Omroep Flevoland",
@@ -700,7 +720,7 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Vijf ziekenhuizen bundelen krachten voor duurzamere zorg - Herautonline.nl",
@@ -810,25 +830,13 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over hulp aan jongeren en volwassenen met eetstoornissen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a3f5a4d-6f2f-4401-b509-e4d1a9ea8ff4",
                     "publishedDate": "01/12/2026 17:08"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
-                    "publishedDate": "30/11/2026 16:34"
-                },
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
-                    "publishedDate": "30/11/2026 16:34"
                 }
             ],
             "belangrijkheid": 0
@@ -840,17 +848,6 @@
             "source": "dvhn.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kijkers leven mee met Anouk na ziekenhuisbezoek in De Bondgenoten, maar uiten ook kritiek",
-            "link": "https://www.rtl.nl/boulevard/artikel/5668102/kijkers-verdeeld-over-ziekenhuisbezoek-anouk-de-bondgenoten",
-            "publishedDate": "01/12/2026 17:02",
-            "source": "rtl.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -962,17 +959,6 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
-            "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
-            "publishedDate": "01/12/2026 16:11",
-            "source": "metronieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1646,14 +1632,26 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-            "publishedDate": "30/11/2026 16:30",
+            "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+            "link": "https://open.overheid.nl/details/95b6ed69-f7f7-491d-bb6c-b7d5128f9405",
+            "publishedDate": "30/11/2026 16:34",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
+                    "publishedDate": "30/11/2026 16:34"
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+                    "publishedDate": "30/11/2026 16:30"
+                },
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
