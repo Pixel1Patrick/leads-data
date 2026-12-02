@@ -327,11 +327,18 @@
             "title": "Live: oorlog in Oekra\u00efne en Russische aanvallen volgen - Leeuwarder Courant",
             "link": "https://www.lc.nl/buitenland/rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/158543793.html",
             "publishedDate": "01/12/2026 21:43",
-            "source": "lc.nl",
+            "source": "lc.nl, telegraaf.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "LIVE | Alle ontwikkelingen in de Oekra\u00efne-Rusland-oorlog | De Telegraaf",
+                    "source": "telegraaf.nl",
+                    "link": "https://www.telegraaf.nl/buitenland/live-rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/165349908.html",
+                    "publishedDate": "01/12/2026 21:24"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -371,27 +378,9 @@
             "title": "Nieuwe familiekamer in Adrz: plek om je terug te trekken bij slecht nieuws - Omroep Zeeland",
             "link": "https://www.omroepzeeland.nl/nieuws/18994419/nieuwe-familiekamer-in-adrz-plek-om-je-terug-te-trekken-bij-slecht-nieuws",
             "publishedDate": "01/12/2026 21:28",
-            "source": "omroepzeeland.nl, rtvnoord.nl",
+            "source": "omroepzeeland.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
-                    "source": "rtvnoord.nl",
-                    "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
-                    "publishedDate": "01/12/2026 19:06"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "LIVE | Alle ontwikkelingen in de Oekra\u00efne-Rusland-oorlog | De Telegraaf",
-            "link": "https://www.telegraaf.nl/buitenland/live-rusland-deelt-harde-klap-uit-aan-oekraense-energie-infrastructuur-elf-ziekenhuizen-in-kiev-schakelen-over-op-noodgeneratoren-door-stroomuitval/165349908.html",
-            "publishedDate": "01/12/2026 21:24",
-            "source": "telegraaf.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -422,18 +411,11 @@
             "title": "Nieuwe reeks maatregelen rond langdurig zieken van kracht - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/newsletter/EAKbe2649E02/EAKbe2649S21_00",
             "publishedDate": "01/12/2026 21:06",
-            "source": "artsenkrant.pmg.be, visie.net",
+            "source": "artsenkrant.pmg.be",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
-                    "source": "visie.net",
-                    "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
-                    "publishedDate": "01/12/2026 19:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -476,7 +458,7 @@
             "source": "bd.nl, bndestem.nl, destentor.nl, gelderlander.nl, tubantia.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 7,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Iets doen voor een ander is goed voor je welzijn: 'Denk niet: daar zit niemand op te wachten'",
@@ -501,18 +483,6 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/gezond/iets-doen-voor-een-ander-is-goed-voor-je-welzijn-denk-niet-daar-zit-niemand-op-te-wachten~a6186444/",
                     "publishedDate": "01/12/2026 19:18"
-                },
-                {
-                    "title": "Is het ziekenhuis een ontmoetingsplaats voor ouderen aan het worden? | Regio - Tubantia",
-                    "source": "tubantia.nl",
-                    "link": "https://www.tubantia.nl/winterswijk/is-het-ziekenhuis-een-ontmoetingsplaats-voor-ouderen-aan-het-worden~ac379805f/",
-                    "publishedDate": "01/12/2026 19:25"
-                },
-                {
-                    "title": "Is het ziekenhuis een ontmoetingsplaats voor ouderen aan het worden? | Regio | De Stentor.nl",
-                    "source": "destentor.nl",
-                    "link": "https://www.destentor.nl/bronckhorst/is-het-ziekenhuis-een-ontmoetingsplaats-voor-ouderen-aan-het-worden~ac379805f/",
-                    "publishedDate": "01/12/2026 17:53"
                 }
             ],
             "belangrijkheid": 0
@@ -543,36 +513,11 @@
             "title": "Eigen bijdrage in jeugdzorg oogst bergen kritiek: \u201eKinderen worden hier de dupe van\u201d",
             "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van-1",
             "publishedDate": "01/12/2026 20:08",
-            "source": "binnenlandsbestuur.nl, gemeente.nu, nrc.nl, rd.nl",
+            "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 8,
-            "extra_bronnen": [
-                {
-                    "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
-                    "publishedDate": "01/12/2026 19:58"
-                },
-                {
-                    "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
-                    "source": "gemeente.nu",
-                    "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
-                    "publishedDate": "01/12/2026 19:17"
-                },
-                {
-                    "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
-                    "source": "binnenlandsbestuur.nl",
-                    "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
-                    "publishedDate": "01/12/2026 16:37"
-                },
-                {
-                    "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
-                    "publishedDate": "01/12/2026 15:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -594,6 +539,17 @@
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Pleegmoeder vindt eigen bijdrage ouders in jeugdzorg cru: \u201eExtra betaling geeft alleen maar stress\u201d",
+            "link": "https://www.rd.nl/artikel/eigen-bijdrage-in-jeugdzorg-oogst-bergen-kritiek-kinderen-worden-hier-de-dupe-van",
+            "publishedDate": "01/12/2026 19:58",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -620,27 +576,72 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Is het ziekenhuis een ontmoetingsplaats voor ouderen aan het worden? | Regio - Tubantia",
+            "link": "https://www.tubantia.nl/winterswijk/is-het-ziekenhuis-een-ontmoetingsplaats-voor-ouderen-aan-het-worden~ac379805f/",
+            "publishedDate": "01/12/2026 19:25",
+            "source": "destentor.nl, tubantia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Is het ziekenhuis een ontmoetingsplaats voor ouderen aan het worden? | Regio | De Stentor.nl",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/bronckhorst/is-het-ziekenhuis-een-ontmoetingsplaats-voor-ouderen-aan-het-worden~ac379805f/",
+                    "publishedDate": "01/12/2026 17:53"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - ZORG",
             "link": "https://nl.headtopics.com/news/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-90356943",
             "publishedDate": "01/12/2026 19:19",
             "source": "nl.headtopics.com, oost.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Huisartsen in Enschede gaan toch niet 'hoofdprijs' betalen voor parkeervergunning - RTV Oost",
                     "source": "oost.nl",
                     "link": "https://www.oost.nl/amp/nieuws/3725448/huisartsen-in-enschede-gaan-toch-niet-hoofdprijs-betalen-voor-parkeervergunning",
                     "publishedDate": "01/12/2026 17:02"
-                },
-                {
-                    "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
-                    "publishedDate": "01/12/2026 19:14"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
+            "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
+            "publishedDate": "01/12/2026 19:18",
+            "source": "visie.net",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet werkt eigen bijdrage voor jeugdhulp verder uit - Gemeente.nu",
+            "link": "https://www.gemeente.nu/sociaal/jeugdzorg/kabinet-werkt-eigen-bijdrage-voor-jeugdhulp-verder-uit/",
+            "publishedDate": "01/12/2026 19:17",
+            "source": "gemeente.nu",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen in Groningen bereiden zich voor op drukke jaarwisseling ondanks vuurwerkverbod",
+            "link": "https://nl.headtopics.com/news/ziekenhuizen-in-groningen-bereiden-zich-voor-op-drukke-90357399",
+            "publishedDate": "01/12/2026 19:14",
+            "source": "nl.headtopics.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -651,6 +652,17 @@
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen ook deze jaarwisseling extra bemand, ondanks vuurwerkverbod - RTV Noord",
+            "link": "https://www.rtvnoord.nl/zorg/1456377/ziekenhuizen-ook-deze-jaarwisseling-extra-bemand-ondanks-vuurwerkverbod",
+            "publishedDate": "01/12/2026 19:06",
+            "source": "rtvnoord.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -896,6 +908,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Eigen bijdrage jeugdhulp: zeven vragen over een omstreden voorstel - Binnenlands Bestuur",
+            "link": "https://www.binnenlandsbestuur.nl/sociaal/eigen-bijdrage-jeugdhulp-zeven-vragen-over-het-voorstel",
+            "publishedDate": "01/12/2026 16:37",
+            "source": "binnenlandsbestuur.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zorgpolis, BKR-gegevens en energiecontract: deze drie dingen check je nu beter even",
             "link": "https://www.welingelichtekringen.nl/samenleving/zorgpolis-bkr-gegevens-en-energiecontract-deze-drie-dingen-check-je-nu-beter-even",
             "publishedDate": "01/12/2026 16:34",
@@ -1095,6 +1118,17 @@
             "source": "metronieuws.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Terug van (nooit echt) weggeweest: de eigen bijdrage in de jeugdzorg - NRC",
+            "link": "https://www.nrc.nl/nieuws/2026/12/01/terug-van-nooit-echt-weggeweest-de-eigen-bijdrage-in-de-jeugdzorg-a4942694",
+            "publishedDate": "01/12/2026 15:01",
+            "source": "nrc.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
