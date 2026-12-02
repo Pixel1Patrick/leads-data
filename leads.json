@@ -344,10 +344,10 @@
             "title": "Activiteiten failliet Modern Care Jeugdzorg voortgezet door branchegenoot (die zelf ook niet ...",
             "link": "https://drimble.nl/regio/gelderland/achterhoek/108776416/activiteiten-failliet-modern-care-jeugdzorg-voortgezet-door-branchegenoot-die-zelf-ook-niet-al-te-solide-is.html",
             "publishedDate": "02/12/2026 00:04",
-            "source": "drimble.nl, gelderlander.nl, rtvnoord.nl, tubantia.nl",
+            "source": "drimble.nl, gelderlander.nl, tubantia.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Activiteiten failliet Modern Care Jeugdzorg voortgezet door branchegenoot (die zelf ook niet ...",
@@ -366,12 +366,6 @@
                     "source": "gelderlander.nl",
                     "link": "https://www.gelderlander.nl/enschede/activiteiten-failliet-modern-care-jeugdzorg-voortgezet-door-branchegenoot-die-zelf-ook-niet-al-te-solide-is~aa9215a3/",
                     "publishedDate": "01/12/2026 17:34"
-                },
-                {
-                    "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
-                    "source": "rtvnoord.nl",
-                    "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
-                    "publishedDate": "01/12/2026 19:40"
                 }
             ],
             "belangrijkheid": 0
@@ -454,22 +448,24 @@
             "title": "Bij 27 van de 52 zorgverzekeringen krijg je minder vergoed: zit jouw polis erbij? - Zorgwijzer",
             "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/bij-27-van-de-52-zorgverzekeringen-krijg-je-minder-vergoed-zit-jouw-polis-erbij",
             "publishedDate": "01/12/2026 23:10",
-            "source": "zorgwijzer.nl",
+            "source": "actueel365.nl, metronieuws.nl, zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgverzekering 2027: ruim de helft van de basispolissen kennen beperkingen - Actueel365",
-            "link": "https://actueel365.nl/zorgverzekering-2027-beperkingen-basispolissen",
-            "publishedDate": "01/12/2026 22:50",
-            "source": "actueel365.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgverzekering 2027: ruim de helft van de basispolissen kennen beperkingen - Actueel365",
+                    "source": "actueel365.nl",
+                    "link": "https://actueel365.nl/zorgverzekering-2027-beperkingen-basispolissen",
+                    "publishedDate": "01/12/2026 22:50"
+                },
+                {
+                    "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
+                    "source": "metronieuws.nl",
+                    "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
+                    "publishedDate": "01/12/2026 16:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -644,18 +640,11 @@
             "title": "Nieuwe reeks maatregelen rond langdurig zieken van kracht - Artsenkrant",
             "link": "https://artsenkrant.pmg.be/nl/newsletter/EAKbe2649E02/EAKbe2649S21_00",
             "publishedDate": "01/12/2026 21:06",
-            "source": "artsenkrant.pmg.be, visie.net",
+            "source": "artsenkrant.pmg.be",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
-                    "source": "visie.net",
-                    "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
-                    "publishedDate": "01/12/2026 19:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -783,7 +772,7 @@
                     "publishedDate": "01/12/2026 15:01"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Per jaar sterven nog 570.000 mensen aan aids, directeur Aidsfonds kent de redenen - Metro Nieuws",
@@ -792,6 +781,17 @@
             "source": "metronieuws.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
+            "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
+            "publishedDate": "01/12/2026 19:40",
+            "source": "rtvnoord.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorgaanbieder",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -812,6 +812,17 @@
                     "publishedDate": "01/12/2026 17:02"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Langdurig zieken voortaan nog nauwer opgevolgd - Visie.net",
+            "link": "https://visie.net/artikel/nieuwe-regels-langdurig-zieken",
+            "publishedDate": "01/12/2026 19:18",
+            "source": "visie.net",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -881,7 +892,7 @@
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Katwijkse apotheker reikt de Gouden Zetpil uit aan Zilveren Kruis - Leidsch Dagblad",
@@ -1045,17 +1056,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zorgverzekering kiezen voor 2027? Bij 27 van de 52 polissen kun je voor extra kosten ...",
-            "link": "https://www.metronieuws.nl/geld-carriere/2026/12/zorgverzekeringen-2027-minder-vergoeding/",
-            "publishedDate": "01/12/2026 16:11",
-            "source": "metronieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Aanpassing dosering sommige medicijnen nodig bij zwangerschap - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21730-aanpassing-dosering-sommige-medicijnen-nodig-bij-zwangerschap",
             "publishedDate": "01/12/2026 16:08",
@@ -1086,7 +1086,7 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over prijsafspraken met Leadiant",
@@ -1267,18 +1267,22 @@
             "title": "Bibliotheken in Oldambt helpen bij vergelijken van zorgverzekeringen | Regio | AD.nl",
             "link": "https://www.ad.nl/oldambt/bibliotheken-in-oldambt-helpen-bij-vergelijken-van-zorgverzekeringen~a03d1286/",
             "publishedDate": "01/12/2026 13:25",
-            "source": "ad.nl, noordhollandsdagblad.nl",
+            "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
-                    "publishedDate": "01/12/2026 13:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgcentrum Novawhere in Purmerend ondergaat metamorfose - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/zorgcentrum-novawhere-in-purmerend-ondergaat-metamorfose-renovatie-en-nieuwbouw-meer-appartementen/165367616.html",
+            "publishedDate": "01/12/2026 13:22",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1534,7 +1538,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "[CNV] Loonstijging cao Apotheken vanaf 1 januari 2027: 3,86%",
@@ -1545,7 +1549,7 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Oncologieverpleegkundige polikliniek Chirurgische oncologie - Werken bij UMC Utrecht",
@@ -1631,26 +1635,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Antwoorden op Kamervragen over veiligheid van en toezicht op laboratoria RIVM",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3f2dbd75-698f-4a43-a4ac-af7c31c1a693",
                     "publishedDate": "30/11/2026 16:34"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
-            "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
-            "publishedDate": "30/11/2026 16:30",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d7965339-7766-41a6-9aa5-998c83383b2d",
+                    "publishedDate": "30/11/2026 16:30"
+                },
                 {
                     "title": "[Beslisnota] Beslisnota bij antwoorden op Kamervragen over aanhoudende vertraging bij verhuizing RIVM en veiligheidsrisico's bij huidige laboratoria",
                     "source": "open.overheid.nl",
@@ -1669,7 +1667,7 @@
             "feed_label": "LAD (vakbond)",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorg van de Zaak (Colbe) maakt inzet bekend voor nieuwe cao",
