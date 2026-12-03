@@ -64,6 +64,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Wie klaagt over onveilige zorg, staat meteen al met 1-0 achter - Joop - BNNVARA",
+            "link": "https://www.bnnvara.nl/joop/artikelen/wie-klaagt-over-onveilige-zorg-staat-meteen-al-met-1-0-achter",
+            "publishedDate": "03/12/2026 13:03",
+            "source": "bnnvara.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgaanbieder",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Man moet 10 jaar cel in voor schudden baby en verkrachten en mishandelen vrouw",
             "link": "https://www.omroepwest.nl/misdaad/5179154/man-moet-10-jaar-cel-in-voor-schudden-baby-en-verkrachten-en-mishandelen-vrouw",
             "publishedDate": "03/12/2026 12:58",
@@ -490,11 +501,30 @@
             "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
             "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
             "publishedDate": "03/12/2026 06:19",
-            "source": "huisartsvandaag.nl",
+            "source": "huisartsvandaag.nl, nporadio1.nl, rd.nl, youtube.com",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 6,
+            "extra_bronnen": [
+                {
+                    "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
+                    "source": "nporadio1.nl",
+                    "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
+                    "publishedDate": "03/12/2026 03:11"
+                },
+                {
+                    "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
+                    "source": "youtube.com",
+                    "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
+                    "publishedDate": "03/12/2026 01:35"
+                },
+                {
+                    "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
+                    "publishedDate": "02/12/2026 21:40"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -529,17 +559,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
-            "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
-            "publishedDate": "03/12/2026 03:11",
-            "source": "nporadio1.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Uitvoeringen The Messiah door gospelkoor gaan niet door - Castricummer",
@@ -579,17 +598,6 @@
             "link": "https://nl.headtopics.com/news/amsterdam-bezuinigt-42-miljoen-op-jeugdzorg-na-failliet-90399487",
             "publishedDate": "03/12/2026 02:19",
             "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
-            "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
-            "publishedDate": "03/12/2026 01:35",
-            "source": "youtube.com",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
@@ -820,17 +828,6 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
-            "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
-            "publishedDate": "02/12/2026 21:40",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1361,18 +1358,22 @@
             "title": "Storm in Gaza treft 20.000 tenten en legt ziekenhuisafdelingen stil | Marokko Nieuws",
             "link": "https://nieuws.marokko.nl/119713/storm-in-gaza-treft-20000-tenten-en-legt-ziekenhuisafdelingen-stil/",
             "publishedDate": "02/12/2026 17:27",
-            "source": "haarlemsdagblad.nl, nieuws.marokko.nl",
+            "source": "nieuws.marokko.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen en duizenden tenten overstroomd in Gaza - Haarlems Dagblad",
-                    "source": "haarlemsdagblad.nl",
-                    "link": "https://www.haarlemsdagblad.nl/buitenland/ziekenhuizen-en-duizenden-tenten-overstroomd-in-gaza/165437308.html",
-                    "publishedDate": "02/12/2026 17:23"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen en duizenden tenten overstroomd in Gaza - Haarlems Dagblad",
+            "link": "https://www.haarlemsdagblad.nl/buitenland/ziekenhuizen-en-duizenden-tenten-overstroomd-in-gaza/165437308.html",
+            "publishedDate": "02/12/2026 17:23",
+            "source": "haarlemsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1467,18 +1468,11 @@
             "title": "Breed gedragen cao VVT treedt formeel in werking - Actiz",
             "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
             "publishedDate": "02/12/2026 16:21",
-            "source": "actiz.nl, nu91.nl",
+            "source": "actiz.nl",
             "category": "Brancheverenigingen",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
-                    "source": "nu91.nl",
-                    "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
-                    "publishedDate": "02/12/2026 15:11"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -1532,26 +1526,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/1d8346c6-0a9a-4c4c-8296-0b02ddc7be5f",
                     "publishedDate": "02/12/2026 16:08"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Toelichting op de ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
-            "link": "https://open.overheid.nl/details/1ab52e26-d138-487f-8dec-98c4ef72186a",
-            "publishedDate": "02/12/2026 16:08",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Toelichting op de ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/1ab52e26-d138-487f-8dec-98c4ef72186a",
+                    "publishedDate": "02/12/2026 16:08"
+                },
                 {
                     "title": "Kamerbrief over aanbieding ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
@@ -1562,6 +1550,12 @@
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ffac7cf0-a8df-4a29-9beb-8979c5e6f83e",
+                    "publishedDate": "02/12/2026 15:56"
+                },
+                {
+                    "title": "Bijlage behorende bij artikel 1 van de Regeling maximumprijzen geneesmiddelen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/775269f2-ce4d-4242-9e0d-d74d76da3a8f",
                     "publishedDate": "02/12/2026 15:56"
                 }
             ],
@@ -1585,7 +1579,7 @@
             "source": "ad.nl, amersfoort.nl, soestercourant.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Na protest en handtekeningenactie van omwonenden grijpt Amersfoort in: komst Fivoor nog ... - AD",
@@ -1618,17 +1612,6 @@
                     "publishedDate": "02/12/2026 16:00"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Bijlage behorende bij artikel 1 van de Regeling maximumprijzen geneesmiddelen",
-            "link": "https://open.overheid.nl/details/775269f2-ce4d-4242-9e0d-d74d76da3a8f",
-            "publishedDate": "02/12/2026 15:56",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1733,6 +1716,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
+            "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
+            "publishedDate": "02/12/2026 15:11",
+            "source": "nu91.nl",
+            "category": "Vakbonden",
+            "feed_label": "NU91",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Eindbod Cao Arbo Unie bevat duidelijke verbeteringen",
             "link": "https://www.lad.nl/eindbod-cao-arbo-unie-bevat-duidelijke-verbeteringen/",
             "publishedDate": "02/12/2026 15:11",
@@ -1761,17 +1755,6 @@
             "source": "umcutrecht.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Na bijna drie jaar gaat het licht eindelijk branden in zorgwoningen aan Groene Loper in Maastricht",
-            "link": "https://www.limburger.nl/regio/maastricht/na-bijna-drie-jaar-gaat-het-licht-eindelijk-branden-in-zorgwoningen-aan-groene-loper-in-maastricht/138317020.html",
-            "publishedDate": "02/12/2026 13:44",
-            "source": "limburger.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1869,17 +1852,6 @@
                     "publishedDate": "01/12/2026 10:07"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
-            "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
-            "publishedDate": "01/12/2026 19:40",
-            "source": "rtvnoord.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
