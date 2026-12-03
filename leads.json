@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
+            "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
+            "publishedDate": "03/12/2026 00:19",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Aanbieders van specialistische jeugdhulp zijn duizenden fte's kwijt aan papierwerk",
             "link": "https://huisartsvandaag.nl/aanbieders-van-specialistische-jeugdhulp-zijn-duizenden-ftes-kwijt-aan-papierwerk/",
             "publishedDate": "03/12/2026 00:14",
@@ -994,12 +1005,31 @@
             "title": "Sanquin gooit donorbloed weg door Ozempic: 'niet iedereen beseft dat het een geneesmiddel is'",
             "link": "https://www.bnr.nl/nieuws/nieuws-politiek/10616502/sanquin-gooit-donorbloed-weg-door-ozempic-niet-iedereen-beseft-dat-het-een-geneesmiddel-is",
             "publishedDate": "02/12/2026 16:18",
-            "source": "bnr.nl",
+            "source": "bnr.nl, cnv.nl, nrc.nl, plusonline.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Bloedbank Sanquin moet bloed weggooien wegens Ozempicgebruik door donoren ... - NRC",
+                    "source": "nrc.nl",
+                    "link": "https://www.nrc.nl/nieuws/2026/12/02/bloedbank-sanquin-moet-bloed-weggooien-wegens-ozempicgebruik-door-donoren-waarom-is-dat-risicovol-a4942825",
+                    "publishedDate": "02/12/2026 16:07"
+                },
+                {
+                    "title": "Sanquin gooit geregeld donorbloed weg na meldingen over Ozempic - Plusonline",
+                    "source": "plusonline.nl",
+                    "link": "https://www.plusonline.nl/bloed/sanquin-gooit-geregeld-donorbloed-weg-na-meldingen-over-ozempic/",
+                    "publishedDate": "02/12/2026 11:27"
+                },
+                {
+                    "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
+                    "publishedDate": "01/12/2026 10:07"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Wijzigingen maximumprijzen geneesmiddelen per 1 april 2027",
@@ -1044,42 +1074,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Bloedbank Sanquin moet bloed weggooien wegens Ozempicgebruik door donoren ... - NRC",
-            "link": "https://www.nrc.nl/nieuws/2026/12/02/bloedbank-sanquin-moet-bloed-weggooien-wegens-ozempicgebruik-door-donoren-waarom-is-dat-risicovol-a4942825",
-            "publishedDate": "02/12/2026 16:07",
-            "source": "nos.nl, nrc.nl, plusonline.nl, telegraaf.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Bloedbank Sanquin moet bloed weggooien omdat donoren afslankmiddelen gebruiken",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmiddelen-gebruiken",
-                    "publishedDate": "02/12/2026 12:13"
-                },
-                {
-                    "title": "Bloedbank Sanquin moet bloed weggooien omdat donoren afslankmedicatie gebruiken",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmedicatie-gebruiken",
-                    "publishedDate": "02/12/2026 11:29"
-                },
-                {
-                    "title": "Bloedbank Sanquin vernietigt bloed omdat donoren afslankmiddelen gebruiken - De Telegraaf",
-                    "source": "telegraaf.nl",
-                    "link": "https://www.telegraaf.nl/binnenland/bloedbank-sanquin-vernietigt-bloed-omdat-donoren-afslankmiddelen-gebruiken/165413682.html",
-                    "publishedDate": "02/12/2026 11:23"
-                },
-                {
-                    "title": "Sanquin gooit geregeld donorbloed weg na meldingen over Ozempic - Plusonline",
-                    "source": "plusonline.nl",
-                    "link": "https://www.plusonline.nl/bloed/sanquin-gooit-geregeld-donorbloed-weg-na-meldingen-over-ozempic/",
-                    "publishedDate": "02/12/2026 11:27"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Argenx-CEO over nakend tweede medicijn: 'Dit is het 'blue sky'-scenario' | De Tijd",
             "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-ceo-over-nakend-tweede-medicijn-dit-is-het-blue-sky-scenario/10707829.html",
             "publishedDate": "02/12/2026 16:06",
@@ -1094,16 +1088,22 @@
             "title": "Raadsfractie POS maakt zich zorgen om komst van Fivoor naar Zon en Schild - Soester Courant",
             "link": "https://www.soestercourant.nl/lokaal/overig/1332513/raadsfractie-pos-maakt-zich-zorgen-om-komst-van-fivoor-naar-z",
             "publishedDate": "02/12/2026 16:03",
-            "source": "ad.nl, destadamersfoort.nl, soestercourant.nl",
+            "source": "ad.nl, amersfoort.nl, destadamersfoort.nl, soestercourant.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 3,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Na protest en handtekeningenactie van omwonenden grijpt Amersfoort in: komst Fivoor nog ... - AD",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/amersfoort/na-protest-en-handtekeningenactie-van-omwonenden-grijpt-amersfoort-in-komst-fivoor-nog-lang-niet-zeker~af9c5b15/",
                     "publishedDate": "02/12/2026 16:02"
+                },
+                {
+                    "title": "Amersfoort stelt regels voor nieuwe forensische zorg",
+                    "source": "amersfoort.nl",
+                    "link": "https://www.amersfoort.nl/amersfoort-stelt-regels-voor-nieuwe-forensische-zorg",
+                    "publishedDate": "02/12/2026 15:23"
                 },
                 {
                     "title": "Gemeente Amersfoort stelt voorwaarden aan vestiging forensische zorg na plannen Fivoor",
@@ -1147,17 +1147,11 @@
             "title": "Treant start met nieuw cli\u00ebntenportaal in ouderenzorg - De Nieuwsbode",
             "link": "https://www.nieuwsbode.info/nieuws/algemeen/124976/treant-start-met-nieuw-clientenportaal-in-ouderenzorg",
             "publishedDate": "02/12/2026 15:49",
-            "source": "de-wolden.nieuws.nl, hoogeveenschecourant.nl, nieuwsbode.info",
+            "source": "de-wolden.nieuws.nl, nieuwsbode.info",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Bewoners en cli\u00ebnten van Olden Kinholt en Weidesteyn krijgen eigen regie via nieuw digitaal portaal",
-                    "source": "hoogeveenschecourant.nl",
-                    "link": "https://www.hoogeveenschecourant.nl/hoogeveen/bewoners-en-clienten-van-olden-kinholt-en-weidesteyn-krijgen-eigen-regie-via-nieuw-digitaal-portaal/165415057.html",
-                    "publishedDate": "02/12/2026 10:49"
-                },
                 {
                     "title": "Nieuw cli\u00ebntenportaal in de ouderenzorg van Treant - De Wolden",
                     "source": "de-wolden.nieuws.nl",
@@ -1197,17 +1191,6 @@
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Amersfoort stelt regels voor nieuwe forensische zorg",
-            "link": "https://www.amersfoort.nl/amersfoort-stelt-regels-voor-nieuwe-forensische-zorg",
-            "publishedDate": "02/12/2026 15:23",
-            "source": "amersfoort.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1529,6 +1512,30 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Bloedbank Sanquin moet bloed weggooien omdat donoren afslankmiddelen gebruiken",
+            "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmiddelen-gebruiken",
+            "publishedDate": "02/12/2026 12:13",
+            "source": "nos.nl, telegraaf.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Bloedbank Sanquin moet bloed weggooien omdat donoren afslankmedicatie gebruiken",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmedicatie-gebruiken",
+                    "publishedDate": "02/12/2026 11:29"
+                },
+                {
+                    "title": "Bloedbank Sanquin vernietigt bloed omdat donoren afslankmiddelen gebruiken - De Telegraaf",
+                    "source": "telegraaf.nl",
+                    "link": "https://www.telegraaf.nl/binnenland/bloedbank-sanquin-vernietigt-bloed-omdat-donoren-afslankmiddelen-gebruiken/165413682.html",
+                    "publishedDate": "02/12/2026 11:23"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Opvang voor 80 minderjarige asielzoekers verhuist van Almere Buiten naar Almere Stad | 1Almere",
             "link": "https://1almere.nl/nieuws/artikel/opvang-voor-80-minderjarige-asielzoekers-verhuist-van-almere-buiten-naar-almere-stad",
             "publishedDate": "02/12/2026 12:11",
@@ -1619,6 +1626,17 @@
             "source": "nvz-ziekenhuizen.nl",
             "category": "Brancheverenigingen",
             "feed_label": "NVZ Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Bewoners en cli\u00ebnten van Olden Kinholt en Weidesteyn krijgen eigen regie via nieuw digitaal portaal",
+            "link": "https://www.hoogeveenschecourant.nl/hoogeveen/bewoners-en-clienten-van-olden-kinholt-en-weidesteyn-krijgen-eigen-regie-via-nieuw-digitaal-portaal/165415057.html",
+            "publishedDate": "02/12/2026 10:49",
+            "source": "hoogeveenschecourant.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1745,17 +1763,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Twente vangt te weinig asielzoekers op, Den Haag gaat nu zelf plekken aanwijzen - AD",
-            "link": "https://www.ad.nl/enschede/twente-vangt-te-weinig-asielzoekers-op-den-haag-gaat-nu-zelf-plekken-aanwijzen~a717062d/",
-            "publishedDate": "02/12/2026 01:07",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
             "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
             "publishedDate": "01/12/2026 19:40",
@@ -1870,17 +1877,6 @@
             "source": "artsenkrant.pmg.be",
             "category": "Overig",
             "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
-            "publishedDate": "01/12/2026 10:07",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2561,41 +2557,9 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "[Nieuws] Anneke Westerlaken: \u2018We moeten eerlijker zijn over de keuzes die we maken in de zorg\u2019",
-            "link": "https://www.actiz.nl/actueel/anneke-westerlaken-we-moeten-eerlijker-zijn-over-de-keuzes-die-we-maken-de-zorg",
-            "publishedDate": "19/11/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         }
     ],
     "agenda": [
-        {
-            "titel": "Langdurige zorg ",
-            "datum_kort": "02-12-2026",
-            "tijd": "13:30\n18:30",
-            "soort": "Commissiedebat",
-            "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2025A01175"
-        },
-        {
-            "titel": "Goedkeuring van de op 1 juni 2024 te Gen\u00e8ve aangenomen wijzigingen van de op 23 mei 2005 te Gen\u00e8ve tot stand gekomen Internationale Gezondheidsregeling (2005) (Trb. 2024, 132 en Trb. 2025, 32)",
-            "datum_kort": "02-12-2026",
-            "tijd": "14:00\n14:00",
-            "soort": "\ud83d\udd12 Besloten inbreng verslag (wetsvoorstel)",
-            "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A08354"
-        },
-        {
-            "titel": "Kabinetsreactie advies Gezondheidsraad Transgenderzorg voor Jongeren",
-            "datum_kort": "02-12-2026",
-            "tijd": "14:00\n14:00",
-            "soort": "\ud83d\udd12 Besloten inbreng schriftelijk overleg",
-            "link": "https://www.tweedekamer.nl/debat_en_vergadering/commissievergaderingen/details?id=2026A07937"
-        },
         {
             "titel": "Kabinetsreactie Gezondheidsraadadvies 13-wekenecho",
             "datum_kort": "08-12-2026",
