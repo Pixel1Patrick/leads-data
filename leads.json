@@ -421,21 +421,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a4b310cf-b374-4988-ab11-763f20717416",
-                    "publishedDate": "03/12/2026 13:39"
-                },
-                {
-                    "title": "Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/07e17ef0-71b2-4803-96ae-a1647b3be3d3",
-                    "publishedDate": "03/12/2026 13:39"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -839,6 +826,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
+            "link": "https://open.overheid.nl/details/a4b310cf-b374-4988-ab11-763f20717416",
+            "publishedDate": "03/12/2026 13:39",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/07e17ef0-71b2-4803-96ae-a1647b3be3d3",
+                    "publishedDate": "03/12/2026 13:39"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Jaap Kappert op radio: verplicht mantelzorggesprek 'geen briljant idee' - V&amp;VN",
             "link": "https://www.venvn.nl/nieuws/jaap-kappert-op-radio-verplicht-mantelzorggesprek-geen-briljant-idee",
             "publishedDate": "03/12/2026 13:28",
@@ -1120,11 +1125,18 @@
             "title": "Sanquin gooit donorbloed weg na Ozempic-meldingen. Wanneer mag je met medicijnen ...",
             "link": "https://gezondnu.nl/gezondheid/bloed-geven-met-medicijnen-ozempic-p7m642",
             "publishedDate": "03/12/2026 10:42",
-            "source": "gezondnu.nl",
+            "source": "gezondnu.nl, rtvutrecht.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zo houdt bloedbank Sanquin donorbloed veilig - RTV Utrecht",
+                    "source": "rtvutrecht.nl",
+                    "link": "https://www.rtvutrecht.nl/amp/nieuws/4127708/zo-houdt-bloedbank-sanquin-donorbloed-veilig",
+                    "publishedDate": "02/12/2026 17:39"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -1153,22 +1165,16 @@
             "title": "Consumenten missen cruciale informatie bij keuze zorgverzekering - Liwwadders",
             "link": "https://www.liwwadders.nl/182339-2/",
             "publishedDate": "03/12/2026 10:09",
-            "source": "huisartsvandaag.nl, liwwadders.nl, persportaal.anp.nl",
+            "source": "liwwadders.nl, persportaal.anp.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "'Consumenten missen cruciale informatie bij keuze zorgverzekering' - ANP Persportaal",
                     "source": "persportaal.anp.nl",
                     "link": "https://persportaal.anp.nl/artikel/22677d3b-f534-4106-8467-203e3b120a28/consumenten-missen-cruciale-informatie-bij-keuze-zorgverzekering",
                     "publishedDate": "03/12/2026 09:12"
-                },
-                {
-                    "title": "Slechts een op de vijf premiebetalers overweegt over te stappen naar andere zorgverzekeraar",
-                    "source": "huisartsvandaag.nl",
-                    "link": "https://huisartsvandaag.nl/slechts-een-op-de-vijf-premiebetalers-overweegt-over-te-stappen-naar-andere-zorgverzekeraar/",
-                    "publishedDate": "03/12/2026 00:14"
                 }
             ],
             "belangrijkheid": 0
@@ -1349,11 +1355,30 @@
             "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
             "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
             "publishedDate": "03/12/2026 03:11",
-            "source": "nporadio1.nl",
+            "source": "huisartsvandaag.nl, nporadio1.nl, rd.nl, youtube.com",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
+                    "source": "youtube.com",
+                    "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
+                    "publishedDate": "03/12/2026 01:35"
+                },
+                {
+                    "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
+                    "source": "huisartsvandaag.nl",
+                    "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
+                    "publishedDate": "03/12/2026 00:19"
+                },
+                {
+                    "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
+                    "publishedDate": "02/12/2026 21:40"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -1401,30 +1426,23 @@
             "belangrijkheid": 1
         },
         {
-            "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
-            "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
-            "publishedDate": "03/12/2026 01:35",
-            "source": "huisartsvandaag.nl, youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
-                    "source": "huisartsvandaag.nl",
-                    "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
-                    "publishedDate": "03/12/2026 00:19"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Aanbieders van specialistische jeugdhulp zijn duizenden fte's kwijt aan papierwerk",
             "link": "https://huisartsvandaag.nl/aanbieders-van-specialistische-jeugdhulp-zijn-duizenden-ftes-kwijt-aan-papierwerk/",
             "publishedDate": "03/12/2026 00:14",
             "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Slechts een op de vijf premiebetalers overweegt over te stappen naar andere zorgverzekeraar",
+            "link": "https://huisartsvandaag.nl/slechts-een-op-de-vijf-premiebetalers-overweegt-over-te-stappen-naar-andere-zorgverzekeraar/",
+            "publishedDate": "03/12/2026 00:14",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1525,17 +1543,6 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
-            "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
-            "publishedDate": "02/12/2026 21:40",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1813,17 +1820,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zo houdt bloedbank Sanquin donorbloed veilig - RTV Utrecht",
-            "link": "https://www.rtvutrecht.nl/amp/nieuws/4127708/zo-houdt-bloedbank-sanquin-donorbloed-veilig",
-            "publishedDate": "02/12/2026 17:39",
-            "source": "rtvutrecht.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Gesprek moet centraal staan om goed te kunnen inspelen op de veranderende zorgvraag",
             "link": "https://www.actiz.nl/actueel/gesprek-moet-centraal-staan-om-goed-te-kunnen-inspelen-op-de-veranderende-zorgvraag",
             "publishedDate": "02/12/2026 17:19",
@@ -1882,11 +1878,18 @@
             "title": "Breed gedragen cao VVT treedt formeel in werking - Actiz",
             "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
             "publishedDate": "02/12/2026 16:21",
-            "source": "actiz.nl",
+            "source": "actiz.nl, nu91.nl",
             "category": "Brancheverenigingen",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
+                    "publishedDate": "02/12/2026 15:11"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -1929,17 +1932,6 @@
             "source": "wos.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
-            "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
-            "publishedDate": "02/12/2026 15:11",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
