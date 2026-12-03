@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "InnovatieRoute Ouderenzorg gelanceerd - Vilans",
+            "link": "https://www.vilans.nl/actueel/nieuws/lancering-innovatieroute-ouderenzorg",
+            "publishedDate": "03/12/2026 07:01",
+            "source": "vilans.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Vijf tips voor een crisisbestendige organisatie van het Maastricht UMC+ - Facto Magazine",
             "link": "https://www.facto.nl/45760/vijf-tips-voor-een-crisisbestendige-organisatie-van-het-maastricht-umc",
             "publishedDate": "03/12/2026 06:31",
@@ -179,19 +190,15 @@
             "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Dankzij een zaaddonor werd Thomas papa | UMC Utrecht [video] | Utrecht Stad - Drimble",
-            "link": "https://drimble.nl/regio/utrecht/utrecht/108785659/dankzij-een-zaaddonor-werd-thomas-papa-umc-utrecht-video.html",
-            "publishedDate": "02/12/2026 23:23",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dankzij een zaaddonor werd Thomas papa | UMC Utrecht [video] | Utrecht Stad - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/utrecht/utrecht/108785659/dankzij-een-zaaddonor-werd-thomas-papa-umc-utrecht-video.html",
+                    "publishedDate": "02/12/2026 23:23"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -992,18 +999,11 @@
             "title": "Heeft Argenx zijn tweede blockbustermedicijn beet? Aandeel 16 procent omhoog na ... - Nieuwsblad",
             "link": "https://www.nieuwsblad.be/economie/heeft-argenx-zijn-tweede-blockbustermedicijn-beet-aandeel-16-procent-omhoog-na-veelbelovende-testresultaten/165447287.html",
             "publishedDate": "02/12/2026 17:11",
-            "source": "nieuwsblad.be, tijd.be",
+            "source": "nieuwsblad.be",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Argenx-CEO over nakend tweede medicijn: 'Dit is het 'blue sky'-scenario' | De Tijd",
-                    "source": "tijd.be",
-                    "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-ceo-over-nakend-tweede-medicijn-dit-is-het-blue-sky-scenario/10707829.html",
-                    "publishedDate": "02/12/2026 16:06"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1087,10 +1087,10 @@
             "title": "Sanquin gooit donorbloed weg door Ozempic: 'niet iedereen beseft dat het een geneesmiddel is'",
             "link": "https://www.bnr.nl/nieuws/nieuws-politiek/10616502/sanquin-gooit-donorbloed-weg-door-ozempic-niet-iedereen-beseft-dat-het-een-geneesmiddel-is",
             "publishedDate": "02/12/2026 16:18",
-            "source": "bnr.nl, nos.nl, nrc.nl",
+            "source": "bnr.nl, cnv.nl, nos.nl, nrc.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 4,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Bloedbank Sanquin moet bloed weggooien wegens Ozempicgebruik door donoren ... - NRC",
@@ -1109,6 +1109,18 @@
                     "source": "nos.nl",
                     "link": "https://nos.nl/artikel/2641900-bloedbank-sanquin-moet-bloed-weggooien-omdat-donoren-afslankmedicatie-gebruiken",
                     "publishedDate": "02/12/2026 11:29"
+                },
+                {
+                    "title": "[CNV] Cao Sanquin: Geslaagde kaartenactie in Amsterdam",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/cao-sanquin-geslaagde-kaartenactie-in-amsterdam-2026-12-02/",
+                    "publishedDate": "02/12/2026 07:00"
+                },
+                {
+                    "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
+                    "publishedDate": "01/12/2026 10:07"
                 }
             ],
             "belangrijkheid": 1
@@ -1153,6 +1165,17 @@
                     "publishedDate": "02/12/2026 15:56"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Argenx-CEO over nakend tweede medicijn: 'Dit is het 'blue sky'-scenario' | De Tijd",
+            "link": "https://www.tijd.be/ondernemen/farma-biotech/argenx-ceo-over-nakend-tweede-medicijn-dit-is-het-blue-sky-scenario/10707829.html",
+            "publishedDate": "02/12/2026 16:06",
+            "source": "tijd.be",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1333,8 +1356,15 @@
             "source": "nji.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Deelrapportage: Kwaliteit jeugdhulp in beeld brengen - Nederlands Jeugdinstituut",
+                    "source": "nji.nl",
+                    "link": "https://www.nji.nl/databanken/publicaties/deelrapportage-kwaliteit-jeugdhulp-beeld-brengen",
+                    "publishedDate": "02/12/2026 13:45"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1443,17 +1473,6 @@
             "source": "umcutrecht.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Deelrapportage: Kwaliteit jeugdhulp in beeld brengen - Nederlands Jeugdinstituut",
-            "link": "https://www.nji.nl/databanken/publicaties/deelrapportage-kwaliteit-jeugdhulp-beeld-brengen",
-            "publishedDate": "02/12/2026 13:45",
-            "source": "nji.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1741,24 +1760,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[CNV] Cao Sanquin: Geslaagde kaartenactie in Amsterdam",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/cao-sanquin-geslaagde-kaartenactie-in-amsterdam-2026-12-02/",
-            "publishedDate": "02/12/2026 07:00",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[CNV] Werknemers Sanquin bieden directie 5.500 protestkaarten aan",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/alles-over-cao-sanquin-plasma-products/nieuws/werknemers-sanquin-bieden-directie-5500-protestkaarten-aan/",
-                    "publishedDate": "01/12/2026 10:07"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Failliet in Groningen: sportartikelenbedrijf uit Stad en zorgaanbieder in De Wilp - RTV Noord",
             "link": "https://www.rtvnoord.nl/economie/1454813/failliet-in-groningen-sportartikelenbedrijf-uit-stad-en-zorgaanbieder-in-de-wilp",
             "publishedDate": "01/12/2026 19:40",
@@ -1835,11 +1836,18 @@
             "title": "Eerste voorstel Cao Gehandicaptenzorg nog niet voldoende",
             "link": "https://www.lad.nl/eerste-voorstel-gehandicaptenzorg-nog-niet-voldoende/",
             "publishedDate": "01/12/2026 11:33",
-            "source": "lad.nl",
+            "source": "lad.nl, nu91.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[NU'91] Cao gehandicaptenzorg: werkgeversvoorstel biedt nog onvoldoende perspectief",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/777-cao-gehandicaptenzorg-werkgeversvoorstel-biedt-nog-onvoldoende-perspectief",
+                    "publishedDate": "01/12/2026 08:35"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1860,17 +1868,6 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[NU'91] Cao gehandicaptenzorg: werkgeversvoorstel biedt nog onvoldoende perspectief",
-            "link": "https://nu91.nl/nieuws/777-cao-gehandicaptenzorg-werkgeversvoorstel-biedt-nog-onvoldoende-perspectief",
-            "publishedDate": "01/12/2026 08:35",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
