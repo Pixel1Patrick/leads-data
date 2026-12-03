@@ -47,7 +47,7 @@
             "source": "zuidwestupdate.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -59,6 +59,17 @@
             "category": "Overig",
             "feed_label": "Zorginstituut NL Nieuws",
             "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Wil je als zorgorganisatie thuismetingen beter integreren in het behandeltra - DutchHealthHub",
+            "link": "https://www.dutchhealthhub.nl/persberichten/wil-je-als-zorgorganisatie-thuismetingen-beter-integreren-in-het-behandeltra",
+            "publishedDate": "03/12/2026 11:56",
+            "source": "dutchhealthhub.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -125,6 +136,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Opella en Restore gaan structureel samenwerken voor meubelhergebruik - Wonen360.nl",
+            "link": "https://www.wonen360.nl/article/9899009/opella-en-restore-gaan-structureel-samenwerken-voor-meubelhergebruik/",
+            "publishedDate": "03/12/2026 11:07",
+            "source": "duurzaam-ondernemen.nl, wonen360.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Opella en Restore slaan de handen ineen voor duurzaam hergebruik",
+                    "source": "duurzaam-ondernemen.nl",
+                    "link": "https://www.duurzaam-ondernemen.nl/opella-en-restore-slaan-de-handen-ineen-voor-duurzaam-hergebruik/",
+                    "publishedDate": "02/12/2026 12:10"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Heiloo houdt miljoen over aan opvang Oekra\u00efners en stevent af op overschot van twee miljoen",
             "link": "https://www.noordhollandsdagblad.nl/regio/alkmaar/heiloo-houdt-miljoen-over-aan-opvang-oekraners-en-stevent-af-op-overschot-van-twee-miljoen/165391466.html",
             "publishedDate": "03/12/2026 10:51",
@@ -139,11 +168,17 @@
             "title": "Sanquin gooit donorbloed weg na Ozempic-meldingen. Wanneer mag je met medicijnen ...",
             "link": "https://gezondnu.nl/gezondheid/bloed-geven-met-medicijnen-ozempic-p7m642",
             "publishedDate": "03/12/2026 10:42",
-            "source": "bnr.nl, gezondnu.nl, nrc.nl",
+            "source": "bnr.nl, gezondnu.nl, nrc.nl, rtvutrecht.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Zo houdt bloedbank Sanquin donorbloed veilig - RTV Utrecht",
+                    "source": "rtvutrecht.nl",
+                    "link": "https://www.rtvutrecht.nl/amp/nieuws/4127708/zo-houdt-bloedbank-sanquin-donorbloed-veilig",
+                    "publishedDate": "02/12/2026 17:39"
+                },
                 {
                     "title": "Sanquin gooit donorbloed weg door Ozempic: 'niet iedereen beseft dat het een geneesmiddel is'",
                     "source": "bnr.nl",
@@ -445,30 +480,11 @@
             "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
             "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
             "publishedDate": "03/12/2026 06:19",
-            "source": "huisartsvandaag.nl, nporadio1.nl, rd.nl, youtube.com",
+            "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
-                    "source": "nporadio1.nl",
-                    "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
-                    "publishedDate": "03/12/2026 03:11"
-                },
-                {
-                    "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
-                    "source": "youtube.com",
-                    "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
-                    "publishedDate": "03/12/2026 01:35"
-                },
-                {
-                    "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
-                    "publishedDate": "02/12/2026 21:40"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -503,6 +519,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
+            "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
+            "publishedDate": "03/12/2026 03:11",
+            "source": "nporadio1.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Uitvoeringen The Messiah door gospelkoor gaan niet door - Castricummer",
@@ -549,6 +576,17 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
+            "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
+            "publishedDate": "03/12/2026 01:35",
+            "source": "youtube.com",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Aanbieders van specialistische jeugdhulp zijn duizenden fte's kwijt aan papierwerk",
             "link": "https://huisartsvandaag.nl/aanbieders-van-specialistische-jeugdhulp-zijn-duizenden-ftes-kwijt-aan-papierwerk/",
             "publishedDate": "03/12/2026 00:14",
@@ -588,19 +626,15 @@
             "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Dankzij een zaaddonor werd Thomas papa | UMC Utrecht [video] | Utrecht Stad - Drimble",
-            "link": "https://drimble.nl/regio/utrecht/utrecht/108785659/dankzij-een-zaaddonor-werd-thomas-papa-umc-utrecht-video.html",
-            "publishedDate": "02/12/2026 23:23",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dankzij een zaaddonor werd Thomas papa | UMC Utrecht [video] | Utrecht Stad - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/utrecht/utrecht/108785659/dankzij-een-zaaddonor-werd-thomas-papa-umc-utrecht-video.html",
+                    "publishedDate": "02/12/2026 23:23"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -765,6 +799,17 @@
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Pleegouder Marga over eigen bijdrage jeugdzorg: \u201eOuders hebben al moeite met betalen ...",
+            "link": "https://www.rd.nl/artikel/pleegouder-marga-over-eigen-bijdrage-jeugdzorg-ouders-hebben-al-moeite-met-betalen-stookkosten-en-boodschappen",
+            "publishedDate": "02/12/2026 21:40",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -986,60 +1031,11 @@
             "title": "Marc K. uit Oss: OM eist 12 jaar cel voor doden schoonvader - Welingelichte Kringen",
             "link": "https://www.welingelichtekringen.nl/samenleving/om-eist-12-jaar-cel-tegen-man-die-stervende-schoonvader-liet-stikken-ik-had-nooit-het-recht-in-eigen-handen-mogen-neme",
             "publishedDate": "02/12/2026 19:44",
-            "source": "ad.nl, drimble.nl, ed.nl, gelderlander.nl, moordplekken.nl, om.nl, welingelichtekringen.nl",
+            "source": "welingelichtekringen.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 9,
-            "extra_bronnen": [
-                {
-                    "title": "12 jaar cel ge\u00ebist tegen Marc K. (36) om moord in Deurne - Moordplekken.nl",
-                    "source": "moordplekken.nl",
-                    "link": "https://www.moordplekken.nl/nieuws/twaalf-jaar-cel-geeist-tegen-marc-k-36-uit-oss-die-stervende-stiefschoonvader-79-smoorde-en-filmde-in-zorginstelling-deurne",
-                    "publishedDate": "02/12/2026 18:24"
-                },
-                {
-                    "title": "12 jaar cel ge\u00ebist tegen Ossenaar die schoonvader om het leven bracht in zorginstelling Deurne",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782645/12-jaar-cel-geeist-tegen-ossenaar-die-schoonvader-om-het-leven-bracht-in-zorginstelling-deurne.html",
-                    "publishedDate": "02/12/2026 17:34"
-                },
-                {
-                    "title": "12 jaar cel ge\u00ebist tegen Ossenaar die schoonvader om het leven bracht in zorginstelling Deurne",
-                    "source": "om.nl",
-                    "link": "https://www.om.nl/actueel/nieuws/2026/12/02/12-jaar-cel-geeist-tegen-ossenaar-die-schoonvader-om-het-leven-bracht-in-zorginstelling-deurne",
-                    "publishedDate": "02/12/2026 16:31"
-                },
-                {
-                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ... - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782348/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html",
-                    "publishedDate": "02/12/2026 16:59"
-                },
-                {
-                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ... - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782292/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html",
-                    "publishedDate": "02/12/2026 16:51"
-                },
-                {
-                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ...",
-                    "source": "ed.nl",
-                    "link": "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
-                    "publishedDate": "02/12/2026 16:36"
-                },
-                {
-                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ...",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
-                    "publishedDate": "02/12/2026 16:35"
-                },
-                {
-                    "title": "Verdachte was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob | Regio",
-                    "source": "gelderlander.nl",
-                    "link": "https://www.gelderlander.nl/oss/verdachte-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob~aa76ab1c/",
-                    "publishedDate": "02/12/2026 16:26"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1153,6 +1149,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "12 jaar cel ge\u00ebist tegen Marc K. (36) om moord in Deurne - Moordplekken.nl",
+            "link": "https://www.moordplekken.nl/nieuws/twaalf-jaar-cel-geeist-tegen-marc-k-36-uit-oss-die-stervende-stiefschoonvader-79-smoorde-en-filmde-in-zorginstelling-deurne",
+            "publishedDate": "02/12/2026 18:24",
+            "source": "moordplekken.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Bravis passeert grens van 10.000 pati\u00ebnten met thuismeten | ICT&amp;health",
             "link": "https://www.icthealth.nl/nieuws/bravis-passeert-grens-van-10000-patienten-met-thuismeten",
             "publishedDate": "02/12/2026 18:18",
@@ -1230,17 +1237,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zo houdt bloedbank Sanquin donorbloed veilig - RTV Utrecht",
-            "link": "https://www.rtvutrecht.nl/amp/nieuws/4127708/zo-houdt-bloedbank-sanquin-donorbloed-veilig",
-            "publishedDate": "02/12/2026 17:39",
-            "source": "rtvutrecht.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Factcheck: Nee, Afghaanse vrouwennamen worden niet geschrapt van offici\u00eble documenten - Knack",
             "link": "https://www.knack.be/factcheck/factcheck-nee-afghaanse-vrouwennamen-worden-niet-geschrapt-van-officiele-documenten/",
             "publishedDate": "02/12/2026 17:38",
@@ -1260,6 +1256,24 @@
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "12 jaar cel ge\u00ebist tegen Ossenaar die schoonvader om het leven bracht in zorginstelling Deurne",
+            "link": "https://drimble.nl/regio/noord-brabant/helmond/108782645/12-jaar-cel-geeist-tegen-ossenaar-die-schoonvader-om-het-leven-bracht-in-zorginstelling-deurne.html",
+            "publishedDate": "02/12/2026 17:34",
+            "source": "drimble.nl, om.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "12 jaar cel ge\u00ebist tegen Ossenaar die schoonvader om het leven bracht in zorginstelling Deurne",
+                    "source": "om.nl",
+                    "link": "https://www.om.nl/actueel/nieuws/2026/12/02/12-jaar-cel-geeist-tegen-ossenaar-die-schoonvader-om-het-leven-bracht-in-zorginstelling-deurne",
+                    "publishedDate": "02/12/2026 16:31"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1391,6 +1405,42 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ... - Drimble",
+            "link": "https://drimble.nl/regio/noord-brabant/helmond/108782348/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html",
+            "publishedDate": "02/12/2026 16:59",
+            "source": "ad.nl, drimble.nl, ed.nl, gelderlander.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ... - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/helmond/108782292/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne.html",
+                    "publishedDate": "02/12/2026 16:51"
+                },
+                {
+                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ...",
+                    "source": "ed.nl",
+                    "link": "https://www.ed.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
+                    "publishedDate": "02/12/2026 16:36"
+                },
+                {
+                    "title": "Man (36) was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob in ...",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/deurne/man-36-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob-in-zorginstelling-deurne~aa76ab1c/",
+                    "publishedDate": "02/12/2026 16:35"
+                },
+                {
+                    "title": "Verdachte was eerst trots, maar hoort nu 12 jaar cel eisen voor moord op vriend Rob | Regio",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/oss/verdachte-was-eerst-trots-maar-hoort-nu-12-jaar-cel-eisen-voor-moord-op-vriend-rob~aa76ab1c/",
+                    "publishedDate": "02/12/2026 16:26"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Jeugdzorggebruik en verhuizingen vanwege voorzieningen - Nederlands Jeugdinstituut",
             "link": "https://www.nji.nl/kennis/impact-maken-met-jeugdbeleid/jeugdzorggebruik-verhuizingen-vanwege-voorzieningen",
             "publishedDate": "02/12/2026 16:43",
@@ -1470,20 +1520,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/1d8346c6-0a9a-4c4c-8296-0b02ddc7be5f",
                     "publishedDate": "02/12/2026 16:08"
-                },
-                {
-                    "title": "Toelichting op de ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/1ab52e26-d138-487f-8dec-98c4ef72186a",
-                    "publishedDate": "02/12/2026 16:08"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Toelichting op de ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
+            "link": "https://open.overheid.nl/details/1ab52e26-d138-487f-8dec-98c4ef72186a",
+            "publishedDate": "02/12/2026 16:08",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 3,
+            "extra_bronnen": [
                 {
                     "title": "Kamerbrief over aanbieding ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
@@ -1494,12 +1550,6 @@
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding ontwerpregeling maximumprijzen geneesmiddelen per 1 april 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ffac7cf0-a8df-4a29-9beb-8979c5e6f83e",
-                    "publishedDate": "02/12/2026 15:56"
-                },
-                {
-                    "title": "Bijlage behorende bij artikel 1 van de Regeling maximumprijzen geneesmiddelen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/775269f2-ce4d-4242-9e0d-d74d76da3a8f",
                     "publishedDate": "02/12/2026 15:56"
                 }
             ],
@@ -1562,6 +1612,17 @@
                     "publishedDate": "02/12/2026 16:00"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Bijlage behorende bij artikel 1 van de Regeling maximumprijzen geneesmiddelen",
+            "link": "https://open.overheid.nl/details/775269f2-ce4d-4242-9e0d-d74d76da3a8f",
+            "publishedDate": "02/12/2026 15:56",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1769,17 +1830,6 @@
             "link": "https://1almere.nl/nieuws/artikel/opvang-voor-80-minderjarige-asielzoekers-verhuist-van-almere-buiten-naar-almere-stad",
             "publishedDate": "02/12/2026 12:11",
             "source": "1almere.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Opella en Restore slaan de handen ineen voor duurzaam hergebruik",
-            "link": "https://www.duurzaam-ondernemen.nl/opella-en-restore-slaan-de-handen-ineen-voor-duurzaam-hergebruik/",
-            "publishedDate": "02/12/2026 12:10",
-            "source": "duurzaam-ondernemen.nl",
             "category": "Overig",
             "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
