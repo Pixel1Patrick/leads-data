@@ -1,12 +1,34 @@
 {
     "artikelen": [
         {
-            "title": "Documentaire: bijzondere reis van donorhart - UMC Utrecht",
-            "link": "https://www.umcutrecht.nl/nieuws/hartslag-van-een-ander-de-bijzondere-reis-van-een-donorhart",
-            "publishedDate": "04/12/2026 11:11",
-            "source": "umcutrecht.nl",
-            "category": "Zorgaanbieders",
-            "feed_label": "Alert umc",
+            "title": "Goochelen met getallen | Pharmaceutisch Weekblad",
+            "link": "https://www.pw.nl/nieuws/apotheker/2026-12/goochelen-met-getallen",
+            "publishedDate": "04/12/2026 12:03",
+            "source": "pw.nl",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorginn: Vlaardingse apotheken houden spreekuur voor pati\u00ebnten met vragen over medicijnen",
+            "link": "https://www.pw.nl/nieuws/achtergrondartikel/2026-12/zorginn-vlaardingse-apotheken-houden-spreekuur-voor-patienten-met",
+            "publishedDate": "04/12/2026 12:03",
+            "source": "pw.nl",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Verdieping | Pharmaceutisch Weekblad",
+            "link": "https://www.pw.nl/nieuws/columns/2026-12/verdieping",
+            "publishedDate": "04/12/2026 12:03",
+            "source": "pw.nl",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -14,17 +36,23 @@
         {
             "title": "Aanhoudingen na diefstal en verduistering van opiaten en medicatie - StadIndex.nl",
             "link": "https://www.stadindex.nl/houten/3640046-aanhoudingen-na-diefstal-en-verduistering-van-opiaten-en-medicatie",
-            "publishedDate": "04/12/2026 11:05",
-            "source": "nl.headtopics.com, omroeplekstroom.nl, politie.nl, rd.nl, rtvutrecht.nl, stadindex.nl",
+            "publishedDate": "04/12/2026 11:50",
+            "source": "hartvannederland.nl, nl.headtopics.com, omroeplekstroom.nl, politie.nl, rd.nl, rtvutrecht.nl, stadindex.nl",
             "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 6,
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 8,
             "extra_bronnen": [
                 {
                     "title": "Aanhoudingen na diefstal en verduistering van opiaten en medicatie | politie.nl",
                     "source": "politie.nl",
                     "link": "https://www.politie.nl/nieuws/2026/december/4/03-aanhoudingen-na-diefstal-en-verduistering-van-opiaten-en-medicatie.html",
                     "publishedDate": "04/12/2026 09:54"
+                },
+                {
+                    "title": "Morfine en opiaten verduisterd: politie pakt twee apothekers op | Hart van Nederland",
+                    "source": "hartvannederland.nl",
+                    "link": "https://www.hartvannederland.nl/112/crime/artikelen/houten-utrecht-diefstal-medicatie-apotheek",
+                    "publishedDate": "04/12/2026 11:29"
                 },
                 {
                     "title": "Medewerkster apotheek verdacht van diefstal opiaten en medicijnen",
@@ -54,12 +82,58 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Hengelo\u00ebrs boos om dreigende sluiting huisartsenspoedpost: 'De voorzieningen ... - Twente FM",
+            "link": "https://www.twentefm.nl/artikel/6456595/hengeloers-boos-om-dreigende-sluiting-huisartsenspoedpost-de-voorzieningen-verdwijnen-een-voor-een",
+            "publishedDate": "04/12/2026 11:47",
+            "source": "1twente.nl, tubantia.nl, twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
+                    "source": "1twente.nl",
+                    "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
+                    "publishedDate": "03/12/2026 21:15"
+                },
+                {
+                    "title": "Hengelo raakt huisartsenspoedpost kwijt: spoedzorg straks alleen nog in Almelo en Enschede",
+                    "source": "tubantia.nl",
+                    "link": "https://www.tubantia.nl/hengelo/hengelo-raakt-huisartsenspoedpost-kwijt-spoedzorg-straks-alleen-nog-in-almelo-en-enschede~a52112af/",
+                    "publishedDate": "03/12/2026 20:08"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Documentaire: bijzondere reis van donorhart - UMC Utrecht",
+            "link": "https://www.umcutrecht.nl/nieuws/hartslag-van-een-ander-de-bijzondere-reis-van-een-donorhart",
+            "publishedDate": "04/12/2026 11:11",
+            "source": "umcutrecht.nl",
+            "category": "Zorgaanbieders",
+            "feed_label": "Alert umc",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[ACM] ActiVite en Libertas Leiden willen fuseren (concentratiemelding)",
             "link": "https://www.acm.nl/nl/publicaties/activite-en-libertas-leiden-willen-fuseren-concentratiemelding",
             "publishedDate": "04/12/2026 10:59",
             "source": "acm.nl",
             "category": "Overig",
             "feed_label": "ACM Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Huisarts Marieke Nijhof krijgt gouden Enschede Speld na jarenlange inzet tegen ...",
+            "link": "https://www.1twente.nl/artikel/6454840/enschedese-huisarts-marieke-nijhof-krijgt-gouden-enschede-speld-na-jarenlange-inzet-tegen-huisartsentekort",
+            "publishedDate": "04/12/2026 10:50",
+            "source": "1twente.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -93,6 +167,17 @@
             "source": "newsmonkey.be",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Twee gevallen van hepatitis A op school in Emmen, kans op meer besmettingen aanwezig",
+            "link": "https://www.rtvdrenthe.nl/nieuws/19003959/twee-gevallen-van-hepatitis-a-op-school-in-emmen-kans-op-meer-besmettingen-aanwezig",
+            "publishedDate": "04/12/2026 09:52",
+            "source": "rtvdrenthe.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -267,18 +352,11 @@
             "title": "Oud-speler van Chelsea en Arsenal riskeert vier jaar schorsing na medicijnfout",
             "link": "https://www.voetbalprimeur.nl/nieuws/2166138/jorginho-riskeert-vier-jaar-schorsing-na-vermeende-medicijnverwisseling.html",
             "publishedDate": "04/12/2026 07:39",
-            "source": "nl.headtopics.com, voetbalprimeur.nl",
+            "source": "voetbalprimeur.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Jorginho positief op dopingtest, verweer met vergissing medicijnen | Sport - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/jorginho-positief-op-dopingtest-verweer-met-vergissing-90416469",
-                    "publishedDate": "03/12/2026 14:06"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -311,6 +389,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Tozorakimab voorkomt exacerbatie bij COPD - Pharmaceutisch Weekblad",
+            "link": "https://www.pw.nl/nieuws/achtergrondartikel/2026-12/tozorakimab-voorkomt-exacerbatie-bij-copd",
+            "publishedDate": "04/12/2026 07:13",
+            "source": "pw.nl",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "\u201cWat gebeurt er met mensen die alleen oud worden?\u201d: Brugse Hilde Decoster schrijft open ...",
             "link": "https://kw.be/nieuws/samenleving/gezondheid/verzorging/wat-gebeurt-er-met-mensen-die-alleen-oud-worden-brugse-hilde-decoster-schrijft-open-brief-om-problemen-in-ouderenzorg-aan-te-kaarten/",
             "publishedDate": "04/12/2026 07:07",
@@ -328,6 +417,17 @@
             "source": "vriendin.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Katwijkse apotheker reikt Gouden Zetpil uit aan Zilveren Kruis voor cre\u00ebren medicijntekorten",
+            "link": "https://huisartsvandaag.nl/katwijkse-apotheker-reikt-gouden-zetpil-uit-aan-zilveren-kruis-voor-creeren-medicijntekorten/",
+            "publishedDate": "04/12/2026 06:14",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -429,17 +529,6 @@
             "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorginn: Vlaardingse apotheken houden spreekuur voor pati\u00ebnten met vragen over medicijnen",
-            "link": "https://www.pw.nl/nieuws/achtergrondartikel/2026-12/zorginn-vlaardingse-apotheken-houden-spreekuur-voor-patienten-met",
-            "publishedDate": "04/12/2026 00:03",
-            "source": "pw.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -596,30 +685,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
-            "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
-            "publishedDate": "03/12/2026 21:15",
-            "source": "1twente.nl, oost.nl, tubantia.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Twente gaat terug naar twee huisartsenspoedposten: locatie Hengelo sluit - RTV Oost",
-                    "source": "oost.nl",
-                    "link": "https://www.oost.nl/amp/nieuws/3726468/twente-gaat-terug-naar-twee-huisartsenspoedposten-locatie-hengelo-sluit",
-                    "publishedDate": "03/12/2026 20:25"
-                },
-                {
-                    "title": "Hengelo raakt huisartsenspoedpost kwijt: spoedzorg straks alleen nog in Almelo en Enschede",
-                    "source": "tubantia.nl",
-                    "link": "https://www.tubantia.nl/hengelo/hengelo-raakt-huisartsenspoedpost-kwijt-spoedzorg-straks-alleen-nog-in-almelo-en-enschede~a52112af/",
-                    "publishedDate": "03/12/2026 20:08"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "eerste bewoners nemen intrek in nieuwe asielopvang in Arnhem | Regio | De Stentor.nl",
             "link": "https://www.destentor.nl/arnhem/geen-hotel-meer-maar-wel-zelf-koken-eerste-bewoners-nemen-intrek-in-nieuwe-asielopvang-in-arnhem~a0b4a51a/",
             "publishedDate": "03/12/2026 21:10",
@@ -703,6 +768,17 @@
             "source": "frankrijkactueel.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Twente gaat terug naar twee huisartsenspoedposten: locatie Hengelo sluit - RTV Oost",
+            "link": "https://www.oost.nl/amp/nieuws/3726468/twente-gaat-terug-naar-twee-huisartsenspoedposten-locatie-hengelo-sluit",
+            "publishedDate": "03/12/2026 20:25",
+            "source": "oost.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1380,18 +1456,11 @@
             "title": "Zeeland wil 200.000 extra inwoners, maar wie regelt straks de huisarts? | Regio - PZC",
             "link": "https://www.pzc.nl/middelburg/zeeland-wil-200-000-extra-inwoners-maar-wie-regelt-straks-de-huisarts~ad11a2af6/",
             "publishedDate": "03/12/2026 15:11",
-            "source": "bndestem.nl, pzc.nl",
+            "source": "pzc.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zeeland wil 200.000 extra inwoners, maar wie regelt straks de huisarts? - BN DeStem",
-                    "source": "bndestem.nl",
-                    "link": "https://www.bndestem.nl/terneuzen/zeeland-wil-200-000-extra-inwoners-maar-wie-regelt-straks-de-huisarts~ad11a2af6/",
-                    "publishedDate": "03/12/2026 15:08"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1401,28 +1470,6 @@
             "source": "warehousetotaal.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overweegt u deconventie in 2027? Bereken met de ASGB-tool hoeveel u extra moet aanrekenen",
-            "link": "https://www.medi-sfeer.be/nl/nieuws/beroepsnieuws/overweegt-u-deconventie-in-2027-bereken-met-de-asgb-tool-hoeveel-u-extra-moet-aanrekenen.html",
-            "publishedDate": "03/12/2026 15:08",
-            "source": "medi-sfeer.be",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Afschaffing Impulseopremies treft meer dan 4.300 huisartsen - De Specialist",
-            "link": "https://www.despecialist.eu/nl/nieuws/beroepsnieuws/afschaffing-impulseopremies-treft-meer-dan-4-300-huisartsen.html",
-            "publishedDate": "03/12/2026 15:02",
-            "source": "despecialist.eu",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1465,6 +1512,17 @@
                     "publishedDate": "03/12/2026 13:06"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Jorginho positief op dopingtest, verweer met vergissing medicijnen | Sport - Head Topics",
+            "link": "https://nl.headtopics.com/news/jorginho-positief-op-dopingtest-verweer-met-vergissing-90416469",
+            "publishedDate": "03/12/2026 14:06",
+            "source": "nl.headtopics.com",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1579,8 +1637,8 @@
             "publishedDate": "03/12/2026 12:00",
             "source": "zuidwestupdate.nl",
             "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
+            "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1602,17 +1660,6 @@
             "source": "mareonline.nl",
             "category": "Overig",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Novawhere in Purmerend flink op de schop voor uitbreiding woonzorglocatie - Rodi.nl",
-            "link": "https://www.rodi.nl/purmerend/nieuws/514490/novawhere-in-purmerend-flink-op-de-schop-voor-uitbreiding-woonzorglocatie",
-            "publishedDate": "03/12/2026 11:31",
-            "source": "rodi.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1709,19 +1756,12 @@
             "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
             "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
             "publishedDate": "02/12/2026 15:11",
-            "source": "actiz.nl, nu91.nl",
+            "source": "nu91.nl",
             "category": "Vakbonden",
             "feed_label": "NU91",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
-                    "source": "actiz.nl",
-                    "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
-                    "publishedDate": "02/12/2026 01:00"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Eindbod Cao Arbo Unie bevat duidelijke verbeteringen",
@@ -1784,6 +1824,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
+            "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
+            "publishedDate": "02/12/2026 01:00",
+            "source": "actiz.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "Actiz",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
