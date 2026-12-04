@@ -18,24 +18,30 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Appreciatie amendementen Ontwerpbegroting VWS 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/7f645b87-7cbf-432e-b480-c65680a6037a",
                     "publishedDate": "04/12/2026 17:27"
+                },
+                {
+                    "title": "Amendementenbrief",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3e75da18-b16a-44cd-8530-c759dece4374",
+                    "publishedDate": "04/12/2026 17:27"
                 }
             ],
             "belangrijkheid": 0
         },
         {
-            "title": "Amendementenbrief",
-            "link": "https://open.overheid.nl/details/3e75da18-b16a-44cd-8530-c759dece4374",
-            "publishedDate": "04/12/2026 17:27",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
+            "title": "Mieke (71) rijdt in zijspan naar ziekenhuis: ziekenfonds zet\u2026 - Focus en WTV",
+            "link": "https://focus-wtv.be/nieuws/mieke-71-rijdt-in-zijspan-naar-ziekenhuis-ziekenfonds-zet-vrijwilligers-in-voor-niet-dringend-ziekenvervoer",
+            "publishedDate": "04/12/2026 17:11",
+            "source": "focus-wtv.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -122,11 +128,18 @@
             "title": "[Digitalisering] Ziekenhuizen en verzekeraars slaan handen ineen voor groei BeterDichtbij",
             "link": "https://www.zn.nl/actueel/ziekenhuizen-en-verzekeraars-slaan-handen-ineen-voor-groei-beterdichtbij/",
             "publishedDate": "04/12/2026 17:01",
-            "source": "zn.nl",
+            "source": "open.overheid.nl, zn.nl",
             "category": "Overig",
             "feed_label": "ZN",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Samen werken aan de opschaling van digitale zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
+                    "publishedDate": "04/12/2026 15:47"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -136,7 +149,7 @@
             "source": "computable.nl, drimble.nl, l1nieuws.nl, mijnstreekvandaag.nl, nl.headtopics.com, zuyderland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 8,
+            "duplicate_count": 7,
             "extra_bronnen": [
                 {
                     "title": "Ziekenhuizen starten in 2027 pilots voor grensoverschrijdend transport van medische ...",
@@ -149,12 +162,6 @@
                     "source": "nl.headtopics.com",
                     "link": "https://nl.headtopics.com/news/bloed-en-medicijnen-door-de-lucht-grensziekenhuizen-testen-90447732",
                     "publishedDate": "04/12/2026 12:42"
-                },
-                {
-                    "title": "Bloed en medicijnen door de lucht: grensziekenhuizen testen medische drones bij crises - L1 Nieuws",
-                    "source": "l1nieuws.nl",
-                    "link": "https://www.l1nieuws.nl/amp/nieuws/3282459/bloed-en-medicijnen-door-de-lucht-grensziekenhuizen-testen-medische-drones-bij-crises",
-                    "publishedDate": "04/12/2026 12:36"
                 },
                 {
                     "title": "Bloed en medicijnen door de lucht: grensziekenhuizen testen medische drones bij crises",
@@ -224,8 +231,15 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[CNV] Meer loon, minder werkdruk: dit wil CNV in 2027",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/nieuws/cao-inzet-2027-cnv/",
+                    "publishedDate": "03/12/2026 17:56"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -259,6 +273,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Fietser botst op driewielige scooter en belandt in ziekenhuis - 112 Nederland",
+            "link": "https://112nederland.nl/2026/12/04/fietser-botst-op-driewielige-scooter-en-belandt-in-ziekenhuis/",
+            "publishedDate": "04/12/2026 16:25",
+            "source": "112nederland.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -343,18 +368,12 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad40c28c-7b77-4ad3-b2f3-9e583b0d85d5",
-                    "publishedDate": "04/12/2026 15:47"
-                },
-                {
-                    "title": "Samen werken aan de opschaling van digitale zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
                     "publishedDate": "04/12/2026 15:47"
                 }
             ],
@@ -646,8 +665,15 @@
             "source": "pzc.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "\u201cNiemand kon me brengen en de bus is onbetrouwbaar\u201d, dus brengen 'Helan Vrijwilligers ... - PZC",
+                    "source": "pzc.nl",
+                    "link": "https://www.pzc.nl/brugge/niemand-kon-me-brengen-en-de-bus-is-onbetrouwbaar-dus-brengen-helan-vrijwilligers-mieke-71-met-zijspan-naar-ziekenhuis-in-brugge~ab8558db/",
+                    "publishedDate": "04/12/2026 14:05"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -812,17 +838,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "AVL zet robot in voor bereiding van immunotherapie - ICT&amp;health",
-            "link": "https://www.icthealth.nl/nieuws/avl-zet-robot-in-voor-bereiding-van-immunotherapie",
-            "publishedDate": "04/12/2026 13:01",
-            "source": "icthealth.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "CZ vergoedt ziekenhuiszorg ook als contract nog niet rond is - Omroep Veldhoven",
             "link": "https://omroepveldhoven.nl/nieuws/cz-vergoedt-ziekenhuiszorg-ook-als-contract-nog-niet-rond-is",
             "publishedDate": "04/12/2026 12:59",
@@ -925,11 +940,18 @@
             "title": "Hengelo\u00ebrs boos om dreigende sluiting huisartsenspoedpost: 'De voorzieningen ... - Twente FM",
             "link": "https://www.twentefm.nl/artikel/6456595/hengeloers-boos-om-dreigende-sluiting-huisartsenspoedpost-de-voorzieningen-verdwijnen-een-voor-een",
             "publishedDate": "04/12/2026 11:47",
-            "source": "twentefm.nl",
+            "source": "1twente.nl, twentefm.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
             "duplicate_count": 3,
-            "extra_bronnen": [],
+            "extra_bronnen": [
+                {
+                    "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
+                    "source": "1twente.nl",
+                    "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
+                    "publishedDate": "03/12/2026 21:15"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1233,17 +1255,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
-            "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
-            "publishedDate": "03/12/2026 21:15",
-            "source": "1twente.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "eerste bewoners nemen intrek in nieuwe asielopvang in Arnhem | Regio | De Stentor.nl",
             "link": "https://www.destentor.nl/arnhem/geen-hotel-meer-maar-wel-zelf-koken-eerste-bewoners-nemen-intrek-in-nieuwe-asielopvang-in-arnhem~a0b4a51a/",
             "publishedDate": "03/12/2026 21:10",
@@ -1434,17 +1445,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[CNV] Meer loon, minder werkdruk: dit wil CNV in 2027",
-            "link": "https://www.cnv.nl/nieuws/cao-inzet-2027-cnv/",
-            "publishedDate": "03/12/2026 17:56",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Tien unieke handtekeningen over wonen: 440 nieuwe huurwoningen in Middelburg en Arnemuiden",
             "link": "https://www.bndestem.nl/zeeland/tien-unieke-handtekeningen-over-wonen-440-nieuwe-huurwoningen-in-middelburg-en-arnemuiden~ae83ad20/",
             "publishedDate": "03/12/2026 17:48",
@@ -1462,7 +1462,7 @@
             "source": "rtvdordrecht.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1544,17 +1544,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Steekpartij in wooncomplex Nieuw-Vennep: verdachte opgepakt - Moordplekken.nl",
-            "link": "https://www.moordplekken.nl/nieuws/steekpartij-in-wooncomplex-voor-arbeidsmigranten-in-nieuw-vennep-gewonde-behandeld-en-verdachte-aangehouden",
-            "publishedDate": "03/12/2026 11:15",
-            "source": "moordplekken.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Saaie fietstunnel in Kloetinge moet komende zomer een kunstwerk zijn | Regio | PZC.nl",
             "link": "https://www.pzc.nl/goes/saaie-fietstunnel-in-kloetinge-moet-komende-zomer-een-kunstwerk-zijn~aae28623/",
             "publishedDate": "03/12/2026 10:21",
@@ -1591,19 +1580,12 @@
             "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
             "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
             "publishedDate": "02/12/2026 15:11",
-            "source": "actiz.nl, nu91.nl",
+            "source": "nu91.nl",
             "category": "Vakbonden",
             "feed_label": "NU91",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
-                    "source": "actiz.nl",
-                    "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
-                    "publishedDate": "02/12/2026 01:00"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Eindbod Cao Arbo Unie bevat duidelijke verbeteringen",
@@ -1666,6 +1648,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
+            "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
+            "publishedDate": "02/12/2026 01:00",
+            "source": "actiz.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "Actiz",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
