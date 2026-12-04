@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[CNV] Teleurstellend voorstel VGN: Partijen zitten nog ver uit elkaar",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-gehandicaptenzorg/nieuws/teleurstellend-voorstel-vgn-partijen-zitten-nog-ver-uit-elkaar-2026-12-04/",
+            "publishedDate": "04/12/2026 17:45",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over appreciatie amendementen Ontwerpbegroting VWS 202",
             "link": "https://open.overheid.nl/details/7921dc1a-a605-4768-8ae3-087aa3fffe2c",
             "publishedDate": "04/12/2026 17:27",
@@ -199,24 +210,11 @@
             "title": "Drentse huisartsen transformeren om cardiologische zorg toegankelijk te houden",
             "link": "https://www.oostermoer.info/nieuws/algemeen/125092/drentse-huisartsen-transformeren-om-cardiologische-zorg-toega",
             "publishedDate": "04/12/2026 16:46",
-            "source": "1twente.nl, dekopvan.nl, oostermoer.info",
+            "source": "oostermoer.info",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Steenwijkerland telt 7,7 huisartsen per 10.000 inwoners - Dekopvan.nl",
-                    "source": "dekopvan.nl",
-                    "link": "https://www.dekopvan.nl/steenwijkerland/steenwijkerland/380994/steenwijkerland-telt-7-7-huisartsen-per-10-000-inwoners",
-                    "publishedDate": "04/12/2026 16:03"
-                },
-                {
-                    "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
-                    "source": "1twente.nl",
-                    "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
-                    "publishedDate": "03/12/2026 21:15"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -299,6 +297,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Steenwijkerland telt 7,7 huisartsen per 10.000 inwoners - Dekopvan.nl",
+            "link": "https://www.dekopvan.nl/steenwijkerland/steenwijkerland/380994/steenwijkerland-telt-7-7-huisartsen-per-10-000-inwoners",
+            "publishedDate": "04/12/2026 16:03",
+            "source": "dekopvan.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Kamervragen 2e suppletoire begroting VWS 2026",
             "link": "https://open.overheid.nl/details/6eca4408-ce2b-4f48-945d-49f888fda165",
             "publishedDate": "04/12/2026 15:58",
@@ -334,26 +343,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad40c28c-7b77-4ad3-b2f3-9e583b0d85d5",
                     "publishedDate": "04/12/2026 15:47"
+                },
+                {
+                    "title": "Samen werken aan de opschaling van digitale zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
+                    "publishedDate": "04/12/2026 15:47"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Samen werken aan de opschaling van digitale zorg",
-            "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
-            "publishedDate": "04/12/2026 15:47",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -520,17 +524,22 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl, rijksoverheid.nl",
+            "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 8,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+            "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+            "publishedDate": "04/12/2026 14:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 3,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-                    "publishedDate": "04/12/2026 14:52"
-                },
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
@@ -542,32 +551,41 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
                     "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Analyse rechtstreekse werking artikelen VN-Verdrag Handicap",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/48bc824f-4dc2-4465-8cc9-9187c4f0ea9d",
-                    "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Stand van zaken aanbevelingen VN-comit\u00e9 Handicap",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
-                    "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Kabinetsreactie advies NCDR 'Een samenleving zonder drempels'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
-                    "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Analyse rechtstreekse werking artikelen VN-Verdrag Handicap",
+            "link": "https://open.overheid.nl/details/48bc824f-4dc2-4465-8cc9-9187c4f0ea9d",
+            "publishedDate": "04/12/2026 14:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Stand van zaken aanbevelingen VN-comit\u00e9 Handicap",
+            "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
+            "publishedDate": "04/12/2026 14:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinetsreactie advies NCDR 'Een samenleving zonder drempels'",
+            "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
+            "publishedDate": "04/12/2026 14:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -723,6 +741,17 @@
             "source": "tijd.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+            "publishedDate": "04/12/2026 13:30",
+            "source": "rijksoverheid.nl",
+            "category": "Overig",
+            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1204,6 +1233,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
+            "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
+            "publishedDate": "03/12/2026 21:15",
+            "source": "1twente.nl",
+            "category": "Overig",
+            "feed_label": "Alert seh",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "eerste bewoners nemen intrek in nieuwe asielopvang in Arnhem | Regio | De Stentor.nl",
             "link": "https://www.destentor.nl/arnhem/geen-hotel-meer-maar-wel-zelf-koken-eerste-bewoners-nemen-intrek-in-nieuwe-asielopvang-in-arnhem~a0b4a51a/",
             "publishedDate": "03/12/2026 21:10",
@@ -1551,12 +1591,19 @@
             "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
             "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
             "publishedDate": "02/12/2026 15:11",
-            "source": "nu91.nl",
+            "source": "actiz.nl, nu91.nl",
             "category": "Vakbonden",
             "feed_label": "NU91",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
+                    "source": "actiz.nl",
+                    "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
+                    "publishedDate": "02/12/2026 01:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Eindbod Cao Arbo Unie bevat duidelijke verbeteringen",
@@ -1619,17 +1666,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
-            "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
-            "publishedDate": "02/12/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
