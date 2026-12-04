@@ -1,6 +1,53 @@
 {
     "artikelen": [
         {
+            "title": "[Beslisnota] Beslisnota bij Kamervragen over de achterblijvende emancipatie van mensen met een beperking",
+            "link": "https://open.overheid.nl/details/4a8e44c5-c1c4-42a3-a4a4-830a1983ba4f",
+            "publishedDate": "04/12/2026 14:42",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Beantwoording Kamervragen van het lid Westerveld (PRO) over de achterblijvende emancipatie van mensen met een beperking",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/db6623e8-f67d-47e7-a90e-61fcf20849f9",
+                    "publishedDate": "04/12/2026 14:42"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
+            "link": "https://open.overheid.nl/details/523c9c53-97cf-40cd-bd39-49726bdac2b9",
+            "publishedDate": "04/12/2026 14:39",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/6fe85280-b9ec-4852-9038-89c64b99b37e",
+                    "publishedDate": "04/12/2026 14:39"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Onderzoek leeftijd donoren",
+            "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
+            "publishedDate": "04/12/2026 14:39",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Wat gebeurt er met de kinderen die achterblijven na femicide? - Universiteit Leiden",
             "link": "https://www.universiteitleiden.nl/in-de-media/2026/12/wat-gebeurt-er-met-de-kinderen-die-achterblijven-na-femicide",
             "publishedDate": "04/12/2026 14:16",
@@ -33,37 +80,12 @@
             "title": "Raad van bestuur Erasmus MC moet de werkcultuur op de intensive care verbeteren",
             "link": "https://www.igj.nl/actueel/nieuws/2026/12/04/raad-van-bestuur-erasmus-mc-moet-de-werkcultuur-op-de-intensive-care-verbeteren",
             "publishedDate": "04/12/2026 14:00",
-            "source": "igj.nl, nos.nl, rijnmond.nl, volkskrant.nl",
+            "source": "igj.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - Rijnmond",
-                    "source": "rijnmond.nl",
-                    "link": "https://www.rijnmond.nl/nieuws/2292501/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
-                    "publishedDate": "03/12/2026 22:34"
-                },
-                {
-                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2642161-erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
-                    "publishedDate": "03/12/2026 21:09"
-                },
-                {
-                    "title": "Erasmus MC wil klokkenluider die misstanden aankaartte op ic-afdeling nu toch niet ontslaan",
-                    "source": "volkskrant.nl",
-                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-die-misstanden-aankaartte-op-ic-afdeling-nu-toch-niet-ontslaan~b2df39b5/",
-                    "publishedDate": "03/12/2026 21:48"
-                },
-                {
-                    "title": "Erasmus MC wil klokkenluider nu toch niet ontslaan - de Volkskrant",
-                    "source": "volkskrant.nl",
-                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-nu-toch-niet-ontslaan~b2df39b5/",
-                    "publishedDate": "03/12/2026 20:47"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Toen het eindelijk eens echt over de jeugdzorg kon gaan, was de vergadertijd op",
@@ -389,11 +411,18 @@
             "title": "Vrouwen praten niet over de overgang op het werk!",
             "link": "https://www.zorgkrant.nl/arbeid-cao/21743-vrouwen-praten-niet-over-de-overgang-op-het-werk",
             "publishedDate": "04/12/2026 09:07",
-            "source": "zorgkrant.nl",
+            "source": "rivm.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Overgang nog steeds vaak onbesproken op het werk",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
+                    "publishedDate": "02/12/2026 11:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -403,15 +432,8 @@
             "source": "gva.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgbeurs lokt al in december 1.000 studenten en 60 werkgevers: \u201cWie talent wil, moet er ...",
-                    "source": "gva.be",
-                    "link": "https://www.gva.be/regio/antwerpen/kempen/turnhout/zorgbeurs-lokt-al-in-december-1.000-studenten-en-60-werkgevers-wie-talent-wil-moet-er-vroeg-bij-zijn/165498416.html",
-                    "publishedDate": "03/12/2026 15:54"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -451,18 +473,11 @@
             "title": "Meer obesitasmedicijnen en eerste mRNA-vaccin tegen kanker verwacht",
             "link": "https://www.pw.nl/nieuws/algemeen-nieuws/2026-12/meer-obesitasmedicijnen-en-eerste-mrna-vaccin-tegen-kanker-verwacht",
             "publishedDate": "04/12/2026 08:08",
-            "source": "pw.nl, zorginstituutnederland.nl",
+            "source": "pw.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
-                    "source": "zorginstituutnederland.nl",
-                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
-                    "publishedDate": "03/12/2026 12:00"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -777,6 +792,36 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - Rijnmond",
+            "link": "https://www.rijnmond.nl/nieuws/2292501/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
+            "publishedDate": "03/12/2026 22:34",
+            "source": "nos.nl, rijnmond.nl, volkskrant.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2642161-erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
+                    "publishedDate": "03/12/2026 21:09"
+                },
+                {
+                    "title": "Erasmus MC wil klokkenluider die misstanden aankaartte op ic-afdeling nu toch niet ontslaan",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-die-misstanden-aankaartte-op-ic-afdeling-nu-toch-niet-ontslaan~b2df39b5/",
+                    "publishedDate": "03/12/2026 21:48"
+                },
+                {
+                    "title": "Erasmus MC wil klokkenluider nu toch niet ontslaan - de Volkskrant",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-nu-toch-niet-ontslaan~b2df39b5/",
+                    "publishedDate": "03/12/2026 20:47"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Fusietraject ziekenhuizen Ronse en Oudenaarde gestrand - Krantenkoppen",
@@ -1301,24 +1346,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "[Beslisnota] Beslisnota bij beantwoording Kamervragen over mishandeling van kinderen in sanatoria en het ontbreken van erkenning voor hun leed",
-            "link": "https://open.overheid.nl/details/3cf46a64-1dac-43a3-8f0e-adfbc9df1d2b",
-            "publishedDate": "03/12/2026 16:57",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[WOO] Beantwoording Kamervragen over mishandeling van kinderen in sanatoria en het ontbreken van erkenning voor hun leed",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/11390e56-5e6e-40ea-a630-43f934f709d2",
-                    "publishedDate": "03/12/2026 16:57"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "GGD-meldpunt kan niet zelf ingrijpen bij acute situaties rond verward gedrag, blijkt uit ...",
             "link": "https://112nederland.nl/2026/12/03/ggd-meldpunt-kan-niet-zelf-ingrijpen-bij-acute-situaties-rond-verward-gedrag-blijkt-uit-antwoorden-stadsbestuur/",
             "publishedDate": "03/12/2026 16:53",
@@ -1427,6 +1454,17 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zorgbeurs lokt al in december 1.000 studenten en 60 werkgevers: \u201cWie talent wil, moet er ...",
+            "link": "https://www.gva.be/regio/antwerpen/kempen/turnhout/zorgbeurs-lokt-al-in-december-1.000-studenten-en-60-werkgevers-wie-talent-wil-moet-er-vroeg-bij-zijn/165498416.html",
+            "publishedDate": "03/12/2026 15:54",
+            "source": "gva.be",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1562,18 +1600,12 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Beleidskader CW3 1 Standaardisatie gegevensuitwisseling in de zorg",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/f8294d07-254f-4d29-b4b7-92d7a6341fe0",
-                    "publishedDate": "03/12/2026 15:13"
-                },
-                {
-                    "title": "Kamerbrief over CW3.1 Standaardisatie gegevensuitwisseling in de zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3d6f1c67-0f8e-4034-ac2a-508234edba9d",
                     "publishedDate": "03/12/2026 15:13"
                 }
             ],
@@ -1675,24 +1707,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-            "link": "https://open.overheid.nl/details/a4b310cf-b374-4988-ab11-763f20717416",
-            "publishedDate": "03/12/2026 13:39",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/07e17ef0-71b2-4803-96ae-a1647b3be3d3",
-                    "publishedDate": "03/12/2026 13:39"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Mijlpaal voor Alkcare: ouderen slaan zelf symbolische eerste paal nieuw zorgcentrum",
             "link": "https://www.noordhollandsdagblad.nl/regio/alkmaar/mijlpaal-voor-alkcare-ouderen-slaan-zelf-symbolische-eerste-paal-nieuw-zorgcentrum/165431928.html",
             "publishedDate": "03/12/2026 13:06",
@@ -1732,6 +1746,17 @@
             "source": "binnenlandsbestuur.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
+            "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
+            "publishedDate": "03/12/2026 12:00",
+            "source": "zorginstituutnederland.nl",
+            "category": "Overig",
+            "feed_label": "Zorginstituut NL Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1831,17 +1856,6 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overgang nog steeds vaak onbesproken op het werk",
-            "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
-            "publishedDate": "02/12/2026 11:11",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
