@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Minister Sterk wil t\u00f3ch onderzoek naar buitenlandplaatsingen in de jeugdzorg",
+            "link": "https://huisartsvandaag.nl/minister-sterk-wil-toch-onderzoek-naar-buitenlandplaatsingen-in-de-jeugdzorg/",
+            "publishedDate": "04/12/2026 00:14",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zorginn: Vlaardingse apotheken houden spreekuur voor pati\u00ebnten met vragen over medicijnen",
             "link": "https://www.pw.nl/nieuws/achtergrondartikel/2026-12/zorginn-vlaardingse-apotheken-houden-spreekuur-voor-patienten-met",
             "publishedDate": "04/12/2026 00:03",
@@ -18,7 +29,7 @@
             "source": "artsenauto.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -29,6 +40,17 @@
             "source": "nl.investing.com",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Verpleegkundig samen beslissen op spoedeisende hulp leidt tot betere zorg - ZonMw",
+            "link": "https://www.zonmw.nl/nl/artikel/verpleegkundig-samen-beslissen-op-spoedeisende-hulp-leidt-tot-betere-zorg",
+            "publishedDate": "03/12/2026 23:21",
+            "source": "zonmw.nl",
+            "category": "Overig",
+            "feed_label": "Alert seh",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -504,11 +526,18 @@
             "title": "[Eerstelijnszorg] Nabetaling maximumtarieven huisartsenzorg 2025 en 2026",
             "link": "https://www.zn.nl/actueel/nabetaling-maximumtarieven-huisartsenzorg-2025-en-2026/",
             "publishedDate": "03/12/2026 18:52",
-            "source": "zn.nl",
+            "source": "lhv.nl, zn.nl",
             "category": "Overig",
             "feed_label": "ZN",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
+                    "source": "lhv.nl",
+                    "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
+                    "publishedDate": "03/12/2026 16:48"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -804,17 +833,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
-            "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
-            "publishedDate": "03/12/2026 16:48",
-            "source": "lhv.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Jeugdzorgaanbieder Almere verdacht van witwassen voor zware criminaliteit - de Stentor",
             "link": "https://www.destentor.nl/almere/jeugdzorgaanbieder-almere-verdacht-van-witwassen-voor-zware-criminaliteit~a2c36936/",
             "publishedDate": "03/12/2026 16:46",
@@ -956,21 +974,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a4b310cf-b374-4988-ab11-763f20717416",
-                    "publishedDate": "03/12/2026 13:39"
-                },
-                {
-                    "title": "Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/07e17ef0-71b2-4803-96ae-a1647b3be3d3",
-                    "publishedDate": "03/12/2026 13:39"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1276,6 +1281,24 @@
             "feed_label": "Tuchtcollege voor de Gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
+            "link": "https://open.overheid.nl/details/a4b310cf-b374-4988-ab11-763f20717416",
+            "publishedDate": "03/12/2026 13:39",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over brief over Wet vervanging abonnementstarief Wmo 2015 ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/07e17ef0-71b2-4803-96ae-a1647b3be3d3",
+                    "publishedDate": "03/12/2026 13:39"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1619,22 +1642,16 @@
             "title": "Het kabinet wil een eigen bijdrage voor jeugdzorg | NPO Radio 1",
             "link": "https://www.nporadio1.nl/fragmenten/de-rode-draad/01a23713-0bc9-70dd-9576-28b2440719f5/2026-12-02-het-kabinet-wil-een-eigen-bijdrage-voor-jeugdzorg",
             "publishedDate": "03/12/2026 03:11",
-            "source": "huisartsvandaag.nl, nporadio1.nl, youtube.com",
+            "source": "nporadio1.nl, youtube.com",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kabinet wil een eigen bijdrage voor ouders met een kind in jeugdzorg | Pauw &amp; De Wit",
                     "source": "youtube.com",
                     "link": "https://www.youtube.com/shorts/PWZk91DcpYs",
                     "publishedDate": "03/12/2026 01:35"
-                },
-                {
-                    "title": "Kabinet noemt in wetsvoorstel eigen bijdrage van 24,60 euro per maand voor jeugdzorg",
-                    "source": "huisartsvandaag.nl",
-                    "link": "https://huisartsvandaag.nl/kabinet-noemt-in-wetsvoorstel-eigen-bijdrage-van-2460-euro-per-maand-voor-jeugdzorg/",
-                    "publishedDate": "03/12/2026 00:19"
                 }
             ],
             "belangrijkheid": 1
@@ -2418,28 +2435,6 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Paper] Wet implementatie richtlijn loontransparantie",
-            "link": "https://www.actiz.nl/actueel/wet-implementatie-richtlijn-loontransparantie",
-            "publishedDate": "20/11/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Nieuws] Zorgprofessionals geven samen vorm aan de zorg van morgen",
-            "link": "https://www.actiz.nl/actueel/zorgprofessionals-geven-samen-vorm-aan-de-zorg-van-morgen",
-            "publishedDate": "20/11/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
