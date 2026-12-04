@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Aanwijzing: Gloeizorg moet de zorg staken",
+            "link": "https://www.igj.nl/actueel/nieuws/2026/12/04/aanwijzing-gloeizorg-moet-de-zorg-staken",
+            "publishedDate": "04/12/2026 13:00",
+            "source": "igj.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "IGJ Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Toen het eindelijk eens echt over de jeugdzorg kon gaan, was de vergadertijd op",
             "link": "https://www.parool.nl/amsterdam/toen-het-eindelijk-eens-echt-over-de-jeugdzorg-kon-gaan-was-de-vergadertijd-op~babe52d0/",
             "publishedDate": "04/12/2026 12:32",
@@ -118,22 +129,16 @@
             "title": "Hengelo\u00ebrs boos om dreigende sluiting huisartsenspoedpost: 'De voorzieningen ... - Twente FM",
             "link": "https://www.twentefm.nl/artikel/6456595/hengeloers-boos-om-dreigende-sluiting-huisartsenspoedpost-de-voorzieningen-verdwijnen-een-voor-een",
             "publishedDate": "04/12/2026 11:47",
-            "source": "1twente.nl, oost.nl, tubantia.nl, twentefm.nl",
+            "source": "1twente.nl, tubantia.nl, twentefm.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Huisartsenspoedpost Hengelo moet uiterlijk in 2030 dicht - 1Twente",
                     "source": "1twente.nl",
                     "link": "https://www.1twente.nl/artikel/6456391/huisartsenspoedpost-hengelo-moet-uiterlijk-in-2030-dicht",
                     "publishedDate": "03/12/2026 21:15"
-                },
-                {
-                    "title": "Twente gaat terug naar twee huisartsenspoedposten: locatie Hengelo sluit - RTV Oost",
-                    "source": "oost.nl",
-                    "link": "https://www.oost.nl/amp/nieuws/3726468/twente-gaat-terug-naar-twee-huisartsenspoedposten-locatie-hengelo-sluit",
-                    "publishedDate": "03/12/2026 20:25"
                 },
                 {
                     "title": "Hengelo raakt huisartsenspoedpost kwijt: spoedzorg straks alleen nog in Almelo en Enschede",
@@ -247,11 +252,18 @@
             "title": "Vrouwen praten niet over de overgang op het werk!",
             "link": "https://www.zorgkrant.nl/arbeid-cao/21743-vrouwen-praten-niet-over-de-overgang-op-het-werk",
             "publishedDate": "04/12/2026 09:07",
-            "source": "zorgkrant.nl",
+            "source": "rivm.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Overgang nog steeds vaak onbesproken op het werk",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
+                    "publishedDate": "02/12/2026 11:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -261,15 +273,8 @@
             "source": "gva.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgbeurs lokt al in december 1.000 studenten en 60 werkgevers: \u201cWie talent wil, moet er ...",
-                    "source": "gva.be",
-                    "link": "https://www.gva.be/regio/antwerpen/kempen/turnhout/zorgbeurs-lokt-al-in-december-1.000-studenten-en-60-werkgevers-wie-talent-wil-moet-er-vroeg-bij-zijn/165498416.html",
-                    "publishedDate": "03/12/2026 15:54"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -330,6 +335,17 @@
             "source": "schildersvak.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "OCMW-raad keurt oprichting welzijnsvereniging Zorg Menen in samenwerking met Motena goed",
+            "link": "https://mandelnieuws.be/Artikels/mandelnieuws/menen-ocmw-raad-keurt-oprichting-welzijnsvereniging-zorg-menen-samenwerking",
+            "publishedDate": "04/12/2026 07:58",
+            "source": "mandelnieuws.be",
+            "category": "Overig",
+            "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -816,6 +832,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Twente gaat terug naar twee huisartsenspoedposten: locatie Hengelo sluit - RTV Oost",
+            "link": "https://www.oost.nl/amp/nieuws/3726468/twente-gaat-terug-naar-twee-huisartsenspoedposten-locatie-hengelo-sluit",
+            "publishedDate": "03/12/2026 20:25",
+            "source": "oost.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zwangere vrouw niet gestraft omdat ze wegdook voor zorg en hulp - Omroep Brabant",
             "link": "https://www.omroepbrabant.nl/nieuws/6037336/zwangere-vrouw-niet-gestraft-omdat-ze-wegdook-voor-zorg-en-hulp",
             "publishedDate": "03/12/2026 20:20",
@@ -1027,11 +1054,18 @@
             "title": "[Eerstelijnszorg] Nabetaling maximumtarieven huisartsenzorg 2025 en 2026",
             "link": "https://www.zn.nl/actueel/nabetaling-maximumtarieven-huisartsenzorg-2025-en-2026/",
             "publishedDate": "03/12/2026 18:52",
-            "source": "zn.nl",
+            "source": "lhv.nl, zn.nl",
             "category": "Overig",
             "feed_label": "ZN",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
+                    "source": "lhv.nl",
+                    "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
+                    "publishedDate": "03/12/2026 16:48"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1217,17 +1251,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
-            "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
-            "publishedDate": "03/12/2026 16:48",
-            "source": "lhv.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Jeugdzorgaanbieder Almere verdacht van witwassen voor zware criminaliteit - de Stentor",
             "link": "https://www.destentor.nl/almere/jeugdzorgaanbieder-almere-verdacht-van-witwassen-voor-zware-criminaliteit~a2c36936/",
             "publishedDate": "03/12/2026 16:46",
@@ -1330,6 +1353,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Zorgbeurs lokt al in december 1.000 studenten en 60 werkgevers: \u201cWie talent wil, moet er ...",
+            "link": "https://www.gva.be/regio/antwerpen/kempen/turnhout/zorgbeurs-lokt-al-in-december-1.000-studenten-en-60-werkgevers-wie-talent-wil-moet-er-vroeg-bij-zijn/165498416.html",
+            "publishedDate": "03/12/2026 15:54",
+            "source": "gva.be",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Onder de eczeemhuid \u2013 Aflevering 4: Samenwerken en het belang van gepersonaliseerd ...",
             "link": "https://www.mijngezondheidsgids.nl/organen/constitutioneel-eczeem/samenwerken-gepersonaliseerd-behandelen-volwassenen/",
             "publishedDate": "03/12/2026 15:50",
@@ -1391,39 +1425,55 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "2026-H1G5 Financi\u00eble impactanalyse EU-regelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ff9a6ea5-dc9b-4465-af16-603a2db2dc7c",
                     "publishedDate": "03/12/2026 15:21"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Publicatie Europese Geneesmiddelenregelgeving",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/8bd7523d-b113-4af0-a8d0-21fdd3fb65b0",
-                    "publishedDate": "03/12/2026 15:21"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Publicatie Europese Geneesmiddelenregelgeving",
+            "link": "https://open.overheid.nl/details/8bd7523d-b113-4af0-a8d0-21fdd3fb65b0",
+            "publishedDate": "03/12/2026 15:21",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Publicatie Europese Geneesmiddelenregelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/eb884bae-fba3-482a-b53c-7d1308ece794",
                     "publishedDate": "03/12/2026 15:21"
-                },
-                {
-                    "title": "Toestemming EC verlenging pilot ePIL",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
-                    "publishedDate": "03/12/2026 15:21"
-                },
-                {
-                    "title": "Overzicht implementatietermijnen en bijbehorende maatregelen ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
-                    "publishedDate": "03/12/2026 15:21"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Toestemming EC verlenging pilot ePIL",
+            "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
+            "publishedDate": "03/12/2026 15:21",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Overzicht implementatietermijnen en bijbehorende maatregelen ",
+            "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
+            "publishedDate": "03/12/2026 15:21",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1652,28 +1702,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Patricia Smit-Brekelmans wordt nieuwe bestuurder van tanteLouise",
-            "link": "https://www.zuidwestupdate.nl/nieuws/patricia-smit-brekelmans-wordt-nieuwe-bestuurder-van-tantelouise/",
-            "publishedDate": "03/12/2026 12:00",
-            "source": "zuidwestupdate.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Wil je als zorgorganisatie thuismetingen beter integreren in het behandeltra - DutchHealthHub",
-            "link": "https://www.dutchhealthhub.nl/persberichten/wil-je-als-zorgorganisatie-thuismetingen-beter-integreren-in-het-behandeltra",
-            "publishedDate": "03/12/2026 11:56",
-            "source": "dutchhealthhub.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Deze phd'ers komen net uit de collegebanken: 'Natuurlijk ben je soms brak' - Mare Online",
             "link": "https://www.mareonline.nl/achtergrond/natuurlijk-ben-je-soms-brak",
             "publishedDate": "03/12/2026 11:41",
@@ -1713,17 +1741,6 @@
             "source": "moordplekken.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Opella en Restore gaan structureel samenwerken voor meubelhergebruik - Wonen360.nl",
-            "link": "https://www.wonen360.nl/article/9899009/opella-en-restore-gaan-structureel-samenwerken-voor-meubelhergebruik/",
-            "publishedDate": "03/12/2026 11:07",
-            "source": "wonen360.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1790,17 +1807,6 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overgang nog steeds vaak onbesproken op het werk",
-            "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
-            "publishedDate": "02/12/2026 11:11",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
