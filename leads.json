@@ -106,7 +106,7 @@
             "source": "112nieuws.net, cedarnews.net, drimble.nl, hartvannederland.nl, nl.headtopics.com, nos.nl, nu.nl, rd.nl, rtl.nl, stadindex.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 13,
+            "duplicate_count": 14,
             "extra_bronnen": [
                 {
                     "title": "Twee apotheekmedewerkers aangehouden voor verduisteren groot aantal medicijnen",
@@ -119,6 +119,12 @@
                     "source": "cedarnews.net",
                     "link": "https://cedarnews.net/nederlands/1234926/twee-apotheekmedewerkers-aangehouden-verduisteren-groot-aantal-medicijnen/",
                     "publishedDate": "04/12/2026 12:17"
+                },
+                {
+                    "title": "Twee apotheekmedewerkers aangehouden voor diefstal morfine en opiaten - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/medewerkers-apotheek-opgepakt-om-stelen-groot-aantal-90444906",
+                    "publishedDate": "04/12/2026 15:10"
                 },
                 {
                     "title": "Apotheekmedewerkers opgepakt na diefstal groot aantal medicijnen en morfine - NU",
@@ -180,16 +186,34 @@
             "title": "Ziekenhuizen starten in 2027 pilots voor grensoverschrijdend transport van medische ... - Drimble",
             "link": "https://drimble.nl/regio/limburg/heerlen/108805220/ziekenhuizen-starten-in-2027-pilots-voor-grensoverschrijdend-transport-van-medische-goederen-per-drone.html",
             "publishedDate": "04/12/2026 16:51",
-            "source": "drimble.nl, zuyderland.nl",
+            "source": "drimble.nl, l1nieuws.nl, mijnstreekvandaag.nl, tipfm.nl, zuyderland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Ziekenhuizen starten in 2027 pilots voor grensoverschrijdend transport van medische ... - Zuyderland",
                     "source": "zuyderland.nl",
                     "link": "https://zuyderland.nl/nieuws/ziekenhuizen-starten-in-2027-pilots-voor-grensoverschrijdend-transport-van-medische-goederen-per-drone/",
                     "publishedDate": "04/12/2026 16:32"
+                },
+                {
+                    "title": "Zuyderland onderzoekt inzet medische drones voor grensoverschrijdende ziekenhuiszorg",
+                    "source": "tipfm.nl",
+                    "link": "https://www.tipfm.nl/artikel/zuyderland-medische-drones-grensoverschrijdende-ziekenhuiszorg",
+                    "publishedDate": "04/12/2026 16:01"
+                },
+                {
+                    "title": "Bloed en medicijnen door de lucht: grensziekenhuizen testen medische drones bij crises",
+                    "source": "l1nieuws.nl",
+                    "link": "https://www.l1nieuws.nl/nieuws/3282459/bloed-en-medicijnen-door-de-lucht-grensziekenhuizen-testen-medische-drones-bij-crises",
+                    "publishedDate": "04/12/2026 12:36"
+                },
+                {
+                    "title": "Bijzonder project: medicijnen vervoeren per drone - Mijnstreek Vandaag",
+                    "source": "mijnstreekvandaag.nl",
+                    "link": "https://www.mijnstreekvandaag.nl/bijzonder-project-medicijnen-vervoeren-per-drone",
+                    "publishedDate": "04/12/2026 12:09"
                 }
             ],
             "belangrijkheid": 0
@@ -342,26 +366,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Beantwoording Kamervragen 2e suppletoire begroting VWS 2026",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a0b339e-cc63-4867-bdf0-6e3838b1b46c",
                     "publishedDate": "04/12/2026 15:58"
+                },
+                {
+                    "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
+                    "publishedDate": "04/12/2026 15:58"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
-            "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
-            "publishedDate": "04/12/2026 15:58",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -521,17 +540,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Twee apotheekmedewerkers aangehouden voor diefstal morfine en opiaten - Head Topics",
-            "link": "https://nl.headtopics.com/news/medewerkers-apotheek-opgepakt-om-stelen-groot-aantal-90444906",
-            "publishedDate": "04/12/2026 15:10",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Beleidsmedewerker Jeugdhulp Wonen - Tilburg.com",
             "link": "https://tilburg.com/vacature/beleidsmedewerker-jeugdhulp-wonen/",
             "publishedDate": "04/12/2026 15:09",
@@ -590,22 +598,17 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
-            "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-            "publishedDate": "04/12/2026 14:52",
             "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 8,
             "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+                    "publishedDate": "04/12/2026 14:52"
+                },
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
@@ -619,6 +622,24 @@
                     "publishedDate": "04/12/2026 14:52"
                 },
                 {
+                    "title": "Analyse rechtstreekse werking artikelen VN-Verdrag Handicap",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/48bc824f-4dc2-4465-8cc9-9187c4f0ea9d",
+                    "publishedDate": "04/12/2026 14:52"
+                },
+                {
+                    "title": "Stand van zaken aanbevelingen VN-comit\u00e9 Handicap",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
+                    "publishedDate": "04/12/2026 14:52"
+                },
+                {
+                    "title": "Kabinetsreactie advies NCDR 'Een samenleving zonder drempels'",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
+                    "publishedDate": "04/12/2026 14:52"
+                },
+                {
                     "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
                     "source": "rijksoverheid.nl",
                     "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
@@ -628,46 +649,13 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Analyse rechtstreekse werking artikelen VN-Verdrag Handicap",
-            "link": "https://open.overheid.nl/details/48bc824f-4dc2-4465-8cc9-9187c4f0ea9d",
-            "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Stand van zaken aanbevelingen VN-comit\u00e9 Handicap",
-            "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
-            "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinetsreactie advies NCDR 'Een samenleving zonder drempels'",
-            "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
-            "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Fabric koopt PlushCare om AI te combineren met doorlopende eerstelijnszorg - Unite.AI",
             "link": "https://www.unite.ai/nl/fabric-buys-plushcare-to-pair-ai-with-ongoing-primary-care/",
             "publishedDate": "04/12/2026 14:43",
             "source": "unite.ai",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -902,24 +890,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Bloed en medicijnen door de lucht: grensziekenhuizen testen medische drones bij crises",
-            "link": "https://nl.headtopics.com/news/bloed-en-medicijnen-door-de-lucht-grensziekenhuizen-testen-90447732",
-            "publishedDate": "04/12/2026 12:42",
-            "source": "l1nieuws.nl, nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Bloed en medicijnen door de lucht: grensziekenhuizen testen medische drones bij crises",
-                    "source": "l1nieuws.nl",
-                    "link": "https://www.l1nieuws.nl/nieuws/3282459/bloed-en-medicijnen-door-de-lucht-grensziekenhuizen-testen-medische-drones-bij-crises",
-                    "publishedDate": "04/12/2026 12:36"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "XIS-keurmerk wordt in 2027 gefaseerd afgebouwd - NHG",
             "link": "https://www.nhg.org/actueel/xis-keurmerk-wordt-in-2027-gefaseerd-afgebouwd/",
             "publishedDate": "04/12/2026 12:25",
@@ -937,17 +907,6 @@
             "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Bijzonder project: medicijnen vervoeren per drone - Mijnstreek Vandaag",
-            "link": "https://www.mijnstreekvandaag.nl/bijzonder-project-medicijnen-vervoeren-per-drone",
-            "publishedDate": "04/12/2026 12:09",
-            "source": "mijnstreekvandaag.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1509,17 +1468,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "\u201eKabinet alert op problemen bij jeugdzorg\u201d - Reformatorisch Dagblad",
-            "link": "https://www.rd.nl/artikel/kabinet-alert-op-problemen-bij-jeugdzorg",
-            "publishedDate": "03/12/2026 15:57",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Omvang processtukken wordt beperkt",
             "link": "https://www.tuchtcollege-gezondheidszorg.nl/actueel/nieuws/2026/12/03/omvang-processtukken-wordt-beperkt",
             "publishedDate": "03/12/2026 13:48",
@@ -1589,12 +1537,19 @@
             "title": "[NU'91] Cao vvt 2026-2028 nu te downloaden",
             "link": "https://nu91.nl/nieuws/778-cao-vvt-2026-2028-nu-te-downloaden",
             "publishedDate": "02/12/2026 15:11",
-            "source": "nu91.nl",
+            "source": "actiz.nl, nu91.nl",
             "category": "Vakbonden",
             "feed_label": "NU91",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
+                    "source": "actiz.nl",
+                    "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
+                    "publishedDate": "02/12/2026 01:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Eindbod Cao Arbo Unie bevat duidelijke verbeteringen",
@@ -1657,17 +1612,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[Nieuws] Breed gedragen cao VVT treedt formeel in werking",
-            "link": "https://www.actiz.nl/actueel/breed-gedragen-cao-vvt-treedt-formeel-werking",
-            "publishedDate": "02/12/2026 01:00",
-            "source": "actiz.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Actiz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[NU'91] Opiniestuk: Overlevingsstand belemmert toekomstbestendige zorg",
