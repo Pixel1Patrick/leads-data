@@ -25,26 +25,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6fe85280-b9ec-4852-9038-89c64b99b37e",
                     "publishedDate": "04/12/2026 14:39"
+                },
+                {
+                    "title": "Onderzoek leeftijd donoren",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
+                    "publishedDate": "04/12/2026 14:39"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoek leeftijd donoren",
-            "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
-            "publishedDate": "04/12/2026 14:39",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -80,12 +75,37 @@
             "title": "Raad van bestuur Erasmus MC moet de werkcultuur op de intensive care verbeteren",
             "link": "https://www.igj.nl/actueel/nieuws/2026/12/04/raad-van-bestuur-erasmus-mc-moet-de-werkcultuur-op-de-intensive-care-verbeteren",
             "publishedDate": "04/12/2026 14:00",
-            "source": "igj.nl",
+            "source": "igj.nl, nos.nl, rijnmond.nl, volkskrant.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - Rijnmond",
+                    "source": "rijnmond.nl",
+                    "link": "https://www.rijnmond.nl/nieuws/2292501/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
+                    "publishedDate": "03/12/2026 22:34"
+                },
+                {
+                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2642161-erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
+                    "publishedDate": "03/12/2026 21:09"
+                },
+                {
+                    "title": "Erasmus MC wil klokkenluider die misstanden aankaartte op ic-afdeling nu toch niet ontslaan",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-die-misstanden-aankaartte-op-ic-afdeling-nu-toch-niet-ontslaan~b2df39b5/",
+                    "publishedDate": "03/12/2026 21:48"
+                },
+                {
+                    "title": "Erasmus MC wil klokkenluider nu toch niet ontslaan - de Volkskrant",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-nu-toch-niet-ontslaan~b2df39b5/",
+                    "publishedDate": "03/12/2026 20:47"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Toen het eindelijk eens echt over de jeugdzorg kon gaan, was de vergadertijd op",
@@ -429,11 +449,18 @@
             "title": "Vrouwen praten niet over de overgang op het werk!",
             "link": "https://www.zorgkrant.nl/arbeid-cao/21743-vrouwen-praten-niet-over-de-overgang-op-het-werk",
             "publishedDate": "04/12/2026 09:07",
-            "source": "zorgkrant.nl",
+            "source": "rivm.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Overgang nog steeds vaak onbesproken op het werk",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
+                    "publishedDate": "02/12/2026 11:11"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -810,36 +837,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - Rijnmond",
-            "link": "https://www.rijnmond.nl/nieuws/2292501/erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
-            "publishedDate": "03/12/2026 22:34",
-            "source": "nos.nl, rijnmond.nl, volkskrant.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Erasmus MC ziet toch af van rechtszaak om ic-klokkenluider te ontslaan - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2642161-erasmus-mc-ziet-toch-af-van-rechtszaak-om-ic-klokkenluider-te-ontslaan",
-                    "publishedDate": "03/12/2026 21:09"
-                },
-                {
-                    "title": "Erasmus MC wil klokkenluider die misstanden aankaartte op ic-afdeling nu toch niet ontslaan",
-                    "source": "volkskrant.nl",
-                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-die-misstanden-aankaartte-op-ic-afdeling-nu-toch-niet-ontslaan~b2df39b5/",
-                    "publishedDate": "03/12/2026 21:48"
-                },
-                {
-                    "title": "Erasmus MC wil klokkenluider nu toch niet ontslaan - de Volkskrant",
-                    "source": "volkskrant.nl",
-                    "link": "https://www.volkskrant.nl/binnenland/erasmus-mc-wil-klokkenluider-nu-toch-niet-ontslaan~b2df39b5/",
-                    "publishedDate": "03/12/2026 20:47"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Fusietraject ziekenhuizen Ronse en Oudenaarde gestrand - Krantenkoppen",
@@ -1538,7 +1535,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "2026-H1G5 Financi\u00eble impactanalyse EU-regelgeving",
@@ -1557,30 +1554,20 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/eb884bae-fba3-482a-b53c-7d1308ece794",
                     "publishedDate": "03/12/2026 15:21"
+                },
+                {
+                    "title": "Toestemming EC verlenging pilot ePIL",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
+                    "publishedDate": "03/12/2026 15:21"
+                },
+                {
+                    "title": "Overzicht implementatietermijnen en bijbehorende maatregelen ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
+                    "publishedDate": "03/12/2026 15:21"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Toestemming EC verlenging pilot ePIL",
-            "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
-            "publishedDate": "03/12/2026 15:21",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overzicht implementatietermijnen en bijbehorende maatregelen ",
-            "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
-            "publishedDate": "03/12/2026 15:21",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1657,24 +1644,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Fietser geschept door auto aan Letitia Vriesdelaan; gewond afgevoerd - Waterkant",
-            "link": "https://www.waterkant.net/suriname/2026/12/03/fietser-geschept-door-auto-aan-letitia-vriesdelaan-gewond-afgevoerd/",
-            "publishedDate": "03/12/2026 14:08",
-            "source": "drimble.nl, waterkant.net",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Fietser geschept door auto aan Letitia Vriesdelaan; gewond afgevoerd | Suriname - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/dossiers/multicultureel/suriname/108788871/fietser-geschept-door-auto-aan-letitia-vriesdelaan-gewond-afgevoerd.html",
-                    "publishedDate": "03/12/2026 13:06"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Jorginho positief op dopingtest, verweer met vergissing medicijnen | Sport - Head Topics",
             "link": "https://nl.headtopics.com/news/jorginho-positief-op-dopingtest-verweer-met-vergissing-90416469",
             "publishedDate": "03/12/2026 14:06",
@@ -1719,6 +1688,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Fietser geschept door auto aan Letitia Vriesdelaan; gewond afgevoerd | Suriname - Drimble",
+            "link": "https://drimble.nl/dossiers/multicultureel/suriname/108788871/fietser-geschept-door-auto-aan-letitia-vriesdelaan-gewond-afgevoerd.html",
+            "publishedDate": "03/12/2026 13:06",
+            "source": "drimble.nl",
+            "category": "Overig",
+            "feed_label": "Alert seh",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Mijlpaal voor Alkcare: ouderen slaan zelf symbolische eerste paal nieuw zorgcentrum",
             "link": "https://www.noordhollandsdagblad.nl/regio/alkmaar/mijlpaal-voor-alkcare-ouderen-slaan-zelf-symbolische-eerste-paal-nieuw-zorgcentrum/165431928.html",
             "publishedDate": "03/12/2026 13:06",
@@ -1741,17 +1721,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Veilig thuisblijven met pijn op de borst - DOQ.nl",
-            "link": "https://www.doq.nl/veilig-thuisblijven-met-pijn-op-de-borst/",
-            "publishedDate": "03/12/2026 12:33",
-            "source": "doq.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Diverse jeugdzorgregio's omarmen nieuwe aanpak pleegzorg - Binnenlands Bestuur",
             "link": "https://www.binnenlandsbestuur.nl/sociaal/diverse-jeugdzorgregios-omarmen-nieuwe-aanpak-pleegzorg",
             "publishedDate": "03/12/2026 12:11",
@@ -1769,17 +1738,6 @@
             "source": "bijzonderstrafrecht.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Nog steeds onduidelijkheid over gegevens postcovidpati\u00ebnten | medischcontact",
-            "link": "https://www.medischcontact.nl/arts-in-spe/nieuws/ais-artikel/nog-steeds-onduidelijkheid-over-gegevens-postcovidpatienten",
-            "publishedDate": "03/12/2026 11:17",
-            "source": "medischcontact.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1857,17 +1815,6 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overgang nog steeds vaak onbesproken op het werk",
-            "link": "https://www.rivm.nl/nieuws/overgang-nog-steeds-vaak-onbesproken-op-werk",
-            "publishedDate": "02/12/2026 11:11",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
