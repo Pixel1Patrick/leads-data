@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Waarom gaan MS-pati\u00ebnten op rituximab toch achteruit? \u201cWaarschijnlijk dragen meerdere ...",
+            "link": "https://scientias.nl/vuur-geblust-toch-schade-een-derde-van-de-ms-patienten-op-rituximab-gaat-binnen-tien-jaar-toch-achteruit/",
+            "publishedDate": "05/12/2026 19:05",
+            "source": "scientias.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "William verloor al zijn tanden door ziekte en ging daarmee viral: 'Alles in mijn mond is nu nep'",
             "link": "https://www.omroepwest.nl/zorg/5175508/william-verloor-al-zijn-tanden-door-ziekte-en-ging-daarmee-viral-alles-in-mijn-mond-is-nu-nep",
             "publishedDate": "05/12/2026 18:05",
@@ -122,18 +133,11 @@
             "title": "Koning Filip bezoekt door oorlog met Isra\u00ebl getroffen ziekenhuis in Zuid-Libanon",
             "link": "https://www.nieuwsblad.be/nieuws/koning-filip-bezoekt-door-oorlog-met-israel-getroffen-ziekenhuis-in-zuid-libanon/165594682.html",
             "publishedDate": "05/12/2026 17:25",
-            "source": "nieuwsblad.be, rtl.nl",
+            "source": "nieuwsblad.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Koning Filip bezoekt ziekenhuis in Zuid-Libanon - RTL Nieuws",
-                    "source": "rtl.nl",
-                    "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5668986/koning-filip-bezoekt-ziekenhuis-zuid-libanon",
-                    "publishedDate": "05/12/2026 15:46"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -359,6 +363,17 @@
                 }
             ],
             "belangrijkheid": 1
+        },
+        {
+            "title": "Koning Filip bezoekt ziekenhuis in Zuid-Libanon - RTL Nieuws",
+            "link": "https://www.rtl.nl/boulevard/entertainment/artikel/5668986/koning-filip-bezoekt-ziekenhuis-zuid-libanon",
+            "publishedDate": "05/12/2026 15:46",
+            "source": "rtl.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "VinkVink, UMC en ZieZo krijgen laagste klantcijfers op Zorgwijzer - Actueel365",
@@ -1214,10 +1229,10 @@
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
             "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
+            "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
@@ -1230,6 +1245,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
                     "publishedDate": "04/12/2026 14:52"
+                },
+                {
+                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+                    "source": "rijksoverheid.nl",
+                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -1297,30 +1318,23 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-            "publishedDate": "04/12/2026 13:30",
-            "source": "acm.nl, rijksoverheid.nl",
-            "category": "Overig",
-            "feed_label": "VWS Nieuws",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[ACM] ActiVite en Libertas Leiden willen fuseren (concentratiemelding)",
-                    "source": "acm.nl",
-                    "link": "https://www.acm.nl/nl/publicaties/activite-en-libertas-leiden-willen-fuseren-concentratiemelding",
-                    "publishedDate": "04/12/2026 10:59"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "ANW-diensten als herregistratie-eis afschaffen: waarom geldt deze verplichting vooral voor ...",
             "link": "https://huisartsvandaag.nl/anw-diensten-als-herregistratie-eis-afschaffen-waarom-geldt-deze-verplichting-vooral-voor-huisartsen-en-niet-voor-andere-specialisten/",
             "publishedDate": "04/12/2026 12:30",
             "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[ACM] ActiVite en Libertas Leiden willen fuseren (concentratiemelding)",
+            "link": "https://www.acm.nl/nl/publicaties/activite-en-libertas-leiden-willen-fuseren-concentratiemelding",
+            "publishedDate": "04/12/2026 10:59",
+            "source": "acm.nl",
+            "category": "Overig",
+            "feed_label": "ACM Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1351,11 +1365,18 @@
             "title": "[Eerstelijnszorg] Nabetaling maximumtarieven huisartsenzorg 2025 en 2026",
             "link": "https://www.zn.nl/actueel/nabetaling-maximumtarieven-huisartsenzorg-2025-en-2026/",
             "publishedDate": "03/12/2026 18:52",
-            "source": "zn.nl",
+            "source": "lhv.nl, zn.nl",
             "category": "Overig",
             "feed_label": "ZN",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
+                    "source": "lhv.nl",
+                    "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
+                    "publishedDate": "03/12/2026 05:16"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1398,17 +1419,6 @@
             "source": "zorginstituutnederland.nl",
             "category": "Overig",
             "feed_label": "Zorginstituut NL Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Akkoord over nabetalingen huisartsentarieven 2025 en 2026: herstel nog niet compleet",
-            "link": "https://www.lhv.nl/nieuws/akkoord-over-nabetalingen-huisartsentarieven-2025-en-2026-herstel-nog-niet-compleet/",
-            "publishedDate": "03/12/2026 05:16",
-            "source": "lhv.nl",
-            "category": "Overig",
-            "feed_label": "LHV Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
