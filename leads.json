@@ -44,11 +44,18 @@
             "title": "Persoon naar ziekenhuis vervoerd na steekincident, Nieuwe Markt in Groningen",
             "link": "https://www.hardnieuws.nl/groningen/groningen/persoon-naar-ziekenhuis-vervoerd-na-steekincident-nieuwe-markt-groningen-76406.html",
             "publishedDate": "05/12/2026 19:02",
-            "source": "hardnieuws.nl",
+            "source": "hardnieuws.nl, politie.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Getuigen en informatie gezocht: steekincident en mishandeling aan Nieuwe Markt in Groningen",
+                    "source": "politie.nl",
+                    "link": "https://www.politie.nl/nieuws/2026/december/5/01-getuigen-en-informatie-gezocht-steekincident-en-mishandeling-aan-nieuwe-markt-in-groningen.html",
+                    "publishedDate": "05/12/2026 17:47"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -101,17 +108,6 @@
             "publishedDate": "05/12/2026 17:51",
             "source": "limburger.nl",
             "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Getuigen en informatie gezocht: steekincident en mishandeling aan Nieuwe Markt in Groningen",
-            "link": "https://www.politie.nl/nieuws/2026/december/5/01-getuigen-en-informatie-gezocht-steekincident-en-mishandeling-aan-nieuwe-markt-in-groningen.html",
-            "publishedDate": "05/12/2026 17:47",
-            "source": "politie.nl",
-            "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
@@ -330,6 +326,17 @@
             "source": "gooieneemlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Winkeliers organiseren kerstbazaar in Apeldoorn-Zuid - Samen1",
+            "link": "https://samen1.nl/regio/88641/winkeliers-organiseren-kerstbazaar-in-apeldoorn-zuid/",
+            "publishedDate": "05/12/2026 16:03",
+            "source": "samen1.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -759,17 +766,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Hoe Renske Leijten probeerde om 'gender-kritische' fascisten een podium te geven",
-            "link": "https://www.doorbraak.eu/hoe-renske-leijten-probeerde-om-gender-kritische-fascisten-een-podium-te-geven/",
-            "publishedDate": "05/12/2026 07:11",
-            "source": "doorbraak.eu",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "'Soms zijn twintig mensen tegelijk aan het bellen voor \u00e9\u00e9n kind': twee jeugdpsychiaters over ...",
             "link": "https://www.demorgen.be/nieuws/soms-zijn-twintig-mensen-tegelijk-aan-het-bellen-voor-een-kind-twee-jeugdpsychiaters-over-de-crisis-in-hun-sector~b721eba6/",
             "publishedDate": "05/12/2026 03:31",
@@ -1097,26 +1093,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad40c28c-7b77-4ad3-b2f3-9e583b0d85d5",
                     "publishedDate": "04/12/2026 15:47"
+                },
+                {
+                    "title": "Samen werken aan de opschaling van digitale zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
+                    "publishedDate": "04/12/2026 15:47"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Samen werken aan de opschaling van digitale zorg",
-            "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
-            "publishedDate": "04/12/2026 15:47",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1174,17 +1165,22 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+            "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+            "publishedDate": "04/12/2026 14:52",
             "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-                    "publishedDate": "04/12/2026 14:52"
-                },
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
