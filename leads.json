@@ -1,12 +1,34 @@
 {
     "artikelen": [
         {
+            "title": "VIDEO. Koning Filip bezoekt zwaar getroffen ziekenhuis en gedenkteken voor Belgische ...",
+            "link": "https://www.nieuwsblad.be/video-zebra/video.-koning-filip-bezoekt-zwaar-getroffen-ziekenhuis-en-gedenkteken-voor-belgische-blauwhelmen-in-libanon/165607077.html",
+            "publishedDate": "06/12/2026 10:33",
+            "source": "nieuwsblad.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Pijn aan je borst? Deze nieuwe aanpak van de huisarts kan dodelijke hartinfarcten",
             "link": "https://www.menshealth.nl/nieuws/pijn-aan-je-borst-deze-nieuwe-aanpak-van-de-huisarts-kan-dodelijke-hartinfarcten",
             "publishedDate": "06/12/2026 10:02",
             "source": "menshealth.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Drie slachtoffers naar ziekenhuis na Alkmaars fietsongeluk - Streekstad Centraal",
+            "link": "https://streekstadcentraal.nl/60241694-drie-slachtoffers-naar-ziekenhuis-na-alkmaars-fietsongeluk",
+            "publishedDate": "06/12/2026 09:35",
+            "source": "streekstadcentraal.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -165,39 +187,6 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Persoon uit water gehaald en naar ziekenhuis gebracht - Omroep West",
-            "link": "https://www.omroepwest.nl/112/5179973/persoon-uit-water-gehaald-en-naar-ziekenhuis-gebracht",
-            "publishedDate": "05/12/2026 22:37",
-            "source": "omroepwest.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Auto belandt op zijn kop, bestuurder gewond naar ziekenhuis - 112 Nederland",
-            "link": "https://112nederland.nl/2026/12/05/auto-belandt-op-zijn-kop-bestuurder-gewond-naar-ziekenhuis/",
-            "publishedDate": "05/12/2026 22:31",
-            "source": "112nederland.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Auto slaat over de kop op IJmuiderslag, bestuurder naar ziekenhuis - IJmond360",
-            "link": "https://ijmond360.nl/auto-slaat-over-de-kop-op-ijmuiderslag-bestuurder-naar-ziekenhuis/",
-            "publishedDate": "05/12/2026 22:27",
-            "source": "ijmond360.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -389,12 +378,25 @@
             "title": "Apotheek Houten: medewerkers (45 en 48) opgepakt om opiaten | De Telegraaf",
             "link": "https://www.telegraaf.nl/nieuws/apotheek-medewerkers-in-houten-aangehouden-na-verduistering-grote-hoeveelheden-medicijnen-aangetroffen/165594921.html",
             "publishedDate": "05/12/2026 17:35",
-            "source": "telegraaf.nl",
+            "source": "blikopnieuws.nl, drimble.nl, telegraaf.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Apothekers opgepakt voor verduistering van grote hoeveelheden morfine en zware medicijnen",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/dossiers/overige/108811342/apothekers-opgepakt-voor-verduistering-van-grote-hoeveelheden-morfine-en-zware-medicijnen.html",
+                    "publishedDate": "05/12/2026 13:50"
+                },
+                {
+                    "title": "Aanhoudingen medewerker apotheek na diefstal en verduistering van opiaten en medicatie",
+                    "source": "blikopnieuws.nl",
+                    "link": "https://www.blikopnieuws.nl/nieuws/311762/aanhoudingen-medewerker-apotheek-na-diefstal-en-verduistering-van-opiaten-en",
+                    "publishedDate": "05/12/2026 13:49"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Auto volledig uitgebrand - 1Zwolle",
@@ -574,18 +576,11 @@
             "title": "Luigi Mangione, die in VS baas zorgverzekeraar doodschoot: 'Ik ben geen held'",
             "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5668976/luigi-mangione-geen-held-ceo-brian-thompson",
             "publishedDate": "05/12/2026 15:26",
-            "source": "nl.marketscreener.com, rtl.nl",
+            "source": "rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Luigi Mangione pleit voor gevangenisstraf van maximaal 25 jaar voor de moord op CEO van ...",
-                    "source": "nl.marketscreener.com",
-                    "link": "https://nl.marketscreener.com/beursnieuws/luigi-mangione-pleit-voor-gevangenisstraf-van-maximaal-25-jaar-voor-de-moord-op-ceo-van-zorgverzeker-ce7851d2de80f327",
-                    "publishedDate": "05/12/2026 11:53"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -595,28 +590,6 @@
             "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Apothekers opgepakt voor verduistering van grote hoeveelheden morfine en zware medicijnen",
-            "link": "https://drimble.nl/dossiers/overige/108811342/apothekers-opgepakt-voor-verduistering-van-grote-hoeveelheden-morfine-en-zware-medicijnen.html",
-            "publishedDate": "05/12/2026 13:50",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Aanhoudingen medewerker apotheek na diefstal en verduistering van opiaten en medicatie",
-            "link": "https://www.blikopnieuws.nl/nieuws/311762/aanhoudingen-medewerker-apotheek-na-diefstal-en-verduistering-van-opiaten-en",
-            "publishedDate": "05/12/2026 13:49",
-            "source": "blikopnieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -663,6 +636,17 @@
             "source": "kw.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Luigi Mangione pleit voor gevangenisstraf van maximaal 25 jaar voor de moord op CEO van ...",
+            "link": "https://nl.marketscreener.com/beursnieuws/luigi-mangione-pleit-voor-gevangenisstraf-van-maximaal-25-jaar-voor-de-moord-op-ceo-van-zorgverzeker-ce7851d2de80f327",
+            "publishedDate": "05/12/2026 11:53",
+            "source": "nl.marketscreener.com",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
