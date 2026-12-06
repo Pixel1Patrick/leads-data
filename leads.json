@@ -118,17 +118,22 @@
             "title": "Auto belandt op zijn kop, bestuurder gewond naar ziekenhuis - 112 Nederland",
             "link": "https://112nederland.nl/2026/12/05/auto-belandt-op-zijn-kop-bestuurder-gewond-naar-ziekenhuis/",
             "publishedDate": "05/12/2026 22:31",
-            "source": "112nederland.nl, ad.nl, ijmond360.nl",
+            "source": "112nederland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Auto slaat over de kop op IJmuiderslag, bestuurder naar ziekenhuis - IJmond360",
+            "link": "https://ijmond360.nl/auto-slaat-over-de-kop-op-ijmuiderslag-bestuurder-naar-ziekenhuis/",
+            "publishedDate": "05/12/2026 22:27",
+            "source": "ad.nl, ijmond360.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Auto slaat over de kop op IJmuiderslag, bestuurder naar ziekenhuis - IJmond360",
-                    "source": "ijmond360.nl",
-                    "link": "https://ijmond360.nl/auto-slaat-over-de-kop-op-ijmuiderslag-bestuurder-naar-ziekenhuis/",
-                    "publishedDate": "05/12/2026 22:27"
-                },
                 {
                     "title": "Auto slaat over de kop op IJmuiderslag in IJmuiden, bestuurder naar ziekenhuis - AD",
                     "source": "ad.nl",
@@ -240,6 +245,17 @@
             "source": "scientias.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Santander GO North American Equity Opportunities SEH | Fonds | EUR - Morningstar",
+            "link": "https://global.morningstar.com/nl/beleggingen/fondsen/0P0001X1RC/quote",
+            "publishedDate": "05/12/2026 18:22",
+            "source": "global.morningstar.com",
+            "category": "Overig",
+            "feed_label": "Alert seh",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -936,19 +952,14 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
-            "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-            "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl, rijksoverheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
             "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+                    "publishedDate": "04/12/2026 14:52"
+                },
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
@@ -960,12 +971,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
                     "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -1028,6 +1033,17 @@
             "source": "igj.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+            "publishedDate": "04/12/2026 13:30",
+            "source": "rijksoverheid.nl",
+            "category": "Overig",
+            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
