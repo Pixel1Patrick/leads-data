@@ -12,6 +12,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Samen aan zet voor een sociaal en veilig werkklimaat - NVZ",
+            "link": "https://nvz-ziekenhuizen.nl/sociaal-en-veilig-werkklimaat",
+            "publishedDate": "06/12/2026 06:30",
+            "source": "nvz-ziekenhuizen.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Gemeente Hengelo niet blij met sluiting huisartsenspoedpost: 'Staat op gespannen voet met ...",
             "link": "https://www.1twente.nl/artikel/6459019/gemeente-hengelo-niet-blij-met-sluiting-huisartsenspoedpost-staat-op-gespannen-voet-met-groeiambities-en-wens-bereikbare-voorzieningen",
             "publishedDate": "06/12/2026 06:11",
@@ -251,6 +262,17 @@
             "link": "https://vza.be/ziekenhuisapotheker-industrieel-apotheker-iris-ziekenhuizen-zuid-sites-etterbeek-elsene-moliere",
             "publishedDate": "05/12/2026 19:52",
             "source": "vza.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Cincinnati Children's Hospital | Ziekenhuizen en transplantatiecentra - BO Community",
+            "link": "https://bocommunity.org/nl/ziekenhuizen/etats-unis/cincinnati-children-s-hospital",
+            "publishedDate": "05/12/2026 19:48",
+            "source": "bocommunity.org",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
@@ -554,22 +576,18 @@
             "title": "Luigi Mangione, die in VS baas zorgverzekeraar doodschoot: 'Ik ben geen held'",
             "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5668976/luigi-mangione-geen-held-ceo-brian-thompson",
             "publishedDate": "05/12/2026 15:26",
-            "source": "rtl.nl",
+            "source": "nl.marketscreener.com, rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "'Onbetaald werk van onschatbare waarde: vrijwilligers zijn geen vangnet voor besparingen'",
-            "link": "https://www.knack.be/nieuws/belgie/maatschappij/onbetaald-werk-van-onschatbare-waarde-vrijwilligers-zijn-geen-vangnet-voor-besparingen/",
-            "publishedDate": "05/12/2026 15:07",
-            "source": "knack.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Luigi Mangione pleit voor gevangenisstraf van maximaal 25 jaar voor de moord op CEO van ...",
+                    "source": "nl.marketscreener.com",
+                    "link": "https://nl.marketscreener.com/beursnieuws/luigi-mangione-pleit-voor-gevangenisstraf-van-maximaal-25-jaar-voor-de-moord-op-ceo-van-zorgverzeker-ce7851d2de80f327",
+                    "publishedDate": "05/12/2026 11:53"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -579,17 +597,6 @@
             "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Britse overheidsinstellingen mogen geen losgeld meer betalen bij ransomware - NU",
-            "link": "https://www.nu.nl/tweakers/6418879/britse-overheidsinstellingen-mogen-geen-losgeld-meer-betalen-bij-ransomware.html",
-            "publishedDate": "05/12/2026 14:26",
-            "source": "nu.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -636,17 +643,6 @@
             "source": "kw.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Luigi Mangione pleit voor gevangenisstraf van maximaal 25 jaar voor de moord op CEO van ...",
-            "link": "https://nl.marketscreener.com/beursnieuws/luigi-mangione-pleit-voor-gevangenisstraf-van-maximaal-25-jaar-voor-de-moord-op-ceo-van-zorgverzeker-ce7851d2de80f327",
-            "publishedDate": "05/12/2026 11:53",
-            "source": "nl.marketscreener.com",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -858,26 +854,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Beantwoording Kamervragen 2e suppletoire begroting VWS 2026",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a0b339e-cc63-4867-bdf0-6e3838b1b46c",
                     "publishedDate": "04/12/2026 15:58"
+                },
+                {
+                    "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
+                    "publishedDate": "04/12/2026 15:58"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
-            "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
-            "publishedDate": "04/12/2026 15:58",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
