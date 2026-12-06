@@ -29,7 +29,7 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -147,21 +147,25 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Faillissement SEHOS: overheid houdt rekening met verlies van bijna 23 miljoen",
+            "link": "https://www.curacao.nu/nieuws/overheid/99417/faillissement-sehos-overheid-houdt-rekening-met-verlies-van-bijna-23-miljoen",
+            "publishedDate": "06/12/2026 12:04",
+            "source": "curacao.nu",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Grote garagebrand bij woning in Ulestraten, een persoon naar het ziekenhuis | De Limburger",
             "link": "https://www.limburger.nl/regio/meerssen/ulestraten/grote-garagebrand-bij-woning-in-ulestraten-een-persoon-naar-het-ziekenhuis/165609696.html",
             "publishedDate": "06/12/2026 11:44",
-            "source": "l1nieuws.nl, limburger.nl",
+            "source": "limburger.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Brand in garage Ulestraten: persoon naar ziekenhuis - L1 Nieuws",
-                    "source": "l1nieuws.nl",
-                    "link": "https://www.l1nieuws.nl/nieuws/3283086/brand-in-garage-ulestraten-persoon-naar-ziekenhuis",
-                    "publishedDate": "06/12/2026 04:35"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -292,7 +296,7 @@
             "source": "1twente.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -831,21 +835,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Beantwoording Kamervragen 2e suppletoire begroting VWS 2026",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/0a0b339e-cc63-4867-bdf0-6e3838b1b46c",
                     "publishedDate": "04/12/2026 15:58"
-                },
-                {
-                    "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
-                    "publishedDate": "04/12/2026 15:58"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief over Feitelijke vragen inzake inbreng over de Wijziging van de begrotingsstaten van het ministerie van VWS voor het jaar 2026 - wijziging samenhangende met de Najaarsnota",
+            "link": "https://open.overheid.nl/details/63c0cb73-f67b-44ee-b3ec-fb7a695401af",
+            "publishedDate": "04/12/2026 15:58",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -899,28 +908,21 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl, rijksoverheid.nl",
+            "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-                    "publishedDate": "04/12/2026 13:30"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
             "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
+            "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
@@ -933,6 +935,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
                     "publishedDate": "04/12/2026 14:52"
+                },
+                {
+                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+                    "source": "rijksoverheid.nl",
+                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
