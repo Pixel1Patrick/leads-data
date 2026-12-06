@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Staatsuitgaven lekken Rp400 biljoen, Prabowo richt Agentschap voor Inkoop op",
+            "link": "https://www.idnfinancials.com/nl/news/72797/staatsuitgaven-lekken-rp400-biljoen-prabowo-richt-agentschap-voor-inkoop-op",
+            "publishedDate": "07/12/2026 00:22",
+            "source": "idnfinancials.com",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zorgverzekeraar wil niet opdraaien voor verliezen van ggz-aanbieder in Leeuwarden",
             "link": "https://huisartsvandaag.nl/zorgverzekeraar-wil-niet-opdraaien-voor-verliezen-van-ggz-aanbieder-in-leeuwarden/",
             "publishedDate": "07/12/2026 00:17",
@@ -83,9 +94,16 @@
             "source": "hartvannederland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
+                    "source": "hartvannederland.nl",
+                    "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
+                    "publishedDate": "06/12/2026 22:29"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Oekra\u00efne | EU-chef Kallas over Kushner: 'Hij neemt Russisch verhaal over' - NU.nl",
@@ -97,17 +115,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
-            "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
-            "publishedDate": "06/12/2026 22:29",
-            "source": "hartvannederland.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "DFC onderuit, RCD stormt weg en SVW-Tricht gaat helemaal mis - De Gelderlander",
@@ -132,21 +139,32 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Komt er \u00e9cht poep in je neus als het stinkt op het toilet? | Nieuws - De Gelderlander",
+            "link": "https://www.gelderlander.nl/wetenschap/komt-er-echt-poep-in-je-neus-als-het-stinkt-op-het-toilet~ae19a080/",
+            "publishedDate": "06/12/2026 21:02",
+            "source": "destentor.nl, gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Komt er \u00e9cht poep in je neus als het stinkt op het toilet? | Nieuws | De Stentor.nl",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/wetenschap/komt-er-echt-poep-in-je-neus-als-het-stinkt-op-het-toilet~ae19a080/",
+                    "publishedDate": "06/12/2026 17:13"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Behoud de huisarts voor 4.000 Andijkers en regel nu huisvesting - Petities.nl",
             "link": "https://petities.nl/petities/behoud-de-huisarts-voor-4-000-andijkers-en-regel-nu-huisvesting",
             "publishedDate": "06/12/2026 20:34",
-            "source": "noordhollandsdagblad.nl, petities.nl",
+            "source": "petities.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
-                    "publishedDate": "06/12/2026 15:59"
-                }
-            ],
+            "duplicate_count": 3,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -306,17 +324,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Komt er \u00e9cht poep in je neus als het stinkt op het toilet? | Nieuws | De Stentor.nl",
-            "link": "https://www.destentor.nl/wetenschap/komt-er-echt-poep-in-je-neus-als-het-stinkt-op-het-toilet~ae19a080/",
-            "publishedDate": "06/12/2026 17:13",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Oud-president Jair Bolsonaro ontslagen uit ziekenhuis - ZeelandNet",
             "link": "https://www.zeelandnet.nl/nieuws/oud-president-jair-bolsonaro-ontslagen-uit-ziekenhuis",
             "publishedDate": "06/12/2026 17:13",
@@ -451,6 +458,17 @@
             "source": "bndestem.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
+            "publishedDate": "06/12/2026 15:59",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -716,28 +734,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Met de boerenkoolstamppot van dit merk maak je Sinterklaas zielsgelukkig - De Gelderlander",
-            "link": "https://www.gelderlander.nl/gezond/met-de-boerenkoolstamppot-van-dit-merk-maak-je-sinterklaas-zielsgelukkig-niets-meer-aan-toe-te-voegen~a6ca0374/",
-            "publishedDate": "06/12/2026 05:47",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Gastro-ent\u00e9rologue chez H\u00f4pitaux Iris Sud - Iris Ziekenhuizen Zuid \u2013 Etterbeek - Jooble",
-            "link": "https://be.jooble.org/jdp/-457956755835787779",
-            "publishedDate": "06/12/2026 05:32",
-            "source": "be.jooble.org",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Ambulance met normale urgentie naar Charlotte Jacobslaan, Den Haag op 5 december 2026 | 112",
             "link": "https://drimble.nl/112/den-haag/17920471/ambulance-met-normale-urgentie-naar-charlotte-jacobslaan-den-haag.html",
             "publishedDate": "06/12/2026 04:57",
@@ -956,19 +952,14 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
-            "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-            "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+                    "publishedDate": "04/12/2026 14:52"
+                },
                 {
                     "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
