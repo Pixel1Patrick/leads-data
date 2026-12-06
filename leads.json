@@ -1,6 +1,35 @@
 {
     "artikelen": [
         {
+            "title": "Behoud de huisarts voor 4.000 Andijkers en regel nu huisvesting - Petities.nl",
+            "link": "https://petities.nl/petities/behoud-de-huisarts-voor-4-000-andijkers-en-regel-nu-huisvesting",
+            "publishedDate": "06/12/2026 20:34",
+            "source": "petities.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "FC Dalfsen puntloos retour uit Heerde - De Dalfser Marskramer",
+            "link": "https://www.dedalfsermarskramer.nl/sport/20444/fc-dalfsen-puntloos-retour-uit-heerde",
+            "publishedDate": "06/12/2026 20:12",
+            "source": "dalfsennet.nl, dedalfsermarskramer.nl",
+            "category": "Overig",
+            "feed_label": "Alert seh",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "FC Dalfsen puntloos retour uit Heerde - DalfsenNet",
+                    "source": "dalfsennet.nl",
+                    "link": "https://www.dalfsennet.nl/nieuws/558023/fc-dalfsen-puntloos-retour-uit-heerde.html",
+                    "publishedDate": "06/12/2026 17:10"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Dode baby door vader binnengebracht op SEH AZP \u2013 Mogelijk sprake van misdrijf",
             "link": "https://www.dbsuriname.com/2026/12/06/dode-baby-door-vader-binnengebracht-op-seh-azp-mogelijk-sprake-van-misdrijf/",
             "publishedDate": "06/12/2026 19:28",
@@ -74,11 +103,18 @@
             "title": "Ouders van door tijger gedode William richten stichting op - RTL Nieuws",
             "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669107/tijger-william-chapman-stichting",
             "publishedDate": "06/12/2026 18:01",
-            "source": "rtl.nl",
+            "source": "actueel365.nl, rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Ouders William Chapman richten stichting op voor betere geestelijke gezondheidszorg",
+                    "source": "actueel365.nl",
+                    "link": "https://actueel365.nl/william-chapman-stichting-mentale-zorg-3",
+                    "publishedDate": "06/12/2026 16:48"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -132,17 +168,6 @@
             "source": "zeelandnet.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "FC Dalfsen puntloos retour uit Heerde - DalfsenNet",
-            "link": "https://www.dalfsennet.nl/nieuws/558023/fc-dalfsen-puntloos-retour-uit-heerde.html",
-            "publishedDate": "06/12/2026 17:10",
-            "source": "dalfsennet.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -210,17 +235,6 @@
             "category": "Overig",
             "feed_label": "Alert zorgaanbieder",
             "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ouders William Chapman richten stichting op voor betere geestelijke gezondheidszorg",
-            "link": "https://actueel365.nl/william-chapman-stichting-mentale-zorg-3",
-            "publishedDate": "06/12/2026 16:48",
-            "source": "actueel365.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -715,17 +729,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "'AI is in handen van echte bad guys, die er alles aan doen om onze democratie te ontwrichten'",
-            "link": "https://www.gelderlander.nl/mezza/ai-is-in-handen-van-echte-bad-guys-die-er-alles-aan-doen-om-onze-democratie-te-ontwrichten~a492e307/",
-            "publishedDate": "05/12/2026 17:02",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Rekenkamer verwacht in januari uitkomsten onderzoek naar zorgfraude - 1Almere",
             "link": "https://1almere.nl/nieuws/artikel/rekenkamer-verwacht-in-januari-uitkomsten-onderzoek-naar-zorgfraude",
             "publishedDate": "05/12/2026 17:01",
@@ -919,10 +922,10 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl",
+            "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
@@ -941,6 +944,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
                     "publishedDate": "04/12/2026 14:52"
+                },
+                {
+                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+                    "source": "rijksoverheid.nl",
+                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -985,15 +994,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Beantwoording Kamervragen van het lid Westerveld (PRO) over de achterblijvende emancipatie van mensen met een beperking",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/db6623e8-f67d-47e7-a90e-61fcf20849f9",
-                    "publishedDate": "04/12/2026 14:42"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Beantwoording Kamervragen van het lid Westerveld (PRO) over de achterblijvende emancipatie van mensen met een beperking",
+            "link": "https://open.overheid.nl/details/db6623e8-f67d-47e7-a90e-61fcf20849f9",
+            "publishedDate": "04/12/2026 14:42",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1003,17 +1016,6 @@
             "source": "igj.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-            "publishedDate": "04/12/2026 13:30",
-            "source": "rijksoverheid.nl",
-            "category": "Overig",
-            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
