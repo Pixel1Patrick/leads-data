@@ -1,13 +1,24 @@
 {
     "artikelen": [
         {
+            "title": "Gemeente Groningen heeft 7,5 huisartsen per 10.000 inwoners",
+            "link": "https://groningen.nieuws.nl/nieuws/gemeente-groningen-heeft-75-huisartsen-per-10000-inwoners",
+            "publishedDate": "06/12/2026 09:14",
+            "source": "groningen.nieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Gemeente Hengelo niet blij met sluiting huisartsenspoedpost: 'Staat op gespannen voet met ...",
             "link": "https://www.1twente.nl/artikel/6459019/gemeente-hengelo-niet-blij-met-sluiting-huisartsenspoedpost-staat-op-gespannen-voet-met-groeiambities-en-wens-bereikbare-voorzieningen",
             "publishedDate": "06/12/2026 06:11",
             "source": "1twente.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -55,11 +66,17 @@
             "title": "Braziliaanse president Lula laat huidkanker op arm weghalen, Bolsonaro uit ziekenhuis ontslagen",
             "link": "https://www.demorgen.be/snelnieuws/braziliaanse-president-lula-laat-huidkanker-op-arm-weghalen-bolsonaro-uit-ziekenhuis-ontslagen~b29f1589/",
             "publishedDate": "06/12/2026 04:24",
-            "source": "demorgen.be, leidschdagblad.nl, nieuws.nl",
+            "source": "demorgen.be, leidschdagblad.nl, nieuws.nl, nos.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2642500-braziliaanse-oud-president-bolsonaro-ontslagen-uit-ziekenhuis-terug-in-huisarrest",
+                    "publishedDate": "06/12/2026 03:54"
+                },
                 {
                     "title": "Oud-president Jair Bolsonaro ontslagen uit ziekenhuis | Leidsch Dagblad",
                     "source": "leidschdagblad.nl",
@@ -73,17 +90,6 @@
                     "publishedDate": "06/12/2026 01:33"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Braziliaanse oud-president Bolsonaro ontslagen uit ziekenhuis, terug in huisarrest - NOS",
-            "link": "https://nos.nl/artikel/2642500-braziliaanse-oud-president-bolsonaro-ontslagen-uit-ziekenhuis-terug-in-huisarrest",
-            "publishedDate": "06/12/2026 03:54",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -193,6 +199,17 @@
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Beeldende therapie binnen Zuyderland GGz: Hoe creativiteit kan helpen bij herstel",
+            "link": "https://zuyderland.nl/nieuws/beeldende-therapie-binnen-zuyderland-ggz-hoe-creativiteit-kan-helpen-bij-herstel/",
+            "publishedDate": "05/12/2026 21:02",
+            "source": "zuyderland.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -727,17 +744,6 @@
             "link": "https://www.ggznieuws.nl/kr8-als-kans-voor-meer-herstelgerichte-structuur-in-de-forensische-ambulante-zorg/",
             "publishedDate": "05/12/2026 10:16",
             "source": "ggznieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Beeldende therapie binnen Zuyderland GGz: Hoe creativiteit kan helpen bij herstel",
-            "link": "https://zuyderland.nl/nieuws/beeldende-therapie-binnen-zuyderland-ggz-hoe-creativiteit-kan-helpen-bij-herstel/",
-            "publishedDate": "05/12/2026 09:02",
-            "source": "zuyderland.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
