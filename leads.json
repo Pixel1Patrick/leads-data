@@ -70,7 +70,7 @@
             "source": "cedarnews.net, gva.be, nieuwsblad.be, pzc.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Brand in woonzorgcentrum in Berchem: zeven personen naar ziekenhuis, drie met ernstige ... - PZC",
@@ -89,6 +89,12 @@
                     "source": "nieuwsblad.be",
                     "link": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/zeven-mensen-naar-ziekenhuis-na-kamerbrand-in-woonzorgcentrum-sint-anna-personeel-redt-bewoner/165636838.html",
                     "publishedDate": "06/12/2026 21:59"
+                },
+                {
+                    "title": "Zes mensen naar ziekenhuis na kamerbrand in woonzorgcentrum Sint Anna, personeel redt ...",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/antwerpen/regio-antwerpen/antwerpen/zes-mensen-naar-ziekenhuis-na-kamerbrand-in-woonzorgcentrum-sint-anna-personeel-redt-bewoner/165636838.html",
+                    "publishedDate": "06/12/2026 21:45"
                 }
             ],
             "belangrijkheid": 0
@@ -149,6 +155,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Huisdierentuin ETZ brengt pati\u00ebnten en hun huisdieren weer samen - Waalwijk.nieuws.nl",
+            "link": "https://waalwijk.nieuws.nl/nieuws/huisdierentuin-etz-brengt-patienten-en-hun-huisdieren-weer-samen",
+            "publishedDate": "06/12/2026 21:53",
+            "source": "waalwijk.nieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Dik 5 miljoen euro voor MFC Kruiningen: plek voor dorpshuis, dokter en consultatiebureau",
             "link": "https://www.pzc.nl/reimerswaal/dik-5-miljoen-euro-voor-mfc-kruiningen-plek-voor-dorpshuis-dokter-en-consultatiebureau~a3ca1ec2/",
             "publishedDate": "06/12/2026 21:45",
@@ -192,11 +209,18 @@
             "title": "Behoud de huisarts voor 4.000 Andijkers en regel nu huisvesting - Petities.nl",
             "link": "https://petities.nl/petities/behoud-de-huisarts-voor-4-000-andijkers-en-regel-nu-huisvesting",
             "publishedDate": "06/12/2026 20:34",
-            "source": "petities.nl",
+            "source": "noordhollandsdagblad.nl, petities.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
+                    "source": "noordhollandsdagblad.nl",
+                    "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
+                    "publishedDate": "06/12/2026 15:59"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -411,17 +435,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Groene Hart Ziekenhuis in Gouda in teken van 'Winter vol Warmte' - Gouds Dagblad",
-            "link": "https://goudsdagblad.nl/Lokaal/groene-hart-ziekenhuis-in-gouda-in-teken-van-winter-vol-warmte",
-            "publishedDate": "06/12/2026 17:01",
-            "source": "goudsdagblad.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nadiya bood aan acht jonge vluchtelingen onderdak. 'Ik heb een groot ... - Noordhollands Dagblad",
             "link": "https://www.noordhollandsdagblad.nl/regio/alkmaar/nadiya-bood-aan-acht-jonge-vluchtelingen-onderdak.-ik-heb-een-groot-hart-voor-de-kinderen-maar-ik-kan-ze-niet-allemaal-in-mijn-eentje-helpen/165494000.html",
             "publishedDate": "06/12/2026 17:00",
@@ -451,17 +464,6 @@
             "category": "Overig",
             "feed_label": "Alert zorgaanbieder",
             "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Bestuurder ongedeerd na klap tegen twee bomen: \u201cUit voorzorg naar ziekenhuis gebracht\u201d",
-            "link": "https://kw.be/nieuws/ongevallen/verkeersongeval/bestuurder-ongedeerd-na-klap-tegen-twee-bomen-uit-voorzorg-naar-ziekenhuis-gebracht/",
-            "publishedDate": "06/12/2026 16:42",
-            "source": "kw.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -501,17 +503,6 @@
             "source": "bndestem.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgorganisatie",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
-            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
-            "publishedDate": "06/12/2026 15:59",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
