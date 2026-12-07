@@ -1,12 +1,34 @@
 {
     "artikelen": [
         {
+            "title": "Samen werken aan de zorg van morgen - Zuyderland",
+            "link": "https://zuyderland.nl/nieuws/samen-werken-aan-de-zorg-van-morgen/",
+            "publishedDate": "07/12/2026 13:15",
+            "source": "zuyderland.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Mantelzorgwaardering 2026 aanvragen: deadline 31 december - Welingelichte Kringen",
             "link": "https://www.welingelichtekringen.nl/economie/mantelzorgwaardering-aanvragen-31-december",
             "publishedDate": "07/12/2026 12:25",
             "source": "welingelichtekringen.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "OESO: langdurige zorg vraagt om meer samenhang en innovatie | ICT&amp;health",
+            "link": "https://www.icthealth.nl/nieuws/oeso-langdurige-zorg-vraagt-om-meer-samenhang-en-innovatie",
+            "publishedDate": "07/12/2026 12:16",
+            "source": "icthealth.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -751,11 +773,18 @@
             "title": "Ouders van door tijger gedode William richten stichting op - RTL Nieuws",
             "link": "https://www.rtl.nl/nieuws/buitenland/artikel/5669107/tijger-william-chapman-stichting",
             "publishedDate": "06/12/2026 18:01",
-            "source": "rtl.nl",
+            "source": "actueel365.nl, rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Ouders William Chapman richten stichting op voor betere geestelijke gezondheidszorg",
+                    "source": "actueel365.nl",
+                    "link": "https://actueel365.nl/william-chapman-stichting-mentale-zorg-3",
+                    "publishedDate": "06/12/2026 16:48"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -810,17 +839,6 @@
             "category": "Overig",
             "feed_label": "Alert zorgaanbieder",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ouders William Chapman richten stichting op voor betere geestelijke gezondheidszorg",
-            "link": "https://actueel365.nl/william-chapman-stichting-mentale-zorg-3",
-            "publishedDate": "06/12/2026 16:48",
-            "source": "actueel365.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1164,10 +1182,10 @@
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
             "publishedDate": "04/12/2026 14:52",
-            "source": "open.overheid.nl, rijksoverheid.nl",
+            "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
@@ -1180,12 +1198,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
                     "publishedDate": "04/12/2026 14:52"
-                },
-                {
-                    "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
-                    "publishedDate": "04/12/2026 13:30"
                 }
             ],
             "belangrijkheid": 0
@@ -1208,6 +1220,17 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinet op stoom met uitvoering Werkagenda VN-verdrag Handicap 2025-2030",
+            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/04/kabinet-op-stoom-met-uitvoering-werkagenda-vn-verdrag-handicap-2025-2030",
+            "publishedDate": "04/12/2026 13:30",
+            "source": "rijksoverheid.nl",
+            "category": "Overig",
+            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
