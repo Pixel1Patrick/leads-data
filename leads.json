@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[CNV] Zorgpremie omhoog, maar ook de zorgtoeslag stijgt",
+            "link": "https://www.cnv.nl/nieuws/zorgpremie-omhoog-maar-ook-de-zorgtoeslag-stijgt/",
+            "publishedDate": "07/12/2026 07:00",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Ouderenzorg en Amphia slaan de handen ineen om ziekenhuisbedden sneller vrij te krijgen - AD",
             "link": "https://www.ad.nl/breda/ouderenzorg-en-amphia-slaan-de-handen-ineen-om-ziekenhuisbedden-sneller-vrij-te-krijgen~abfd0d80/",
             "publishedDate": "07/12/2026 06:16",
@@ -250,16 +261,9 @@
             "source": "hartvannederland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
-                    "source": "hartvannederland.nl",
-                    "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
-                    "publishedDate": "06/12/2026 22:29"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Oekra\u00efne | EU-chef Kallas over Kushner: 'Hij neemt Russisch verhaal over' - NU.nl",
@@ -271,6 +275,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
+            "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
+            "publishedDate": "06/12/2026 22:29",
+            "source": "hartvannederland.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "DFC onderuit, RCD stormt weg en SVW-Tricht gaat helemaal mis - De Gelderlander",
@@ -338,18 +353,11 @@
             "title": "Behoud de huisarts voor 4.000 Andijkers en regel nu huisvesting - Petities.nl",
             "link": "https://petities.nl/petities/behoud-de-huisarts-voor-4-000-andijkers-en-regel-nu-huisvesting",
             "publishedDate": "06/12/2026 20:34",
-            "source": "noordhollandsdagblad.nl, petities.nl",
+            "source": "petities.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
-                    "publishedDate": "06/12/2026 15:59"
-                }
-            ],
+            "duplicate_count": 3,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -549,6 +557,17 @@
             "source": "bndestem.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
+            "publishedDate": "06/12/2026 15:59",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -867,7 +886,14 @@
             "category": "Vakbonden",
             "feed_label": "Alert Gehandicaptenzorg",
             "duplicate_count": 2,
-            "extra_bronnen": [],
+            "extra_bronnen": [
+                {
+                    "title": "[CNV] Teleurstellend voorstel VGN: partijen nog ver uit elkaar",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-gehandicaptenzorg/nieuws/teleurstellend-voorstel-vgn-partijen-nog-ver-uit-elkaar-2026-12-04/",
+                    "publishedDate": "04/12/2026 07:00"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1068,19 +1094,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Beantwoording Kamervragen van het lid Westerveld (PRO) over de achterblijvende emancipatie van mensen met een beperking",
-            "link": "https://open.overheid.nl/details/db6623e8-f67d-47e7-a90e-61fcf20849f9",
-            "publishedDate": "04/12/2026 14:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Beantwoording Kamervragen van het lid Westerveld (PRO) over de achterblijvende emancipatie van mensen met een beperking",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/db6623e8-f67d-47e7-a90e-61fcf20849f9",
+                    "publishedDate": "04/12/2026 14:42"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
