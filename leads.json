@@ -48,18 +48,11 @@
             "title": "Groepje dringt kleedkamer binnen en slaat Eindhovense voetballer het ziekenhuis in",
             "link": "https://www.ed.nl/amateurvoetbal/groepje-dringt-kleedkamer-binnen-en-slaat-eindhovense-voetballer-het-ziekenhuis-in-ze-waren-met-te-veel~a2132c46/",
             "publishedDate": "07/12/2026 18:16",
-            "source": "ed.nl, omroepbrabant.nl",
+            "source": "ed.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Voetballer na wedstrijd waarin hij rood krijgt het ziekenhuis in geslagen - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6037706/voetballer-na-wedstrijd-waarin-hij-rood-krijgt-het-ziekenhuis-in-geslagen",
-                    "publishedDate": "07/12/2026 17:53"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -88,10 +81,10 @@
             "title": "Dertig bedden per dag bezet door pati\u00ebnten die al weg hadden gemoeten",
             "link": "https://www.ad.nl/breda/dertig-bedden-per-dag-bezet-door-patienten-die-al-weg-hadden-gemoeten-zo-wil-amphia-dat-samen-met-ouderenzorg-aanpakken~abfd0d80/",
             "publishedDate": "07/12/2026 18:10",
-            "source": "ad.nl, bd.nl, bndestem.nl, drimble.nl, venvn.nl",
+            "source": "ad.nl, bd.nl, bndestem.nl, drimble.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 6,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Dertig bedden per dag bezet door pati\u00ebnten die al weg hadden gemoeten - BN DeStem",
@@ -110,12 +103,6 @@
                     "source": "bd.nl",
                     "link": "https://www.bd.nl/breda/ouderenzorg-en-amphia-slaan-de-handen-ineen-om-ziekenhuisbedden-sneller-vrij-te-krijgen~abfd0d80/",
                     "publishedDate": "07/12/2026 12:13"
-                },
-                {
-                    "title": "Ouderen blijven onnodig lang in ziekenhuis: 'Dit zie je in heel Nederland' | V&amp;VN",
-                    "source": "venvn.nl",
-                    "link": "https://www.venvn.nl/nieuws/ouderen-blijven-onnodig-lang-in-ziekenhuis-dit-zie-je-in-heel-nederland",
-                    "publishedDate": "07/12/2026 16:07"
                 }
             ],
             "belangrijkheid": 1
@@ -145,6 +132,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Groene Kanaries steunen kinderafdeling van Sint-Trudoziekenhuis - STVV",
+            "link": "https://stvv.com/nl/nieuws/artikel/groene-kanaries-steunen-kinderafdeling-van-sint-trudoziekenhuis",
+            "publishedDate": "07/12/2026 17:56",
+            "source": "stvv.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Hulporganisaties vrezen ziekte-uitbraken in overstroomde tentenkampen Gaza",
             "link": "https://www.bnr.nl/nieuws/internationaal/10616795/rioolwater-stroomt-tentenkampen-in-gaza-binnen-hulporganisaties-vrezen-ziekte-uitbraken",
             "publishedDate": "07/12/2026 17:54",
@@ -156,15 +154,50 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zes nieuwe obesitasmedicijnen en gepersonaliseerde kankervaccins op komst",
-            "link": "https://assistentensite.nl/zes-nieuwe-obesitasmedicijnen-en-gepersonaliseerde-kankervaccins-op-komst/",
-            "publishedDate": "07/12/2026 17:48",
-            "source": "assistentensite.nl",
+            "title": "De adviesparadox: Waarom zorgorganisaties veranderkracht inhuren, maar te weinig zelf opbouwen",
+            "link": "https://sociaalweb.nl/nieuws/de-adviesparadox-waarom-zorgorganisaties-veranderkracht-inhuren-maar-te-weinig-zelf-opbouwen/",
+            "publishedDate": "07/12/2026 17:54",
+            "source": "sociaalweb.nl",
             "category": "Overig",
-            "feed_label": "Alert medicijnen",
+            "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Voetballer na wedstrijd waarin hij rood krijgt het ziekenhuis in geslagen - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/6037706/voetballer-na-wedstrijd-waarin-hij-rood-krijgt-het-ziekenhuis-in-geslagen",
+            "publishedDate": "07/12/2026 17:53",
+            "source": "omroepbrabant.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zes nieuwe obesitasmedicijnen en gepersonaliseerde kankervaccins op komst",
+            "link": "https://assistentensite.nl/zes-nieuwe-obesitasmedicijnen-en-gepersonaliseerde-kankervaccins-op-komst/",
+            "publishedDate": "07/12/2026 17:48",
+            "source": "assistentensite.nl, zorginstituutnederland.nl, zorgkrant.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Meer obesitasmedicijnen en nieuwe groep kankervaccins op komst - Zorgkrant",
+                    "source": "zorgkrant.nl",
+                    "link": "https://www.zorgkrant.nl/anders/21753-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
+                    "publishedDate": "07/12/2026 11:09"
+                },
+                {
+                    "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
+                    "source": "zorginstituutnederland.nl",
+                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
+                    "publishedDate": "03/12/2026 12:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Kabinet en gemeenten maken nieuwe afspraken om sport, bewegen en cultuur te bevorderen | GGZ",
@@ -284,10 +317,10 @@
             "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts: 'Bij uw collega kon ik mijn broek ...",
             "link": "https://cedarnews.net/nederlands/1248642/meneer-gooyer-is-argwanend-zijn-nieuwe-huisarts/",
             "publishedDate": "07/12/2026 16:57",
-            "source": "ad.nl, cedarnews.net, destentor.nl, drimble.nl",
+            "source": "ad.nl, cedarnews.net, destentor.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts: 'Bij uw collega kon ik mijn broek ...",
@@ -300,18 +333,6 @@
                     "source": "destentor.nl",
                     "link": "https://www.destentor.nl/gezond/meneer-de-gooyer-is-argwanend-naar-zijn-nieuwe-huisarts-bij-uw-collega-kon-ik-mijn-broek-aanhouden~abf4b2ba/",
                     "publishedDate": "07/12/2026 16:17"
-                },
-                {
-                    "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/gelderland/nijmegen/108828481/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
-                    "publishedDate": "07/12/2026 15:03"
-                },
-                {
-                    "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/gelderland/nijmegen/108828297/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
-                    "publishedDate": "07/12/2026 08:23"
                 }
             ],
             "belangrijkheid": 0
@@ -615,6 +636,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Ouderen blijven onnodig lang in ziekenhuis: 'Dit zie je in heel Nederland' | V&amp;VN",
+            "link": "https://www.venvn.nl/nieuws/ouderen-blijven-onnodig-lang-in-ziekenhuis-dit-zie-je-in-heel-nederland",
+            "publishedDate": "07/12/2026 16:07",
+            "source": "venvn.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Nieuwe varianten van corona die zorgen dat het virus sneller rondgaat: dit is wat we erover weten",
             "link": "https://www.bd.nl/gezond/nieuwe-varianten-van-corona-die-zorgen-dat-het-virus-sneller-rondgaat-dit-is-wat-we-erover-weten~aecb48d4/",
             "publishedDate": "07/12/2026 16:05",
@@ -868,6 +900,24 @@
             "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
+            "link": "https://drimble.nl/regio/gelderland/nijmegen/108828481/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
+            "publishedDate": "07/12/2026 15:03",
+            "source": "drimble.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/gelderland/nijmegen/108828297/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
+                    "publishedDate": "07/12/2026 08:23"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1148,24 +1198,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Meer obesitasmedicijnen en nieuwe groep kankervaccins op komst - Zorgkrant",
-            "link": "https://www.zorgkrant.nl/anders/21753-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
-            "publishedDate": "07/12/2026 11:09",
-            "source": "zorginstituutnederland.nl, zorgkrant.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
-                    "source": "zorginstituutnederland.nl",
-                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
-                    "publishedDate": "03/12/2026 12:00"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Jeugdtrauma vergroot risico op su\u00efcidale gedachten en pogingen - - GGZ nieuws",
