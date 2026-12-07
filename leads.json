@@ -51,13 +51,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Prijsonderhandelingen Aquipta voor episodische migraine",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/19efce0f-f4a1-4fe8-899d-f45d503bacfb",
                     "publishedDate": "07/12/2026 11:57"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Kamervragen 2e suppletoire begroting VWS 2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/6eca4408-ce2b-4f48-945d-49f888fda165",
+                    "publishedDate": "04/12/2026 15:58"
+                },
+                {
+                    "title": "Beantwoording Kamervragen 2e suppletoire begroting VWS 2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/0a0b339e-cc63-4867-bdf0-6e3838b1b46c",
+                    "publishedDate": "04/12/2026 15:58"
                 }
             ],
             "belangrijkheid": 0
@@ -202,6 +214,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Prof. dr. Martine Chamuleau (Amsterdam UMC): 'Mensen de ruimte geven om hun werk zelf in ...",
+            "link": "https://www.mednet.nl/nieuws/prof-dr-martine-chamuleau-amsterdam-umc-mensen-de-ruimte-geven-om-hun-werk-zelf-in-te-vullen/",
+            "publishedDate": "07/12/2026 10:33",
+            "source": "mednet.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Forse stijging van hersenletsel bij jonge e-bikers op spoedeisende hulp",
             "link": "https://www.nationalezorggids.nl/ziekenhuizen/forse-stijging-van-hersenletsel-bij-jonge-e-bikers-op-spoedeisende-hulp/",
             "publishedDate": "07/12/2026 10:32",
@@ -242,6 +265,17 @@
             "category": "Overig",
             "feed_label": "Alert zorgaanbieder",
             "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Koerier voor labo's en ziekenhuizen in Belgi\u00eb | GMT - Global Medical Transport",
+            "link": "https://globalmedicaltransport.com/nl/koerier-labos-ziekenhuizen/",
+            "publishedDate": "07/12/2026 09:54",
+            "source": "globalmedicaltransport.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -377,18 +411,22 @@
             "title": "Personeel zorginstelling slaat en schopt bewoners maandenlang: 'Geef hem ... - De Gelderlander",
             "link": "https://www.gelderlander.nl/nijmegen/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is~a2dba122/",
             "publishedDate": "07/12/2026 08:23",
-            "source": "drimble.nl, gelderlander.nl",
+            "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/gelderland/nijmegen/108828297/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
-                    "publishedDate": "07/12/2026 08:23"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "`Geef hem een stomp, dan weet hij wie de baas is` | Nijmegen - Drimble",
+            "link": "https://drimble.nl/regio/gelderland/nijmegen/108828297/personeel-zorginstelling-slaat-en-schopt-bewoners-maandenlang-geef-hem-een-stomp-dan-weet-hij-wie-de-baas-is.html",
+            "publishedDate": "07/12/2026 08:23",
+            "source": "drimble.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -528,8 +566,8 @@
             "publishedDate": "07/12/2026 06:33",
             "source": "ioplus.nl",
             "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1089,24 +1127,6 @@
             "feed_label": "CNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Kamervragen 2e suppletoire begroting VWS 2026",
-            "link": "https://open.overheid.nl/details/6eca4408-ce2b-4f48-945d-49f888fda165",
-            "publishedDate": "04/12/2026 15:58",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Beantwoording Kamervragen 2e suppletoire begroting VWS 2026",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/0a0b339e-cc63-4867-bdf0-6e3838b1b46c",
-                    "publishedDate": "04/12/2026 15:58"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
