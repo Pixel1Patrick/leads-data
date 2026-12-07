@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "07.12: Vrijwilligersdag - Nijkerk Nieuws",
+            "link": "https://nijkerk.nieuws.nl/de-dag/0712-vrijwilligersdag",
+            "publishedDate": "07/12/2026 01:47",
+            "source": "nijkerk.nieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Hypnose is geen podiumtruc: dit kan het doen bij pijn, angst en verslaving - BN DeStem",
             "link": "https://www.bndestem.nl/gezond/hypnose-is-geen-podiumtruc-dit-kan-het-doen-bij-pijn-angst-en-verslaving~aa936bc9/",
             "publishedDate": "07/12/2026 01:42",
@@ -100,16 +111,9 @@
             "source": "hartvannederland.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
-                    "source": "hartvannederland.nl",
-                    "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
-                    "publishedDate": "06/12/2026 22:29"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Oekra\u00efne | EU-chef Kallas over Kushner: 'Hij neemt Russisch verhaal over' - NU.nl",
@@ -121,6 +125,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Lange wachtlijsten in de GGZ - Hart van Nederland",
+            "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/videos/lange-wachtlijsten-in-de-ggz",
+            "publishedDate": "06/12/2026 22:29",
+            "source": "hartvannederland.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "DFC onderuit, RCD stormt weg en SVW-Tricht gaat helemaal mis - De Gelderlander",
@@ -177,18 +192,11 @@
             "title": "Behoud de huisarts voor 4.000 Andijkers en regel nu huisvesting - Petities.nl",
             "link": "https://petities.nl/petities/behoud-de-huisarts-voor-4-000-andijkers-en-regel-nu-huisvesting",
             "publishedDate": "06/12/2026 20:34",
-            "source": "noordhollandsdagblad.nl, petities.nl",
+            "source": "petities.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
-                    "publishedDate": "06/12/2026 15:59"
-                }
-            ],
+            "duplicate_count": 3,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -493,6 +501,17 @@
             "source": "bndestem.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Dorpsraad Andijk eist actie gemeente om huisarts in dorp te houden | Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/dorpsraad-andijk-eist-actie-gemeente-om-huisarts-in-dorp-te-houden/165512093.html",
+            "publishedDate": "06/12/2026 15:59",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -918,21 +937,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over NZa-advies opschaling van digitale en hybride zorg in de wijkverpleging, de verpleegzorg en de gehandicaptenzorg",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad40c28c-7b77-4ad3-b2f3-9e583b0d85d5",
                     "publishedDate": "04/12/2026 15:47"
-                },
-                {
-                    "title": "Samen werken aan de opschaling van digitale zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
-                    "publishedDate": "04/12/2026 15:47"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Samen werken aan de opschaling van digitale zorg",
+            "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
+            "publishedDate": "04/12/2026 15:47",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
