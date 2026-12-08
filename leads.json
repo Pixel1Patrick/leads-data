@@ -1,6 +1,57 @@
 {
     "artikelen": [
         {
+            "title": "9 keer gestoken - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/video/5024092/9-keer-gestoken",
+            "publishedDate": "08/12/2026 17:11",
+            "source": "omroepbrabant.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Dronten verwacht bijna miljoen euro tekort op jeugdhulp - De Drontenaar",
+            "link": "https://www.dedrontenaar.nl/nieuws/nieuws/381421/dronten-verwacht-bijna-miljoen-euro-tekort-op-jeugdhulp",
+            "publishedDate": "08/12/2026 17:07",
+            "source": "dedrontenaar.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Baby van zeven weken overleden; onderzoek naar medische zorg - Starnieuws",
+            "link": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95225",
+            "publishedDate": "08/12/2026 17:06",
+            "source": "politie.sr, starnieuws.com",
+            "category": "Overig",
+            "feed_label": "Alert seh",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Update: Baby dood binnengebracht te SEH; baby vermoedelijk niet tijdig medische hulp gekregen",
+                    "source": "politie.sr",
+                    "link": "https://politie.sr/update-baby-dood-binnengebracht-te-seh-baby-vermoedelijk-niet-tijdig-medische-hulp-gekregen/",
+                    "publishedDate": "08/12/2026 12:52"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Braziliaanse drugsbaron: gewapende mannen vallen ziekenhuis aan | De Telegraaf",
+            "link": "https://www.telegraaf.nl/video/bizar-bewakingsbeeld-gewapende-mannen-bestormen-ziekenhuis-om-braziliaanse-drugsbaron-te-bevrijden/165756172.html",
+            "publishedDate": "08/12/2026 16:53",
+            "source": "telegraaf.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Aantal vrouwelijke hoogleraren aan umc's stijgt verder. VUmc opnieuw koploper",
             "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/nieuwsartikel/aantal-vrouwelijke-hoogleraren-aan-umcs-stijgt-verder.-vumc-opnieuw-koploper",
             "publishedDate": "08/12/2026 16:34",
@@ -15,12 +66,60 @@
             "title": "Farma- en medtechbedrijf Johnson &amp; Johnson ziet groeiversnelling door nieuwe medicijnen",
             "link": "https://belegger.tijd.be/follow-up/wall-street/farma-en-medtechbedrijf-johnson-johnson-ziet-groeiversnelling-door-nieuwe-medicijnen/10708660.html",
             "publishedDate": "08/12/2026 16:33",
-            "source": "belegger.tijd.be",
+            "source": "belegger.tijd.be, iex.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "J&amp;J verwacht groeiversnelling in 2029 dankzij recent gelanceerde medicijnen - IEX",
+                    "source": "iex.nl",
+                    "link": "https://www.iex.nl/Nieuws/887887/JJ-verwacht-groeiversnelling-in-2029-dankzij-recent-gelanceerde-medicijnen.aspx",
+                    "publishedDate": "08/12/2026 12:59"
+                },
+                {
+                    "title": "J&amp;J verwacht versnelde groei in 2029 dankzij recent gelanceerde medicijnen - IEX",
+                    "source": "iex.nl",
+                    "link": "https://www.iex.nl/Nieuws/887887/JJ-verwacht-versnelde-groei-in-2029-dankzij-recent-gelanceerde-medicijnen.aspx",
+                    "publishedDate": "08/12/2026 12:28"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eigenaresse vecht oordeel over De Beuk Staete aan: 'Ik wil mijn naam zuiveren' - RTV Oost",
+            "link": "https://www.oost.nl/nieuws/3727933/eigenaresse-vecht-oordeel-over-de-beuk-staete-aan-ik-wil-mijn-naam-zuiveren",
+            "publishedDate": "08/12/2026 16:32",
+            "source": "igj.nl, oost.nl, stadindex.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
+                    "source": "igj.nl",
+                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/07/tweede-aanwijzing-de-beuk-staete-in-dedemsvaart-moet-de-zorg-staken",
+                    "publishedDate": "08/12/2026 03:13"
+                },
+                {
+                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
+                    "publishedDate": "07/12/2026 21:34"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Bonden in actie voor meer loon, zondagsdienst in ggz-instellingen - Trouw",
+            "link": "https://www.trouw.nl/binnenland/bonden-in-actie-voor-meer-loon-zondagsdienst-in-ggz-instellingen~ba0add9d/",
+            "publishedDate": "08/12/2026 16:25",
+            "source": "trouw.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Last van sociale angst? Expert geeft advies: 'Train jezelf, persoonlijk contact is waardevol'",
@@ -88,6 +187,17 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Jaarlijks miljoen gulden extra voor geestelijke gezondheidszorg op Cura\u00e7ao - Curacao.nu",
+            "link": "https://www.curacao.nu/nieuws/gezondheidszorg/99570/jaarlijks-miljoen-gulden-extra-voor-geestelijke-gezondheidszorg-op-curacao",
+            "publishedDate": "08/12/2026 16:06",
+            "source": "curacao.nu",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -191,11 +301,18 @@
             "title": "Sint Vincentius Ziekenhuis ontvangt nieuwe bronchoscoop van Staatsolie",
             "link": "https://www.dbsuriname.com/2026/12/08/sint-vincentius-ziekenhuis-ontvangt-nieuwe-bronchoscoop-van-staatsolie/",
             "publishedDate": "08/12/2026 15:29",
-            "source": "dbsuriname.com",
+            "source": "culturu.com, dbsuriname.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Sint Vincentius Ziekenhuis kan nu zelf longonderzoeken uitvoeren dankzij Staatsolie",
+                    "source": "culturu.com",
+                    "link": "https://www.culturu.com/nieuws/suriname/sint-vincentius-ziekenhuis-kan-nu-zelf-longonderzoeken-uitvoeren-dankzij-staatsolie/",
+                    "publishedDate": "08/12/2026 13:37"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -227,6 +344,17 @@
             "source": "tabaknee.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Elle Professionals, sponsor met oog voor talent | Sport Harlingen \u2013 Uitslagen &amp; nieuws",
+            "link": "https://www.harlingercourant.nl/sport/2941/elle-professionals-sponsor-met-oog-voor-talent",
+            "publishedDate": "08/12/2026 14:44",
+            "source": "harlingercourant.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -264,18 +392,11 @@
             "title": "Vrouw rijdt te hard om man met hartinfarct naar ziekenhuis te brengen: \u20ac364 boete, maar ...",
             "link": "https://autobahn.eu/artikel/712337/snelheidsboete-hartinfarct-ziekenhuis-rechter-rr26",
             "publishedDate": "08/12/2026 14:25",
-            "source": "autobahn.eu, destentor.nl",
+            "source": "autobahn.eu",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Als haar man hartinfarct krijgt, scheurt vrouw naar ziekenhuis en wordt geflitst - de Stentor",
-                    "source": "destentor.nl",
-                    "link": "https://www.destentor.nl/amersfoort/als-haar-man-hartinfarct-krijgt-scheurt-vrouw-naar-ziekenhuis-en-wordt-geflitst-dit-vindt-de-rechter-ervan~a2437814/",
-                    "publishedDate": "08/12/2026 12:31"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -294,6 +415,17 @@
             "link": "https://omroeparchipel.nl/nieuws/vrijwilligers-brengen-het-van-weel-bethesda-in-kerstsfeer/13448",
             "publishedDate": "08/12/2026 14:11",
             "source": "omroeparchipel.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kanaries kleuren groen: STVV \u2013 KV Kortrijk in het teken van het goede doel",
+            "link": "https://www.voetbalprimeur.be/nieuws/2167708/stvv-kv-kortrijk-in-het-teken-van-het-goede-doel.html",
+            "publishedDate": "08/12/2026 14:10",
+            "source": "voetbalprimeur.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
@@ -369,23 +501,23 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Landelijke actiedag binnen de ggz op 10 december - Zuyderland",
+            "link": "https://zuyderland.nl/nieuws/landelijke-actiedag-binnen-de-ggz-op-10-december/",
+            "publishedDate": "08/12/2026 13:42",
+            "source": "zuyderland.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Roos Bentum (19) botst met zorgwethouder Assen over plannen voor thuiszorg. 'Eten wat ... - DVHN",
             "link": "https://www.dvhn.nl/regio/drenthe/assen/roos-bentum-19-botst-met-zorgwethouder-assen-over-plannen-voor-thuiszorg.-eten-wat-de-pot-schaft-voor-meest-kwetsbaren/165299195.html",
             "publishedDate": "08/12/2026 13:38",
             "source": "dvhn.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Sint Vincentius Ziekenhuis kan nu zelf longonderzoeken uitvoeren dankzij Staatsolie",
-            "link": "https://www.culturu.com/nieuws/suriname/sint-vincentius-ziekenhuis-kan-nu-zelf-longonderzoeken-uitvoeren-dankzij-staatsolie/",
-            "publishedDate": "08/12/2026 13:37",
-            "source": "culturu.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -418,8 +550,8 @@
             "publishedDate": "08/12/2026 13:15",
             "source": "umcutrecht.nl",
             "category": "Zorgaanbieders",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -435,24 +567,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "J&amp;J verwacht groeiversnelling in 2029 dankzij recent gelanceerde medicijnen - IEX",
-            "link": "https://www.iex.nl/Nieuws/887887/JJ-verwacht-groeiversnelling-in-2029-dankzij-recent-gelanceerde-medicijnen.aspx",
-            "publishedDate": "08/12/2026 12:59",
-            "source": "iex.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "J&amp;J verwacht versnelde groei in 2029 dankzij recent gelanceerde medicijnen - IEX",
-                    "source": "iex.nl",
-                    "link": "https://www.iex.nl/Nieuws/887887/JJ-verwacht-versnelde-groei-in-2029-dankzij-recent-gelanceerde-medicijnen.aspx",
-                    "publishedDate": "08/12/2026 12:28"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Europese wet helpt de Nederlandse medicijnmarkt niet voldoende - Consumentenbond",
             "link": "https://www.consumentenbond.nl/acties-claims/nieuws/2026/critical-medicines-act-niet-voldoende-voor-de-nederlandse-geneesmiddelenmarkt",
             "publishedDate": "08/12/2026 12:53",
@@ -462,17 +576,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Update: Baby dood binnengebracht te SEH; baby vermoedelijk niet tijdig medische hulp gekregen",
-            "link": "https://politie.sr/update-baby-dood-binnengebracht-te-seh-baby-vermoedelijk-niet-tijdig-medische-hulp-gekregen/",
-            "publishedDate": "08/12/2026 12:52",
-            "source": "politie.sr",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Medewerkers Maasstad Ziekenhuis wandelen naar Glazen Huis om geld in te zamelen voor ...",
@@ -486,21 +589,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Medische uitslagen direct inzien is gewenst, maar met risico: \u201cIk dacht dat ik bijna dood ging\u201d | Radar",
-            "link": "https://radar.avrotros.nl/artikel/medische-uitslagen-direct-inzien-is-gewenst-maar-met-risico-ik-dacht-dat-ik-bijna-dood-ging-63257",
+            "title": "Geef pati\u00ebnt direct inzicht in uitslagen, mits dat afgesproken is | Radar - AVROTROS",
+            "link": "https://radar.avrotros.nl/artikel/geef-patient-direct-inzicht-in-uitslagen-mits-dat-afgesproken-is-63258",
             "publishedDate": "08/12/2026 12:34",
             "source": "radar.avrotros.nl",
             "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Geef pati\u00ebnt direct inzicht in uitslagen, mits dat afgesproken is | Radar - AVROTROS",
-                    "source": "radar.avrotros.nl",
-                    "link": "https://radar.avrotros.nl/artikel/geef-patient-direct-inzicht-in-uitslagen-mits-dat-afgesproken-is-63258",
-                    "publishedDate": "08/12/2026 12:34"
-                }
-            ],
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -510,6 +606,17 @@
             "source": "lhv.nl",
             "category": "Overig",
             "feed_label": "LHV Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Vier jaar cel voor verkrachting minderjarige stiefdochter - Maassluis24",
+            "link": "https://maassluis24.nl/artikel/vier-jaar-cel-voor-verkrachting-minderjarige-stiefdochter",
+            "publishedDate": "08/12/2026 12:20",
+            "source": "maassluis24.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -526,34 +633,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Average Rob en Arno The Kid ontdekken hoe pijnlijk een bevalling is in Imelda - GVA",
-            "link": "https://www.gva.be/regio/antwerpen/rivierenland/bonheiden/average-rob-en-arno-the-kid-ontdekken-hoe-pijnlijk-een-bevalling-is-in-imelda/165715559.html",
-            "publishedDate": "08/12/2026 12:08",
-            "source": "gva.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Goed nieuws uit Brussel: papieren bijsluiter blijft de standaard - KVGO",
             "link": "https://kvgo.nl/goed-nieuws-uit-brussel-papieren-bijsluiter-blijft-de-standaard/",
             "publishedDate": "08/12/2026 12:07",
             "source": "kvgo.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ouders krijgen meer tijd om te beslissen over afscheid van hun stilgeboren kindje, in dit ...",
-            "link": "https://www.nieuwsblad.be/regio/west-vlaanderen/zuid-west-vlaanderen/kortrijk/ouders-krijgen-meer-tijd-om-te-beslissen-over-afscheid-van-hun-stilgeboren-kindje-in-dit-ziekenhuis-doen-ze-dat-al-jaren-keuze-kan-je-niet-terugdraaien/165655988.html",
-            "publishedDate": "08/12/2026 12:07",
-            "source": "nieuwsblad.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1059,39 +1144,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
-            "link": "https://www.igj.nl/actueel/nieuws/2026/12/07/tweede-aanwijzing-de-beuk-staete-in-dedemsvaart-moet-de-zorg-staken",
-            "publishedDate": "08/12/2026 03:13",
-            "source": "igj.nl, stadindex.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
-                    "source": "stadindex.nl",
-                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
-                    "publishedDate": "07/12/2026 21:34"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts: 'Bij uw collega kon ik mijn broek ...",
             "link": "https://www.ad.nl/gezond/meneer-de-gooyer-is-argwanend-naar-zijn-nieuwe-huisarts-bij-uw-collega-kon-ik-mijn-broek-aanhouden~abf4b2ba/",
             "publishedDate": "08/12/2026 02:47",
-            "source": "ad.nl, gelderlander.nl",
+            "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts - De Gelderlander",
-                    "source": "gelderlander.nl",
-                    "link": "https://www.gelderlander.nl/gezond/meneer-de-gooyer-is-argwanend-naar-zijn-nieuwe-huisarts-bij-uw-collega-kon-ik-mijn-broek-aanhouden~abf4b2ba/",
-                    "publishedDate": "08/12/2026 01:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1128,12 +1188,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Gemeente en Zorg voor Omkeer lijnrecht tegenover elkaar over zorglocatie - Noordkop247",
-            "link": "https://noordkop247.nl/nieuws/gemeente-en-zorg-voor-omkeer-lijnrecht-tegenover-elkaar-over-zorglocatie/",
-            "publishedDate": "08/12/2026 01:07",
-            "source": "noordkop247.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts - De Gelderlander",
+            "link": "https://www.gelderlander.nl/gezond/meneer-de-gooyer-is-argwanend-naar-zijn-nieuwe-huisarts-bij-uw-collega-kon-ik-mijn-broek-aanhouden~abf4b2ba/",
+            "publishedDate": "08/12/2026 01:18",
+            "source": "gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1317,34 +1377,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Voor het eerst in dertig jaar staakt de ggz: 'Het kan echt niet langer zo, het hele systeem is ziek '",
-            "link": "https://www.destentor.nl/deventer/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-het-kan-echt-niet-langer-zo-het-hele-systeem-is-ziek~a9354425/",
-            "publishedDate": "07/12/2026 21:48",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Nieuw: Zelfverzekerd, de podcast van Independer",
             "link": "https://weblog.independer.nl/algemeen/nieuw-zelfverzekerd-de-podcast-van-independer/",
             "publishedDate": "07/12/2026 21:34",
             "source": "weblog.independer.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Sabina uit B&amp;B Vol Liefde onthult prille romance: 'Een heel leuke man' - RTL Nieuws",
-            "link": "https://www.rtl.nl/boulevard/artikel/5669330/sabina-uit-bb-vol-liefde-weer-aan-het-daten",
-            "publishedDate": "07/12/2026 21:31",
-            "source": "rtl.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1361,17 +1399,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Psychiatrische afdeling 11A: hoe angst voor dwang een doodvonnis werd",
-            "link": "https://europeantimes.news/nl/2026/12/psychiatric-ward-11a-how-a-fear-of-restraint-became-a-death-sentence/",
-            "publishedDate": "07/12/2026 21:16",
-            "source": "europeantimes.news",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "'Bewijs van universiteiten kan fabrikant dwingen tot nieuwe registratie oud medicijn' - ScienceGuide",
             "link": "https://www.scienceguide.nl/2026/12/bewijs-van-universiteiten-kan-fabrikant-dwingen-tot-nieuwe-registratie-oud-medicijn/",
             "publishedDate": "07/12/2026 21:12",
@@ -1379,17 +1406,6 @@
             "category": "Overig",
             "feed_label": "Alert Universitair medisch centra",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vandenbroucke wil vrijheidsbeperkende maatregelen in psychiatrie beperken - Artsenkrant",
-            "link": "https://artsenkrant.pmg.be/nl/viewer/newsletter/EAKbe2650E01/EAKbe2650S07_00",
-            "publishedDate": "07/12/2026 21:11",
-            "source": "artsenkrant.pmg.be",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1405,48 +1421,15 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Jeu-de-boulesbaan GGz Rembrandthof Hilversum: ouderen meer in beweging",
-            "link": "https://www.noordhollandsdagblad.nl/regio/gooi/hoe-verandert-een-jeu-de-boulesbaan-in-de-binnentuin-het-leven-van-ouderen-bij-ggz-rembrandthof-in-hilversum/165676191.html",
-            "publishedDate": "07/12/2026 21:04",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Een gezonde toekomst voor Brainport-regio: ministers bezoeken Catharina Ziekenhuis",
             "link": "https://www.catharinaziekenhuis.nl/een-gezonde-toekomst-voor-brainport-regio-ministers-bezoeken-catharina-ziekenhuis/",
             "publishedDate": "07/12/2026 20:49",
             "source": "catharinaziekenhuis.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Wams levert veel op maar handelingsverlegenheid OGGZ blijft - VNG",
-            "link": "https://vng.nl/nieuws/wams-levert-veel-op-maar-handelingsverlegenheid-oggz-blijft",
-            "publishedDate": "07/12/2026 20:38",
-            "source": "vng.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Voor het eerst in dertig jaar staakt de ggz: zo diep zit de ellende op de werkvloer - De Gelderlander",
-            "link": "https://www.gelderlander.nl/apeldoorn/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-zo-diep-zit-de-ellende-op-de-werkvloer~a9354425/",
-            "publishedDate": "07/12/2026 19:48",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Griepprik in Spanje: voor wie en wanneer?",
@@ -1532,17 +1515,6 @@
             "source": "assistentensite.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kabinet en gemeenten maken nieuwe afspraken om sport, bewegen en cultuur te bevorderen | GGZ",
-            "link": "https://ggz.nl/actualiteiten/2026/kabinet-en-gemeenten-afspraken-sport-bewegen-en-cultuur/",
-            "publishedDate": "07/12/2026 17:36",
-            "source": "ggz.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1658,17 +1630,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Jeugdhulp, maatschappelijke ondersteuning en gemeentelijke belastingen op de agenda",
-            "link": "https://www.debilt.nl/nieuwsoverzicht/jeugdhulp-maatschappelijke-ondersteuning-en-gemeentelijke-belastingen-op-de-agenda",
-            "publishedDate": "07/12/2026 16:37",
-            "source": "debilt.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
             "link": "https://open.overheid.nl/details/234b3c81-5d92-4681-a8fd-be9c369a3b67",
             "publishedDate": "07/12/2026 16:33",
@@ -1775,17 +1736,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Commissie De Bilt bespreekt regels voor jeugdhulp en lokale belastingen | Regio | AD.nl",
-            "link": "https://www.ad.nl/de-bilt/commissie-de-bilt-bespreekt-regels-voor-jeugdhulp-en-lokale-belastingen~a658a480/",
-            "publishedDate": "07/12/2026 16:08",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Meer dan 1000 kilo in \u00e9\u00e9n loods, vuurwerk onder kinderbedden: de vondsten rijgen zich aaneen",
             "link": "https://www.destentor.nl/nijmegen/van-ouders-die-alarm-slaan-tot-me-in-het-bos-politie-doet-veel-grote-vuurwerkvondsten~abef3f47/",
             "publishedDate": "07/12/2026 16:08",
@@ -1870,34 +1820,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Van Weel: vaker Bibob-onderzoek bij gemeentelijke subsidies - Binnenlands Bestuur",
-            "link": "https://www.binnenlandsbestuur.nl/financien/van-weel-vaker-bibob-onderzoek-bij-gemeentelijke-subsidies",
-            "publishedDate": "07/12/2026 15:03",
-            "source": "binnenlandsbestuur.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Vuurwerkverbod in Meppel, maar ziekenhuis Isala houdt bezetting hoog - Meppeler Courant",
             "link": "https://www.meppelercourant.nl/meppel/toch-geen-vergunningen-voor-het-afsteken-van-vuurwerk-in-meppel-maar-ziekenhuis-isala-houdt-de-bezetting-van-personeel-hoog/165539905.html",
             "publishedDate": "07/12/2026 15:01",
             "source": "meppelercourant.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Geneesmiddelenbewaking begint aan de apotheekbalie - Artsenkrant",
-            "link": "https://artsenkrant.pmg.be/nl/dossier/EAPbe2650S00_00",
-            "publishedDate": "07/12/2026 14:57",
-            "source": "artsenkrant.pmg.be",
-            "category": "Overig",
-            "feed_label": "Alert apotheker",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
