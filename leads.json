@@ -12,12 +12,34 @@
             "belangrijkheid": 0
         },
         {
+            "title": "J&amp;J verwacht versnelde groei in 2029 dankzij recent gelanceerde medicijnen - IEX",
+            "link": "https://www.iex.nl/Nieuws/887887/JJ-verwacht-versnelde-groei-in-2029-dankzij-recent-gelanceerde-medicijnen.aspx",
+            "publishedDate": "08/12/2026 12:28",
+            "source": "iex.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Sloop Klein Dillenburg markeert einde van karakteristiek gebouw - Ermelo.nieuws.nl",
             "link": "https://ermelo.nieuws.nl/nieuws/sloop-klein-dillenburg-markeert-einde-van-karakteristiek-gebouw",
             "publishedDate": "08/12/2026 12:12",
             "source": "ermelo.nieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Goed nieuws uit Brussel: papieren bijsluiter blijft de standaard - KVGO",
+            "link": "https://kvgo.nl/goed-nieuws-uit-brussel-papieren-bijsluiter-blijft-de-standaard/",
+            "publishedDate": "08/12/2026 12:07",
+            "source": "kvgo.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -40,6 +62,17 @@
             "source": "nos.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Marja, Ben en Gerda maken mensen dolgelukkig met gevonden of gratis spullen - Tubantia",
+            "link": "https://www.tubantia.nl/enschede/marja-ben-en-gerda-maken-mensen-dolgelukkig-met-gevonden-of-gratis-spullen~a5cf4c95/",
+            "publishedDate": "08/12/2026 12:05",
+            "source": "tubantia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -70,12 +103,19 @@
             "title": "Einde aanwijzing voor De Grote Geer in Houten",
             "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
             "publishedDate": "08/12/2026 11:01",
-            "source": "igj.nl",
+            "source": "igj.nl, stadindex.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
+                    "publishedDate": "07/12/2026 21:34"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Kabinet wil eerwraak zwaarder bestraffen - NOS",
@@ -259,11 +299,18 @@
             "title": "Sabina uit B&amp;B Vol Liefde heeft weer vlinders \u00e9n doet opvallende bekentenis over Fred",
             "link": "https://www.vriendin.nl/nieuwtjes/sabina-bb-vol-liefde-vlinders-opvallende-bekentenis/",
             "publishedDate": "08/12/2026 08:16",
-            "source": "vriendin.nl",
+            "source": "rtl.nl, vriendin.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Sabina uit B&amp;B Vol Liefde onthult prille romance: 'Een heel leuke man' - RTL Nieuws",
+                    "source": "rtl.nl",
+                    "link": "https://www.rtl.nl/boulevard/artikel/5669330/sabina-uit-bb-vol-liefde-weer-aan-het-daten",
+                    "publishedDate": "07/12/2026 21:31"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -391,11 +438,18 @@
             "title": "VVD wil WIA-toegang voor jonge vrouwen verzwaren vanwege stijgende psychische klachten",
             "link": "https://nl.headtopics.com/news/vvd-wil-wia-toegang-voor-jonge-vrouwen-verzwaren-vanwege-90545513",
             "publishedDate": "08/12/2026 06:56",
-            "source": "nl.headtopics.com",
+            "source": "nl.headtopics.com, nporadio1.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "VVD wil minder jonge vrouwen in WIA, maar: 'Gooi hun problemen niet op \u00e9\u00e9n hoop'",
+                    "source": "nporadio1.nl",
+                    "link": "https://www.nporadio1.nl/nieuws/politiek/515ef913-a67d-41a7-8fb4-5cd57b2a112f/vvd-wil-minder-jonge-vrouwen-in-wia-maar-gooi-hun-problemen-niet-op-een-hoop",
+                    "publishedDate": "08/12/2026 06:03"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -457,17 +511,6 @@
             "source": "destentor.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "VVD wil minder jonge vrouwen in WIA, maar: 'Gooi hun problemen niet op \u00e9\u00e9n hoop'",
-            "link": "https://www.nporadio1.nl/nieuws/politiek/515ef913-a67d-41a7-8fb4-5cd57b2a112f/vvd-wil-minder-jonge-vrouwen-in-wia-maar-gooi-hun-problemen-niet-op-een-hoop",
-            "publishedDate": "08/12/2026 06:03",
-            "source": "nporadio1.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
@@ -801,22 +844,18 @@
             "title": "Voor het eerst in dertig jaar staakt de ggz: 'Het kan echt niet langer zo, het hele systeem is ziek '",
             "link": "https://www.destentor.nl/deventer/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-het-kan-echt-niet-langer-zo-het-hele-systeem-is-ziek~a9354425/",
             "publishedDate": "07/12/2026 21:48",
-            "source": "destentor.nl",
+            "source": "destentor.nl, gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
-            "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
-            "publishedDate": "07/12/2026 21:34",
-            "source": "stadindex.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Voor het eerst in dertig jaar staakt de ggz: zo diep zit de ellende op de werkvloer - De Gelderlander",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/apeldoorn/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-zo-diep-zit-de-ellende-op-de-werkvloer~a9354425/",
+                    "publishedDate": "07/12/2026 19:48"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -826,17 +865,6 @@
             "source": "weblog.independer.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Sabina uit B&amp;B Vol Liefde onthult prille romance: 'Een heel leuke man' - RTL Nieuws",
-            "link": "https://www.rtl.nl/boulevard/artikel/5669330/sabina-uit-bb-vol-liefde-weer-aan-het-daten",
-            "publishedDate": "07/12/2026 21:31",
-            "source": "rtl.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -961,17 +989,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Voor het eerst in dertig jaar staakt de ggz: zo diep zit de ellende op de werkvloer - De Gelderlander",
-            "link": "https://www.gelderlander.nl/apeldoorn/voor-het-eerst-in-dertig-jaar-staakt-de-ggz-zo-diep-zit-de-ellende-op-de-werkvloer~a9354425/",
-            "publishedDate": "07/12/2026 19:48",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Verbrand aan gourmetstel of fondue? Koel 10 tot 20 minuten met lauw water en smeer niets",
@@ -1141,20 +1158,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake Advies Gezondheidsraad niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "07/12/2026 17:06"
-                },
-                {
-                    "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
-                    "publishedDate": "07/12/2026 17:06"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
+            "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
+            "publishedDate": "07/12/2026 17:06",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Niet geanonimiseerd contact na stamceldonatie GR-advies",
                     "source": "open.overheid.nl",
@@ -1263,11 +1286,18 @@
             "title": "Jeugdhulp, maatschappelijke ondersteuning en gemeentelijke belastingen op de agenda",
             "link": "https://www.debilt.nl/nieuwsoverzicht/jeugdhulp-maatschappelijke-ondersteuning-en-gemeentelijke-belastingen-op-de-agenda",
             "publishedDate": "07/12/2026 16:37",
-            "source": "debilt.nl",
+            "source": "ad.nl, debilt.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Commissie De Bilt bespreekt regels voor jeugdhulp en lokale belastingen | Regio | AD.nl",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/de-bilt/commissie-de-bilt-bespreekt-regels-voor-jeugdhulp-en-lokale-belastingen~a658a480/",
+                    "publishedDate": "07/12/2026 16:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1277,12 +1307,36 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6d4a9908-df18-4b69-98e5-c1a6a3475c3d",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Monitor Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
                     "publishedDate": "07/12/2026 16:33"
                 }
             ],
@@ -1291,50 +1345,6 @@
         {
             "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
             "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
             "publishedDate": "07/12/2026 16:33",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -1372,17 +1382,6 @@
             "source": "hetkontakt.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Commissie De Bilt bespreekt regels voor jeugdhulp en lokale belastingen | Regio | AD.nl",
-            "link": "https://www.ad.nl/de-bilt/commissie-de-bilt-bespreekt-regels-voor-jeugdhulp-en-lokale-belastingen~a658a480/",
-            "publishedDate": "07/12/2026 16:08",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1610,17 +1609,6 @@
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Mantelzorgwaardering 2026 aanvragen: deadline 31 december - Welingelichte Kringen",
-            "link": "https://www.welingelichtekringen.nl/economie/mantelzorgwaardering-aanvragen-31-december",
-            "publishedDate": "07/12/2026 12:25",
-            "source": "welingelichtekringen.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
