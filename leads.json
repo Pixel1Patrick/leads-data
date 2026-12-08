@@ -6,8 +6,8 @@
             "publishedDate": "08/12/2026 11:05",
             "source": "welingelichtekringen.nl",
             "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -31,6 +31,30 @@
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nederlandse pati\u00ebnt krijgt voor het eerst 3D-geprinte medicijnen - TW.nl",
+            "link": "https://tw.nl/nederlandse-patient-krijgt-voor-het-eerst-3d-geprinte-medicijnen/",
+            "publishedDate": "08/12/2026 10:29",
+            "source": "amazingerasmusmc.nl, maasstadziekenhuis.nl, tw.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "3D-geprinte medicijnen voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
+                    "source": "amazingerasmusmc.nl",
+                    "link": "https://amazingerasmusmc.nl/apotheek/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
+                    "publishedDate": "08/12/2026 07:17"
+                },
+                {
+                    "title": "3D-geprinte medicatie op maat voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
+                    "source": "maasstadziekenhuis.nl",
+                    "link": "https://www.maasstadziekenhuis.nl/nieuws/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
+                    "publishedDate": "08/12/2026 07:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -226,17 +250,6 @@
             "category": "Overig",
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "3D-geprinte medicatie op maat voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
-            "link": "https://www.maasstadziekenhuis.nl/nieuws/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
-            "publishedDate": "08/12/2026 07:10",
-            "source": "maasstadziekenhuis.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1176,45 +1189,70 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 7,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6d4a9908-df18-4b69-98e5-c1a6a3475c3d",
                     "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Monitor Duurzaamheid en Gezondheid",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
-                    "publishedDate": "07/12/2026 16:33"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
+            "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Monitor Duurzaamheid en Gezondheid",
+            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1330,14 +1368,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Onderzoek Cdkb naar leeftijd donoren",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
-                    "publishedDate": "07/12/2026 15:38"
-                },
                 {
                     "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
                     "source": "open.overheid.nl",
@@ -1345,6 +1377,17 @@
                     "publishedDate": "07/12/2026 15:38"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Onderzoek Cdkb naar leeftijd donoren",
+            "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
+            "publishedDate": "07/12/2026 15:38",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
