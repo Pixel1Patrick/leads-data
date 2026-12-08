@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Aantal vrouwelijke hoogleraren aan umc's stijgt verder. VUmc opnieuw koploper",
+            "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/nieuwsartikel/aantal-vrouwelijke-hoogleraren-aan-umcs-stijgt-verder.-vumc-opnieuw-koploper",
+            "publishedDate": "08/12/2026 09:04",
+            "source": "medischcontact.nl",
+            "category": "Overig",
+            "feed_label": "Alert Universitair medisch centra",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Sabina uit B&amp;B Vol Liefde heeft weer vlinders \u00e9n doet opvallende bekentenis over Fred",
             "link": "https://www.vriendin.nl/nieuwtjes/sabina-bb-vol-liefde-vlinders-opvallende-bekentenis/",
             "publishedDate": "08/12/2026 08:16",
@@ -205,11 +216,18 @@
             "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
             "link": "https://www.igj.nl/actueel/nieuws/2026/12/07/tweede-aanwijzing-de-beuk-staete-in-dedemsvaart-moet-de-zorg-staken",
             "publishedDate": "08/12/2026 03:13",
-            "source": "igj.nl",
+            "source": "igj.nl, stadindex.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
+                    "publishedDate": "07/12/2026 21:34"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -560,17 +578,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
-            "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
-            "publishedDate": "07/12/2026 21:34",
-            "source": "stadindex.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Nieuw: Zelfverzekerd, de podcast van Independer",
             "link": "https://weblog.independer.nl/algemeen/nieuw-zelfverzekerd-de-podcast-van-independer/",
             "publishedDate": "07/12/2026 21:34",
@@ -827,12 +834,25 @@
             "title": "Zes nieuwe obesitasmedicijnen en gepersonaliseerde kankervaccins op komst",
             "link": "https://assistentensite.nl/zes-nieuwe-obesitasmedicijnen-en-gepersonaliseerde-kankervaccins-op-komst/",
             "publishedDate": "07/12/2026 17:48",
-            "source": "assistentensite.nl",
+            "source": "assistentensite.nl, zorginstituutnederland.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Meer obesitasmedicijnen en nieuwe groep kankervaccins op komst - Zorgkrant",
+                    "source": "zorgkrant.nl",
+                    "link": "https://www.zorgkrant.nl/anders/21753-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
+                    "publishedDate": "07/12/2026 11:09"
+                },
+                {
+                    "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
+                    "source": "zorginstituutnederland.nl",
+                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
+                    "publishedDate": "03/12/2026 12:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Kabinet en gemeenten maken nieuwe afspraken om sport, bewegen en cultuur te bevorderen | GGZ",
@@ -903,20 +923,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake Advies Gezondheidsraad niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "07/12/2026 17:06"
-                },
-                {
-                    "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
-                    "publishedDate": "07/12/2026 17:06"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
+            "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
+            "publishedDate": "07/12/2026 17:06",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Niet geanonimiseerd contact na stamceldonatie GR-advies",
                     "source": "open.overheid.nl",
@@ -1240,20 +1266,24 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
-                    "publishedDate": "07/12/2026 15:38"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "Onderzoek Cdkb naar leeftijd donoren",
             "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
+            "publishedDate": "07/12/2026 15:38",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
+            "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
             "publishedDate": "07/12/2026 15:38",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -1508,24 +1538,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Meer obesitasmedicijnen en nieuwe groep kankervaccins op komst - Zorgkrant",
-            "link": "https://www.zorgkrant.nl/anders/21753-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
-            "publishedDate": "07/12/2026 11:09",
-            "source": "zorginstituutnederland.nl, zorgkrant.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Horizonscan: meer obesitasmedicijnen en nieuwe groep kankervaccins op komst",
-                    "source": "zorginstituutnederland.nl",
-                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/03/horizonscan-meer-obesitasmedicijnen-en-nieuwe-groep-kankervaccins-op-komst",
-                    "publishedDate": "03/12/2026 12:00"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Zorgverzekering in Nederland vs. 8 andere landen: duur, maar bijna nergens beter",
