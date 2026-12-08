@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Apotheker Lisette trekt aan de bel: pati\u00ebnt tijd bedlegerig door medicijntekort - RTV Oost",
+            "link": "https://www.oost.nl/nieuws/3727682/apotheker-lisette-trekt-aan-de-bel-patient-tijd-bedlegerig-door-medicijntekort",
+            "publishedDate": "08/12/2026 19:06",
+            "source": "oost.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Average Rob en Arno The Kid ondervinden hoe pijnlijk een bevalling is in Imelda - Nieuwsblad",
             "link": "https://www.nieuwsblad.be/regio/antwerpen/rivierenland/bonheiden/average-rob-en-arno-the-kid-ondervinden-hoe-pijnlijk-een-bevalling-is-in-imelda/165718080.html",
             "publishedDate": "08/12/2026 18:49",
@@ -81,24 +92,11 @@
             "title": "900 hartjes voor de Luisterlijn: petitie tegen bezuiniging aangeboden aan Tweede Kamer -",
             "link": "https://www.ggznieuws.nl/900-hartjes-voor-de-luisterlijn-petitie-tegen-bezuiniging-aangeboden-aan-tweede-kamer/",
             "publishedDate": "08/12/2026 18:04",
-            "source": "ggznieuws.nl, open.overheid.nl",
+            "source": "ggznieuws.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/492a01d9-7e65-46a2-b934-3c49ca6bb41e",
-                    "publishedDate": "08/12/2026 17:52"
-                },
-                {
-                    "title": "Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a8132ef6-46b0-4f7c-acfe-8fc0aea9b728",
-                    "publishedDate": "08/12/2026 17:52"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -110,6 +108,24 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
+            "link": "https://open.overheid.nl/details/492a01d9-7e65-46a2-b934-3c49ca6bb41e",
+            "publishedDate": "08/12/2026 17:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a8132ef6-46b0-4f7c-acfe-8fc0aea9b728",
+                    "publishedDate": "08/12/2026 17:52"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -226,12 +242,25 @@
             "title": "Baby van zeven weken overleden; onderzoek naar medische zorg - Starnieuws",
             "link": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95225",
             "publishedDate": "08/12/2026 17:06",
-            "source": "starnieuws.com",
+            "source": "drimble.nl, politie.sr, starnieuws.com",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Update: Baby dood binnengebracht te SEH; baby vermoedelijk niet tijdig medische hulp gekregen",
+                    "source": "politie.sr",
+                    "link": "https://politie.sr/update-baby-dood-binnengebracht-te-seh-baby-vermoedelijk-niet-tijdig-medische-hulp-gekregen/",
+                    "publishedDate": "08/12/2026 12:52"
+                },
+                {
+                    "title": "Baby dood binnengebracht bij de SEH; politie vermoedt misdrijf | Suriname - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/dossiers/multicultureel/suriname/108838277/baby-dood-binnengebracht-bij-de-seh-politie-vermoedt-misdrijf.html",
+                    "publishedDate": "08/12/2026 00:07"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Noodkliniek brengt hoop in Nepal - Rode Kruis Nederland",
@@ -644,6 +673,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Afspraak maken | UZ Brussel",
+            "link": "https://www.uzbrussel.be/nl/afspraak-en-opname/afspraak-in-het-ziekenhuis/afspraak-maken",
+            "publishedDate": "08/12/2026 15:17",
+            "source": "uzbrussel.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Parkeergarage P3 van Groene Hart Ziekenhuis weer open | Regio | AD.nl",
             "link": "https://www.ad.nl/gouda/parkeergarage-p3-van-groene-hart-ziekenhuis-weer-open~a992b51d/",
             "publishedDate": "08/12/2026 15:10",
@@ -838,17 +878,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Mevrouw T. en haar baan | medischcontact",
-            "link": "https://www.medischcontact.nl/actueel/federatienieuws/federatiebericht/mevrouw-t.-en-haar-baan",
-            "publishedDate": "08/12/2026 14:04",
-            "source": "medischcontact.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Raadslid over soms kostbare jeugdzorg: 'Een miljoen voor \u00e9\u00e9n kind, maar is dat kind ... - BN DeStem",
             "link": "https://www.bndestem.nl/van-de-lezer-brabant/raadslid-over-soms-kostbare-jeugdzorg-een-miljoen-voor-een-kind-maar-is-dat-kind-daarna-ook-echt-geholpen~ae4e33c0/",
             "publishedDate": "08/12/2026 13:44",
@@ -955,24 +984,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Update: Baby dood binnengebracht te SEH; baby vermoedelijk niet tijdig medische hulp gekregen",
-            "link": "https://politie.sr/update-baby-dood-binnengebracht-te-seh-baby-vermoedelijk-niet-tijdig-medische-hulp-gekregen/",
-            "publishedDate": "08/12/2026 12:52",
-            "source": "drimble.nl, politie.sr",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Baby dood binnengebracht bij de SEH; politie vermoedt misdrijf | Suriname - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/dossiers/multicultureel/suriname/108838277/baby-dood-binnengebracht-bij-de-seh-politie-vermoedt-misdrijf.html",
-                    "publishedDate": "08/12/2026 00:07"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Geef pati\u00ebnt direct inzicht in uitslagen, mits dat afgesproken is | Radar - AVROTROS",
@@ -1393,18 +1404,22 @@
             "title": "VVD wil WIA-toegang voor jonge vrouwen verzwaren vanwege stijgende psychische klachten",
             "link": "https://nl.headtopics.com/news/vvd-wil-wia-toegang-voor-jonge-vrouwen-verzwaren-vanwege-90545513",
             "publishedDate": "08/12/2026 06:56",
-            "source": "nl.headtopics.com, nporadio1.nl",
+            "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "VVD wil minder jonge vrouwen in WIA, maar: 'Gooi hun problemen niet op \u00e9\u00e9n hoop'",
-                    "source": "nporadio1.nl",
-                    "link": "https://www.nporadio1.nl/nieuws/politiek/515ef913-a67d-41a7-8fb4-5cd57b2a112f/vvd-wil-minder-jonge-vrouwen-in-wia-maar-gooi-hun-problemen-niet-op-een-hoop",
-                    "publishedDate": "08/12/2026 06:03"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "VVD wil minder jonge vrouwen in WIA, maar: 'Gooi hun problemen niet op \u00e9\u00e9n hoop'",
+            "link": "https://www.nporadio1.nl/nieuws/politiek/515ef913-a67d-41a7-8fb4-5cd57b2a112f/vvd-wil-minder-jonge-vrouwen-in-wia-maar-gooi-hun-problemen-niet-op-een-hoop",
+            "publishedDate": "08/12/2026 06:03",
+            "source": "nporadio1.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
