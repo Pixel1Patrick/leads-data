@@ -105,7 +105,7 @@
             "source": "oost.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -187,6 +187,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Studenten helpen Zeeuwse zorg innoveren met de Schijf van Vijf - Omroep Zeeland",
+            "link": "https://www.omroepzeeland.nl/amp/nieuws/18985071/studenten-helpen-zeeuwse-zorg-innoveren-met-de-schijf-van-vijf-op-school-blijft-de-opdracht-oppervlakkig-nu-ga-je-echt-kijken",
+            "publishedDate": "08/12/2026 18:08",
+            "source": "omroepzeeland.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "ROESELARE: Vader en zoon maken voedselveiligheid slimmer en eenvoudiger",
             "link": "https://www.mandelnieuws.be/Artikels/mandelnieuws-stad-roeselare/roeselare-vader-en-zoon-maken-voedselveiligheid-slimmer-en",
             "publishedDate": "08/12/2026 18:06",
@@ -201,24 +212,11 @@
             "title": "900 hartjes voor de Luisterlijn: petitie tegen bezuiniging aangeboden aan Tweede Kamer -",
             "link": "https://www.ggznieuws.nl/900-hartjes-voor-de-luisterlijn-petitie-tegen-bezuiniging-aangeboden-aan-tweede-kamer/",
             "publishedDate": "08/12/2026 18:04",
-            "source": "ggznieuws.nl, open.overheid.nl",
+            "source": "ggznieuws.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/492a01d9-7e65-46a2-b934-3c49ca6bb41e",
-                    "publishedDate": "08/12/2026 17:52"
-                },
-                {
-                    "title": "Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a8132ef6-46b0-4f7c-acfe-8fc0aea9b728",
-                    "publishedDate": "08/12/2026 17:52"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -230,6 +228,24 @@
             "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
+            "link": "https://open.overheid.nl/details/492a01d9-7e65-46a2-b934-3c49ca6bb41e",
+            "publishedDate": "08/12/2026 17:52",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over petitie 'Houd de 13- en 20- weken echo dichtbij huis, sluit de echocentra niet'",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a8132ef6-46b0-4f7c-acfe-8fc0aea9b728",
+                    "publishedDate": "08/12/2026 17:52"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -506,11 +522,17 @@
             "title": "Eigenaresse vecht oordeel over De Beuk Staete aan: 'Ik wil mijn naam zuiveren' - RTV Oost",
             "link": "https://www.oost.nl/nieuws/3727933/eigenaresse-vecht-oordeel-over-de-beuk-staete-aan-ik-wil-mijn-naam-zuiveren",
             "publishedDate": "08/12/2026 16:32",
-            "source": "igj.nl, oost.nl",
+            "source": "igj.nl, oost.nl, stadindex.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
+                    "publishedDate": "07/12/2026 21:34"
+                },
                 {
                     "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
                     "source": "igj.nl",
@@ -1283,11 +1305,24 @@
             "title": "Nederlandse pati\u00ebnt krijgt voor het eerst 3D-geprinte medicijnen - TW.nl",
             "link": "https://tw.nl/nederlandse-patient-krijgt-voor-het-eerst-3d-geprinte-medicijnen/",
             "publishedDate": "08/12/2026 10:29",
-            "source": "tw.nl",
+            "source": "amazingerasmusmc.nl, maasstadziekenhuis.nl, tw.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "3D-geprinte medicijnen voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
+                    "source": "amazingerasmusmc.nl",
+                    "link": "https://amazingerasmusmc.nl/apotheek/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
+                    "publishedDate": "08/12/2026 07:17"
+                },
+                {
+                    "title": "3D-geprinte medicatie op maat voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
+                    "source": "maasstadziekenhuis.nl",
+                    "link": "https://www.maasstadziekenhuis.nl/nieuws/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
+                    "publishedDate": "08/12/2026 07:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1387,24 +1422,6 @@
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "3D-geprinte medicijnen voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
-            "link": "https://amazingerasmusmc.nl/apotheek/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
-            "publishedDate": "08/12/2026 07:17",
-            "source": "amazingerasmusmc.nl, maasstadziekenhuis.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "3D-geprinte medicatie op maat voor het eerst voorgeschreven aan pati\u00ebnt in Nederland",
-                    "source": "maasstadziekenhuis.nl",
-                    "link": "https://www.maasstadziekenhuis.nl/nieuws/3d-geprinte-medicatie-op-maat-voor-het-eerst-voorgeschreven-aan-patient-in-nederland/",
-                    "publishedDate": "08/12/2026 07:10"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
@@ -1617,17 +1634,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
-            "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
-            "publishedDate": "07/12/2026 21:34",
-            "source": "stadindex.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Mijn tip aan al die overbelaste jonge vrouwen: ga vijf dagen werken in plaats van drie",
             "link": "https://www.gelderlander.nl/binnenland/mijn-tip-aan-al-die-overbelaste-jonge-vrouwen-ga-vijf-dagen-werken-in-plaats-van-drie~a6254960/",
             "publishedDate": "07/12/2026 21:20",
@@ -1700,20 +1706,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake Advies Gezondheidsraad niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "07/12/2026 17:06"
-                },
-                {
-                    "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
-                    "publishedDate": "07/12/2026 17:06"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
+            "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
+            "publishedDate": "07/12/2026 17:06",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Niet geanonimiseerd contact na stamceldonatie GR-advies",
                     "source": "open.overheid.nl",
@@ -1770,38 +1782,57 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Monitor Duurzaamheid en Gezondheid",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-                    "publishedDate": "07/12/2026 16:33"
-                },
-                {
-                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
-                    "publishedDate": "07/12/2026 16:33"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
             "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Monitor Duurzaamheid en Gezondheid",
+            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+            "publishedDate": "07/12/2026 16:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
             "publishedDate": "07/12/2026 16:33",
             "source": "open.overheid.nl",
             "category": "VWS",
