@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[CNV] Een Cao-Fysiobedrijven na 23 jaar!",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-fysiotherapie/nieuws/een-cao-fysiobedrijven-na-23-jaar-2026-12-08/",
+            "publishedDate": "08/12/2026 15:46",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "[CNV] Cao Fokus 2026: laat je stem horen over het onderhandelingsresultaat!",
             "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-fokus/nieuws/cao-fokus-2026-laat-je-stem-horen-over-het-onderhandelingsresultaat-2026-12-08/",
             "publishedDate": "08/12/2026 15:09",
@@ -112,18 +123,11 @@
             "title": "Sint Vincentius Ziekenhuis kan nu zelf longonderzoeken uitvoeren dankzij Staatsolie",
             "link": "https://www.culturu.com/nieuws/suriname/sint-vincentius-ziekenhuis-kan-nu-zelf-longonderzoeken-uitvoeren-dankzij-staatsolie/",
             "publishedDate": "08/12/2026 13:37",
-            "source": "culturu.com, starnieuws.com",
+            "source": "culturu.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie - Starnieuws",
-                    "source": "starnieuws.com",
-                    "link": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219",
-                    "publishedDate": "08/12/2026 10:56"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -210,11 +214,18 @@
             "title": "Update: Baby dood binnengebracht te SEH; baby vermoedelijk niet tijdig medische hulp gekregen",
             "link": "https://politie.sr/update-baby-dood-binnengebracht-te-seh-baby-vermoedelijk-niet-tijdig-medische-hulp-gekregen/",
             "publishedDate": "08/12/2026 12:52",
-            "source": "politie.sr",
+            "source": "drimble.nl, politie.sr",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Baby dood binnengebracht bij de SEH; politie vermoedt misdrijf | Suriname - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/dossiers/multicultureel/suriname/108838277/baby-dood-binnengebracht-bij-de-seh-politie-vermoedt-misdrijf.html",
+                    "publishedDate": "08/12/2026 00:07"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -404,11 +415,30 @@
             "title": "Actie SP tegen sluiting huisartsenpost Hengelo, gemeente niet blij met besluit - RTV Oost",
             "link": "https://www.oost.nl/nieuws/3727810/actie-sp-tegen-sluiting-huisartsenpost-hengelo-gemeente-niet-blij-met-besluit",
             "publishedDate": "08/12/2026 11:33",
-            "source": "oost.nl",
+            "source": "ad.nl, gelderlander.nl, oost.nl, tubantia.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven' - AD",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
+                    "publishedDate": "08/12/2026 00:30"
+                },
+                {
+                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
+                    "source": "tubantia.nl",
+                    "link": "https://www.tubantia.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
+                    "publishedDate": "07/12/2026 23:05"
+                },
+                {
+                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/enschede/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
+                    "publishedDate": "07/12/2026 23:03"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -470,12 +500,25 @@
             "title": "Einde aanwijzing voor De Grote Geer in Houten",
             "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
             "publishedDate": "08/12/2026 11:01",
-            "source": "igj.nl",
+            "source": "igj.nl, stadindex.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "IGJ Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
+                    "source": "igj.nl",
+                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/07/tweede-aanwijzing-de-beuk-staete-in-dedemsvaart-moet-de-zorg-staken",
+                    "publishedDate": "08/12/2026 03:13"
+                },
+                {
+                    "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
+                    "publishedDate": "07/12/2026 21:34"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Kabinet wil eerwraak zwaarder bestraffen - NOS",
@@ -495,6 +538,17 @@
             "source": "noordhollandsdagblad.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "SVZ breidt longzorg uit met bronchoscoop van Staatsolie - Starnieuws",
+            "link": "https://www.starnieuws.com/index.php/welcome/index/nieuwsitem/95219",
+            "publishedDate": "08/12/2026 10:56",
+            "source": "starnieuws.com",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -869,17 +923,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Tweede aanwijzing: De Beuk Staete in Dedemsvaart moet de zorg staken",
-            "link": "https://www.igj.nl/actueel/nieuws/2026/12/07/tweede-aanwijzing-de-beuk-staete-in-dedemsvaart-moet-de-zorg-staken",
-            "publishedDate": "08/12/2026 03:13",
-            "source": "igj.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Meneer de Gooyer is argwanend naar zijn nieuwe huisarts: 'Bij uw collega kon ik mijn broek ...",
             "link": "https://www.ad.nl/gezond/meneer-de-gooyer-is-argwanend-naar-zijn-nieuwe-huisarts-bij-uw-collega-kon-ik-mijn-broek-aanhouden~abf4b2ba/",
             "publishedDate": "08/12/2026 02:47",
@@ -959,30 +1002,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven' - AD",
-            "link": "https://www.ad.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
-            "publishedDate": "08/12/2026 00:30",
-            "source": "ad.nl, gelderlander.nl, tubantia.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
-                    "source": "tubantia.nl",
-                    "link": "https://www.tubantia.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
-                    "publishedDate": "07/12/2026 23:05"
-                },
-                {
-                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
-                    "source": "gelderlander.nl",
-                    "link": "https://www.gelderlander.nl/enschede/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
-                    "publishedDate": "07/12/2026 23:03"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Begeleidend vervoer door een (zorg)ambulance naar Lijnbaan, Den Haag op 7 december 2026",
             "link": "https://drimble.nl/112/den-haag/17927008/begeleidend-vervoer-door-een-zorg-ambulance-naar-lijnbaan-den-haag.html",
             "publishedDate": "08/12/2026 00:22",
@@ -1031,17 +1050,6 @@
             "link": "https://huisartsvandaag.nl/sterke-toename-van-aantal-jonge-fietsers-dat-met-ernstig-letsel-op-de-seh-belandt/",
             "publishedDate": "08/12/2026 00:11",
             "source": "huisartsvandaag.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Baby dood binnengebracht bij de SEH; politie vermoedt misdrijf | Suriname - Drimble",
-            "link": "https://drimble.nl/dossiers/multicultureel/suriname/108838277/baby-dood-binnengebracht-bij-de-seh-politie-vermoedt-misdrijf.html",
-            "publishedDate": "08/12/2026 00:07",
-            "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
             "duplicate_count": 1,
@@ -1152,17 +1160,6 @@
                     "publishedDate": "07/12/2026 19:48"
                 }
             ],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Zorgvilla in Dedemsvaart moet zorg staken vanwege ernstige tekortkomingen - StadIndex.nl",
-            "link": "https://www.stadindex.nl/dedemsvaart/3641865-inspectie-grijpt-opnieuw-in-bij-de-beuk-staete-zorg-moet-stoppen",
-            "publishedDate": "07/12/2026 21:34",
-            "source": "stadindex.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -1439,20 +1436,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake Advies Gezondheidsraad niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "07/12/2026 17:06"
-                },
-                {
-                    "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
-                    "publishedDate": "07/12/2026 17:06"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Niet geanonimiseerd contact na stamceldonatie - Samenvatting",
+            "link": "https://open.overheid.nl/details/2c77daf9-aaf7-446e-a3b4-3409a2b9143c",
+            "publishedDate": "07/12/2026 17:06",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Niet geanonimiseerd contact na stamceldonatie GR-advies",
                     "source": "open.overheid.nl",
