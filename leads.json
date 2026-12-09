@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+            "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+            "publishedDate": "09/12/2026 14:52",
+            "source": "fnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "FNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Twee praktijkstages van Slingeland Ziekenhuis uitgeroepen tot beste van de opleidingsregio",
             "link": "https://www.regio8.nl/nieuws/twee-praktijkstages-van-slingeland-ziekenhuis-uitgeroepen-tot-beste-van-de-opleidingsregio",
             "publishedDate": "09/12/2026 14:11",
@@ -537,21 +548,8 @@
             "source": "oost.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Dakloosheid regio Deventer groter dan zichtbaar: 'Veel blijft buiten beeld' - RTV Oost",
-                    "source": "oost.nl",
-                    "link": "https://www.oost.nl/amp/nieuws/3727964/dakloosheid-regio-deventer-groter-dan-zichtbaar-veel-blijft-buiten-beeld",
-                    "publishedDate": "09/12/2026 06:08"
-                },
-                {
-                    "title": "Dakloosheid regio Deventer groter dan zichtbaar: 'Veel blijft buiten beeld' - RTV Oost",
-                    "source": "oost.nl",
-                    "link": "https://www.oost.nl/nieuws/3727964/dakloosheid-regio-deventer-groter-dan-zichtbaar-veel-blijft-buiten-beeld",
-                    "publishedDate": "09/12/2026 06:08"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -596,6 +594,24 @@
             "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Dakloosheid regio Deventer groter dan zichtbaar: 'Veel blijft buiten beeld' - RTV Oost",
+            "link": "https://www.oost.nl/amp/nieuws/3727964/dakloosheid-regio-deventer-groter-dan-zichtbaar-veel-blijft-buiten-beeld",
+            "publishedDate": "09/12/2026 06:08",
+            "source": "oost.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dakloosheid regio Deventer groter dan zichtbaar: 'Veel blijft buiten beeld' - RTV Oost",
+                    "source": "oost.nl",
+                    "link": "https://www.oost.nl/nieuws/3727964/dakloosheid-regio-deventer-groter-dan-zichtbaar-veel-blijft-buiten-beeld",
+                    "publishedDate": "09/12/2026 06:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -792,19 +808,43 @@
             "title": "Huisarts die geschorst werd om alcoholprobleem, doet voor het eerst haar verhaal - De Gelderlander",
             "link": "https://www.gelderlander.nl/binnenland/huisarts-die-geschorst-werd-om-alcoholprobleem-doet-voor-het-eerst-haar-verhaal-ik-schaamde-me-kapot~ab743943/",
             "publishedDate": "08/12/2026 22:21",
-            "source": "ad.nl, gelderlander.nl",
+            "source": "ad.nl, cedarnews.net, drimble.nl, gelderlander.nl, nrc.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Huisarts die geschorst werd om alcoholprobleem, doet voor het eerst haar verhaal - AD",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/albrandswaard/huisarts-die-geschorst-werd-om-alcoholprobleem-doet-voor-het-eerst-haar-verhaal-ik-schaamde-me-kapot~ab743943/",
                     "publishedDate": "08/12/2026 21:03"
+                },
+                {
+                    "title": "Huisarts met alcoholprobleem heeft spijt en wil weer aan het werk, inspectie eist beroepsverbod - AD",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/albrandswaard/huisarts-met-alcoholprobleem-heeft-spijt-en-wil-weer-aan-het-werk-inspectie-eist-beroepsverbod~ab743943/",
+                    "publishedDate": "08/12/2026 20:48"
+                },
+                {
+                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan \u00b4stress en paniek\u00b4, de inspectie vindt ... - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/binnenlands-nieuws/108844992/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress-en-paniek-de-inspectie-vindt-dat-ze-de-schuld-afschuift.html",
+                    "publishedDate": "08/12/2026 19:49"
+                },
+                {
+                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan 'stress en paniek' - Cedar News",
+                    "source": "cedarnews.net",
+                    "link": "https://cedarnews.net/nederlands/1255689/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress/",
+                    "publishedDate": "08/12/2026 19:42"
+                },
+                {
+                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan 'stress en paniek', de inspectie vindt dat ... - NRC",
+                    "source": "nrc.nl",
+                    "link": "https://www.nrc.nl/nieuws/2026/12/08/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress-en-paniek-de-inspectie-vindt-dat-ze-de-schuld-afschuift-a4943314",
+                    "publishedDate": "08/12/2026 19:17"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Girls' Trip: Zo krijg je pillen van Vicki in Grand Theft Auto 6 - games.gg",
@@ -911,36 +951,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Huisarts met alcoholprobleem heeft spijt en wil weer aan het werk, inspectie eist beroepsverbod - AD",
-            "link": "https://www.ad.nl/albrandswaard/huisarts-met-alcoholprobleem-heeft-spijt-en-wil-weer-aan-het-werk-inspectie-eist-beroepsverbod~ab743943/",
-            "publishedDate": "08/12/2026 20:48",
-            "source": "ad.nl, cedarnews.net, drimble.nl, nrc.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan \u00b4stress en paniek\u00b4, de inspectie vindt ... - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/binnenlands-nieuws/108844992/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress-en-paniek-de-inspectie-vindt-dat-ze-de-schuld-afschuift.html",
-                    "publishedDate": "08/12/2026 19:49"
-                },
-                {
-                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan 'stress en paniek' - Cedar News",
-                    "source": "cedarnews.net",
-                    "link": "https://cedarnews.net/nederlands/1255689/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress/",
-                    "publishedDate": "08/12/2026 19:42"
-                },
-                {
-                    "title": "Geschorste huisarts wijt haar alcoholprobleem aan 'stress en paniek', de inspectie vindt dat ... - NRC",
-                    "source": "nrc.nl",
-                    "link": "https://www.nrc.nl/nieuws/2026/12/08/geschorste-huisarts-wijt-haar-alcoholprobleem-aan-stress-en-paniek-de-inspectie-vindt-dat-ze-de-schuld-afschuift-a4943314",
-                    "publishedDate": "08/12/2026 19:17"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Breed verzet tegen sluiting huisartsenspoedpost in Hengelo | Regio | De Gelderlander.nl",
@@ -1510,44 +1520,33 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief publicatie Europese geneesmiddelenregelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/eb884bae-fba3-482a-b53c-7d1308ece794",
                     "publishedDate": "08/12/2026 14:05"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Financi\u00eble impactanalyse EU-regelgeving",
-            "link": "https://open.overheid.nl/details/ff9a6ea5-dc9b-4465-af16-603a2db2dc7c",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Financi\u00eble impactanalyse EU-regelgeving",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ff9a6ea5-dc9b-4465-af16-603a2db2dc7c",
+                    "publishedDate": "08/12/2026 14:05"
+                },
                 {
                     "title": "Bijlage bij Financi\u00eble impactanalyse EU-regelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/070987a3-e94d-4424-b42c-ebbabf92769d",
                     "publishedDate": "08/12/2026 14:05"
+                },
+                {
+                    "title": "Overzicht implementatietermijnen en bijbehorende maatregelen Europese geneesmiddelenregelgeving",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
+                    "publishedDate": "08/12/2026 14:05"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overzicht implementatietermijnen en bijbehorende maatregelen Europese geneesmiddelenregelgeving",
-            "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1747,7 +1746,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
@@ -1760,23 +1759,23 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ab5cc2d4-176f-484c-9b88-9ca66974e09c",
                     "publishedDate": "07/12/2026 15:38"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoek leeftijd donoren",
-            "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
-            "publishedDate": "08/12/2026 10:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Onderzoek leeftijd donoren",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
+                    "publishedDate": "08/12/2026 10:05"
+                },
                 {
                     "title": "Onderzoek Cdkb naar leeftijd donoren",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
+                    "publishedDate": "07/12/2026 15:38"
+                },
+                {
+                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
                     "publishedDate": "07/12/2026 15:38"
                 }
             ],
@@ -1922,12 +1921,36 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6d4a9908-df18-4b69-98e5-c1a6a3475c3d",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Monitor Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
                     "publishedDate": "07/12/2026 16:33"
                 }
             ],
@@ -1937,61 +1960,6 @@
             "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
             "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
             "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
-            "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
-            "publishedDate": "07/12/2026 15:38",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
