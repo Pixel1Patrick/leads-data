@@ -1,6 +1,30 @@
 {
     "artikelen": [
         {
+            "title": "In zijn superstrakke schema maakt Rob Jetten in Zwolle natuurlijk tijd voor een selfie | Regio",
+            "link": "https://www.destentor.nl/zwolle/in-zijn-superstrakke-schema-maakt-rob-jetten-in-zwolle-natuurlijk-tijd-voor-een-selfie~ab42b172/",
+            "publishedDate": "09/12/2026 16:53",
+            "source": "destentor.nl, oost.nl, stadindex.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "In zijn superstrakke schema maakt Rob Jetten in Zwolle natuurlijk tijd voor een selfie",
+                    "source": "stadindex.nl",
+                    "link": "https://www.stadindex.nl/zwolle/3642666-in-zijn-superstrakke-schema-maakt-rob-jetten-in-zwolle-natuurlijk-tijd-voor-een-selfie",
+                    "publishedDate": "09/12/2026 13:31"
+                },
+                {
+                    "title": "Premier Jetten praat met Zwols gezin over jeugdhulp in de praktijk - RTV Oost",
+                    "source": "oost.nl",
+                    "link": "https://www.oost.nl/nieuws/3728615/premier-jetten-praat-met-zwols-gezin-over-jeugdhulp-in-de-praktijk",
+                    "publishedDate": "09/12/2026 16:12"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Artsen komen met medicijn tegen 'consultitis' om onnodig overleg met collega's te verminderen",
             "link": "https://www.bndestem.nl/binnenland/artsen-komen-met-medicijn-tegen-consultitis-om-onnodig-overleg-met-collegas-te-verminderen~a7e49564/",
             "publishedDate": "09/12/2026 16:33",
@@ -268,11 +292,36 @@
             "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
             "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
             "publishedDate": "09/12/2026 14:52",
-            "source": "fnv.nl",
+            "source": "cnv.nl, fnv.nl, nu91.nl, parnassiagroep.nl",
             "category": "Vakbonden",
             "feed_label": "FNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 6,
+            "extra_bronnen": [
+                {
+                    "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
+                    "publishedDate": "09/12/2026 09:09"
+                },
+                {
+                    "title": "GGZ in actie op 10 december voor betere cao - CNV",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
+                    "publishedDate": "09/12/2026 01:39"
+                },
+                {
+                    "title": "Actiedag op donderdag 10 december",
+                    "source": "parnassiagroep.nl",
+                    "link": "https://www.parnassiagroep.nl/w/actiedag-op-donderdag-10-december",
+                    "publishedDate": "08/12/2026 15:02"
+                },
+                {
+                    "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
+                    "publishedDate": "08/12/2026 10:05"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -311,6 +360,35 @@
             "source": "aruba.nu",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Hollands Kroon zoekt nieuwe uitvoerder voor jeugdhulp en Wmo vanaf 2028 - Noordkop247",
+            "link": "https://noordkop247.nl/nieuws/hollands-kroon-zoekt-nieuwe-uitvoerder-voor-jeugdhulp-en-wmo-vanaf-2028/",
+            "publishedDate": "09/12/2026 14:36",
+            "source": "drimble.nl, noordkop247.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Hollands Kroon zoekt nieuwe uitvoerder voor jeugdhulp en Wmo vanaf 2028 | Noordkop",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-holland/noordkop/108852969/hollands-kroon-zoekt-nieuwe-uitvoerder-voor-jeugdhulp-en-wmo-vanaf-2028.html",
+                    "publishedDate": "09/12/2026 12:54"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamer wil andere financiering hoogspecialistische jeugdhulp - PONT Zorg&amp;Sociaal",
+            "link": "https://sociaalweb.nl/nieuws/kamer-wil-andere-financiering-hoogspecialistische-jeugdhulp/",
+            "publishedDate": "09/12/2026 14:35",
+            "source": "sociaalweb.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -454,7 +532,7 @@
             "source": "brabantscentrum.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -726,17 +804,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
-            "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
-            "publishedDate": "09/12/2026 09:09",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Stand.nl: 'Er moet een andere aanpak komen voor dakloosheid' | NPO Radio 1",
             "link": "https://www.nporadio1.nl/nieuws/stand-nl/f4b5521f-6e7f-4c5a-b064-c454d5763ba8/stand-nl-er-moet-een-andere-aanpak-komen-voor-dakloosheid",
             "publishedDate": "09/12/2026 08:44",
@@ -909,17 +976,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "GGZ in actie op 10 december voor betere cao - CNV",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
-            "publishedDate": "09/12/2026 01:39",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Cubanen vluchten het bos in bij gewapende overval in goudwinningsgebied Chille Pasie",
@@ -1194,12 +1250,37 @@
             "title": "Breed verzet tegen sluiting huisartsenspoedpost in Hengelo | Regio | De Gelderlander.nl",
             "link": "https://www.gelderlander.nl/enschede/breed-verzet-tegen-sluiting-huisartsenspoedpost-in-hengelo~af077959/",
             "publishedDate": "08/12/2026 19:34",
-            "source": "gelderlander.nl",
+            "source": "destentor.nl, gelderlander.nl, nl.headtopics.com, oost.nl",
             "category": "Regionale Media",
             "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Boosheid en zorgen om dreigende sluiting huisartsenpost Hengelo: SP voert actie",
+                    "source": "oost.nl",
+                    "link": "https://www.oost.nl/amp/nieuws/3727810/boosheid-en-zorgen-om-dreigende-sluiting-huisartsenpost-hengelo-sp-voert-actie",
+                    "publishedDate": "08/12/2026 12:13"
+                },
+                {
+                    "title": "SP start handtekeningenactie tegen sluiting huisartsenpost Hengelo - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/sp-start-handtekeningenactie-tegen-sluiting-huisartsenpost-90553589",
+                    "publishedDate": "08/12/2026 12:08"
+                },
+                {
+                    "title": "Actie SP tegen sluiting huisartsenpost Hengelo, gemeente niet blij met besluit - RTV Oost",
+                    "source": "oost.nl",
+                    "link": "https://www.oost.nl/nieuws/3727810/actie-sp-tegen-sluiting-huisartsenpost-hengelo-gemeente-niet-blij-met-besluit",
+                    "publishedDate": "08/12/2026 11:33"
+                },
+                {
+                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
+                    "publishedDate": "08/12/2026 11:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Staken bij Sanquin, wat betekent dit voor jou?",
@@ -1458,17 +1539,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Aantal vrouwelijke hoogleraren aan umc's stijgt verder. VUmc opnieuw koploper",
-            "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/nieuwsartikel/aantal-vrouwelijke-hoogleraren-aan-umcs-stijgt-verder.-vumc-opnieuw-koploper",
-            "publishedDate": "08/12/2026 16:34",
-            "source": "medischcontact.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Eigenaresse vecht oordeel over De Beuk Staete aan: 'Ik wil mijn naam zuiveren' - RTV Oost",
             "link": "https://www.oost.nl/nieuws/3727933/eigenaresse-vecht-oordeel-over-de-beuk-staete-aan-ik-wil-mijn-naam-zuiveren",
             "publishedDate": "08/12/2026 16:32",
@@ -1577,56 +1647,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Oncoloog Luc van Lonkhuijzen in bestuur RPJ - TabakNee",
-            "link": "https://www.tabaknee.nl/nieuws/item/3622-oncoloog-luc-van-lonkhuijzen-in-bestuur-rpj",
-            "publishedDate": "08/12/2026 15:07",
-            "source": "tabaknee.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Prinses Claire viert 5-jarig bestaan bekroonde vzw 2GO: \u201cDankzij mijn rijbewijs heb ik ...",
             "link": "https://www.gva.be/regio/antwerpen/rivierenland/lier/prinses-claire-viert-5-jarig-bestaan-bekroonde-vzw-2go-dankzij-mijn-rijbewijs-heb-ik-jobzekerheid-gevonden/165699860.html",
             "publishedDate": "08/12/2026 15:04",
             "source": "gva.be",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Actiedag op donderdag 10 december",
-            "link": "https://www.parnassiagroep.nl/w/actiedag-op-donderdag-10-december",
-            "publishedDate": "08/12/2026 15:02",
-            "source": "parnassiagroep.nl",
-            "category": "Zorgaanbieders - GGZ",
-            "feed_label": "Parnassia",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Conflicten versterken opmars van multiresistente ziekteverwekkers Wetenschappers ... - Drimble",
-            "link": "https://drimble.nl/regio/gelderland/nijmegen/108839620/conflicten-versterken-opmars-van-multiresistente-ziekteverwekkers-wetenschappers-presenteren-concrete-aanpak-van-resistentie.html",
-            "publishedDate": "08/12/2026 14:39",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Streeklaboratorium draagt taken over aan Amsterdam UMC",
-            "link": "https://www.ggd.amsterdam.nl/streeklaboratorium-draagt-taken-over-aan-amsterdam-umc",
-            "publishedDate": "08/12/2026 14:32",
-            "source": "ggd.amsterdam.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1741,47 +1767,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Stress en het morele kompas van militairen - UMC Utrecht",
-            "link": "https://www.umcutrecht.nl/nieuws/wat-doet-stress-met-het-morele-kompas-van-militairen",
-            "publishedDate": "08/12/2026 13:15",
-            "source": "umcutrecht.nl",
-            "category": "Zorgaanbieders",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Boosheid en zorgen om dreigende sluiting huisartsenpost Hengelo: SP voert actie",
-            "link": "https://www.oost.nl/amp/nieuws/3727810/boosheid-en-zorgen-om-dreigende-sluiting-huisartsenpost-hengelo-sp-voert-actie",
-            "publishedDate": "08/12/2026 12:13",
-            "source": "destentor.nl, nl.headtopics.com, oost.nl",
-            "category": "Overig",
-            "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "SP start handtekeningenactie tegen sluiting huisartsenpost Hengelo - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/sp-start-handtekeningenactie-tegen-sluiting-huisartsenpost-90553589",
-                    "publishedDate": "08/12/2026 12:08"
-                },
-                {
-                    "title": "Actie SP tegen sluiting huisartsenpost Hengelo, gemeente niet blij met besluit - RTV Oost",
-                    "source": "oost.nl",
-                    "link": "https://www.oost.nl/nieuws/3727810/actie-sp-tegen-sluiting-huisartsenpost-hengelo-gemeente-niet-blij-met-besluit",
-                    "publishedDate": "08/12/2026 11:33"
-                },
-                {
-                    "title": "Wim Gaalman stroopt opnieuw de mouwen op: 'Huisartsenpost Hengelo moet blijven'",
-                    "source": "destentor.nl",
-                    "link": "https://www.destentor.nl/hengelo/wim-gaalman-stroopt-opnieuw-de-mouwen-op-huisartsenpost-hengelo-moet-blijven~a44b55bc/",
-                    "publishedDate": "08/12/2026 11:00"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Dertig bedden per dag bezet door pati\u00ebnten die al weg hadden gemoeten - Drimble",
             "link": "https://drimble.nl/regio/noord-brabant/breda/108835430/dertig-bedden-per-dag-bezet-door-patienten-die-al-weg-hadden-gemoeten-zo-wil-amphia-dat-samen-met-ouderenzorg-aanpakken.html",
             "publishedDate": "08/12/2026 11:09",
@@ -1838,17 +1823,6 @@
                 }
             ],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
-            "publishedDate": "08/12/2026 10:05",
-            "source": "cnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
