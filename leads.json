@@ -996,9 +996,22 @@
             "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Openbaar Ministerie over rechtszaak Overasselt: 'Kopgroep verdacht van moord' - De Gelderlander",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/play/productie/openbaar-ministerie-over-rechtszaak-overasselt-15275553?destination=midform",
+                    "publishedDate": "08/12/2026 14:24"
+                },
+                {
+                    "title": "Overasselt3 - De Gelderlander",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/videos/productie/overasselt3-15274328",
+                    "publishedDate": "08/12/2026 11:56"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "D66 stelt vragen over misstanden in zorginstellingen | Tweede Kamer der Staten-Generaal",
@@ -1117,8 +1130,15 @@
             "source": "gva.be",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Prinses Claire viert vijfjarig bestaan van bekroonde vzw 2GO, die jongeren met een beperkt ... - GVA",
+                    "source": "gva.be",
+                    "link": "https://www.gva.be/regio/antwerpen/rivierenland/lier/prinses-claire-viert-vijfjarig-bestaan-van-bekroonde-vzw-2go-die-jongeren-met-een-beperkt-budget-aan-een-rijbewijs-helpt-dankzij-mijn-rijbewijs-heb-ik-jobzekerheid-gevonden/165699860.html",
+                    "publishedDate": "08/12/2026 07:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1160,17 +1180,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Openbaar Ministerie over rechtszaak Overasselt: 'Kopgroep verdacht van moord' - De Gelderlander",
-            "link": "https://www.gelderlander.nl/play/productie/openbaar-ministerie-over-rechtszaak-overasselt-15275553?destination=midform",
-            "publishedDate": "08/12/2026 14:24",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Laatste bezoek aan huis van ex-vriend in Boxtel werd vrouw (66) fataal, zoon van verdachte ...",
@@ -1375,17 +1384,6 @@
             "source": "ed.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overasselt3 - De Gelderlander",
-            "link": "https://www.gelderlander.nl/videos/productie/overasselt3-15274328",
-            "publishedDate": "08/12/2026 11:56",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1626,17 +1624,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Prinses Claire viert vijfjarig bestaan van bekroonde vzw 2GO, die jongeren met een beperkt ... - GVA",
-            "link": "https://www.gva.be/regio/antwerpen/rivierenland/lier/prinses-claire-viert-vijfjarig-bestaan-van-bekroonde-vzw-2go-die-jongeren-met-een-beperkt-budget-aan-een-rijbewijs-helpt-dankzij-mijn-rijbewijs-heb-ik-jobzekerheid-gevonden/165699860.html",
-            "publishedDate": "08/12/2026 07:01",
-            "source": "gva.be",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "De Dokter: volgende week bij jou op de mat",
             "link": "https://www.lhv.nl/nieuws/de-dokter-volgende-week-bij-jou-op-de-mat/",
             "publishedDate": "08/12/2026 05:28",
@@ -1818,57 +1805,38 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Monitor Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
+                    "publishedDate": "07/12/2026 16:33"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
             "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
             "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
             "publishedDate": "07/12/2026 16:33",
             "source": "open.overheid.nl",
             "category": "VWS",
