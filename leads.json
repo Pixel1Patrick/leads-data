@@ -1,25 +1,20 @@
 {
     "artikelen": [
         {
-            "title": "Ons nieuwe LAD-magazine is uit",
-            "link": "https://www.lad.nl/nieuw-lad-magazine-december-2026/",
-            "publishedDate": "10/12/2026 08:28",
-            "source": "lad.nl",
-            "category": "Vakbonden",
-            "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Landelijke stakedag in de ggz, ook bij Dimence Groep | Gezondheidszorg - Head Topics",
-            "link": "https://nl.headtopics.com/news/landelijke-stakedag-in-de-ggz-ook-bij-dimence-groep-90612121",
-            "publishedDate": "10/12/2026 08:00",
-            "source": "ad.nl, assenstad.nl, cnv.nl, fnv.nl, gelderlander.nl, nl.headtopics.com, oost.nl, rtvdrenthe.nl",
+            "title": "[GGZ] Acties in ggz-instellingen rondom cao",
+            "link": "https://www.denederlandseggz.nl/nieuws/2026/acties-in-ggz-instellingen-rondom-cao",
+            "publishedDate": "10/12/2026 08:34",
+            "source": "ad.nl, assenstad.nl, cnv.nl, denederlandseggz.nl, fnv.nl, gelderlander.nl, nl.headtopics.com, oost.nl, rtvdrenthe.nl",
             "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 10,
+            "feed_label": "Nederlandse ggz",
+            "duplicate_count": 11,
             "extra_bronnen": [
+                {
+                    "title": "Landelijke stakedag in de ggz, ook bij Dimence Groep | Gezondheidszorg - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/landelijke-stakedag-in-de-ggz-ook-bij-dimence-groep-90612121",
+                    "publishedDate": "10/12/2026 08:00"
+                },
                 {
                     "title": "Vandaag is de eerste ggz-staking in 30 jaar, ook acties bij Dimence - RTV Oost",
                     "source": "oost.nl",
@@ -76,6 +71,17 @@
                 }
             ],
             "belangrijkheid": 1
+        },
+        {
+            "title": "Ons nieuwe LAD-magazine is uit",
+            "link": "https://www.lad.nl/nieuw-lad-magazine-december-2026/",
+            "publishedDate": "10/12/2026 08:28",
+            "source": "lad.nl",
+            "category": "Vakbonden",
+            "feed_label": "LAD (vakbond)",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Leegloop bij huisartsenpraktijk Feanstate Heerenveen: drie huisartsen en praktijkondersteuner weg",
@@ -235,10 +241,10 @@
             "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad - Ditjes en Datjes",
             "link": "https://www.ditjesendatjes.nl/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad",
             "publishedDate": "10/12/2026 01:51",
-            "source": "ditjesendatjes.nl, gooieneemlander.nl, margriet.nl, zeelandnet.nl",
+            "source": "ditjesendatjes.nl, gooieneemlander.nl, zeelandnet.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad - ZeelandNet",
@@ -251,12 +257,6 @@
                     "source": "gooieneemlander.nl",
                     "link": "https://www.gooieneemlander.nl/binnenland/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad/165822675.html",
                     "publishedDate": "09/12/2026 14:07"
-                },
-                {
-                    "title": "NOS-presentator Jeroen Overbeek op 60-jarige leeftijd overleden - Margriet",
-                    "source": "margriet.nl",
-                    "link": "https://www.margriet.nl/actueel/nos-presentator-jeroen-overbeek-overleden~3fb2a04",
-                    "publishedDate": "09/12/2026 19:25"
                 }
             ],
             "belangrijkheid": 0
@@ -773,6 +773,17 @@
             "source": "omroepbrabant.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "NOS-presentator Jeroen Overbeek op 60-jarige leeftijd overleden - Margriet",
+            "link": "https://www.margriet.nl/actueel/nos-presentator-jeroen-overbeek-overleden~3fb2a04",
+            "publishedDate": "09/12/2026 19:25",
+            "source": "margriet.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
