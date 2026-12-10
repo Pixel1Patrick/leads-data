@@ -218,33 +218,53 @@
             "title": "Actualiteiten over Rioolwateronderzoek - RIVM",
             "link": "https://www.rivm.nl/rioolwateronderzoek/actualiteiten-over-rioolwateronderzoek",
             "publishedDate": "09/12/2026 22:06",
-            "source": "rivm.nl",
+            "source": "postcovidnl.nl, rivm.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Rioolwateronderzoek voor COVID-19 stopt vanaf 1 januari 2027 | PostCovid NL",
+                    "source": "postcovidnl.nl",
+                    "link": "https://www.postcovidnl.nl/gesprek/rioolwateronderzoek-voor-covid-19-stopt-vanaf-1-januari-2027",
+                    "publishedDate": "09/12/2026 16:16"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "AI helpt artsen met opstellen op-maat-gemaakt bestralingsplan bij baarmoederhalskanker",
+            "link": "https://www.cwi.nl/nl/nieuws/ai-helpt-artsen-met-opstellen-op-maat-gemaakt-bestralingsplan-bij-baarmoederhalskanker/",
+            "publishedDate": "09/12/2026 22:01",
+            "source": "cwi.nl, lumc.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "AI helpt artsen bij het opstellen van een-op-maat-gemaakt bestralingsplan bij baarmoederhalskanker",
+                    "source": "lumc.nl",
+                    "link": "https://www.lumc.nl/actueel/2026/ai-helpt-bij-opstellen-op-maat-gemaakt-bestralingsplan-baarmoederhalskanker/",
+                    "publishedDate": "09/12/2026 16:04"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
             "title": "GGZ-actie raakt teams in Assen en Emmen, spoedzorg gaat door - Assenstad.nl",
             "link": "https://www.assenstad.nl/assen/15122-ggz-actie-raakt-teams-in-assen-en-emmen-spoedzorg-gaat-door",
             "publishedDate": "09/12/2026 21:44",
-            "source": "assenstad.nl",
+            "source": "assenstad.nl, haarlemsdagblad.nl, nl.headtopics.com, rtvdrenthe.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - Head Topics",
-            "link": "https://nl.headtopics.com/news/grootste-ggz-staking-ooit-heeft-gevolgen-afspraken-worden-90601517",
-            "publishedDate": "09/12/2026 21:25",
-            "source": "haarlemsdagblad.nl, nl.headtopics.com, rtvdrenthe.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/grootste-ggz-staking-ooit-heeft-gevolgen-afspraken-worden-90601517",
+                    "publishedDate": "09/12/2026 21:25"
+                },
                 {
                     "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - RTV Drenthe",
                     "source": "rtvdrenthe.nl",
@@ -453,18 +473,11 @@
             "title": "Voetganger geschept door auto in Bemmel, gewond naar het ziekenhuis - De Gelderlander",
             "link": "https://www.gelderlander.nl/112-nieuws-lingewaard/voetganger-geschept-door-auto-in-bemmel-gewond-naar-het-ziekenhuis~a13fc5a5/",
             "publishedDate": "09/12/2026 19:33",
-            "source": "gelderlander.nl, omroepbrabant.nl",
+            "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Oudere vrouw gewond na tik van auto in Kaatsheuvel - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6038112/oudere-vrouw-gewond-na-tik-van-auto-in-kaatsheuvel",
-                    "publishedDate": "09/12/2026 19:28"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -484,6 +497,17 @@
             "publishedDate": "09/12/2026 19:29",
             "source": "telegraaf.nl",
             "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Oudere vrouw gewond na tik van auto in Kaatsheuvel - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/6038112/oudere-vrouw-gewond-na-tik-van-auto-in-kaatsheuvel",
+            "publishedDate": "09/12/2026 19:28",
+            "source": "omroepbrabant.nl",
+            "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
@@ -628,12 +652,19 @@
             "title": "Griep en corona verspreiden zich: aantal zieken neemt snel toe | Hart van Nederland",
             "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griep-en-corona-verspreiden-zich-aantal-zieken-neemt-snel-toe",
             "publishedDate": "09/12/2026 18:05",
-            "source": "hartvannederland.nl",
+            "source": "hartvannederland.nl, rivm.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
+                    "publishedDate": "09/12/2026 14:31"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Duurste basisverzekering kost meer dan basisverzekering met een uitgebreid aanvullend pakket",
@@ -881,34 +912,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Rioolwateronderzoek voor COVID-19 stopt vanaf 1 januari 2027 | PostCovid NL",
-            "link": "https://www.postcovidnl.nl/gesprek/rioolwateronderzoek-voor-covid-19-stopt-vanaf-1-januari-2027",
-            "publishedDate": "09/12/2026 16:16",
-            "source": "postcovidnl.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Valse mail namens VGZ met betalingskenmerk '60005324093': betaal niet zomaar \u20ac156,25 ...",
             "link": "https://opgelicht.avrotros.nl/alerts/valse-mail-namens-vgz-met-betalingskenmerk-60005324093-betaal-niet-zomaar-15625-via-ideal-wero-20695",
             "publishedDate": "09/12/2026 16:07",
             "source": "opgelicht.avrotros.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "AI helpt artsen bij het opstellen van een-op-maat-gemaakt bestralingsplan bij baarmoederhalskanker",
-            "link": "https://www.lumc.nl/actueel/2026/ai-helpt-bij-opstellen-op-maat-gemaakt-bestralingsplan-baarmoederhalskanker/",
-            "publishedDate": "09/12/2026 16:04",
-            "source": "lumc.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -961,22 +970,16 @@
             "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad - ZeelandNet",
             "link": "https://www.zeelandnet.nl/nieuws/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad",
             "publishedDate": "09/12/2026 15:22",
-            "source": "gooieneemlander.nl, tweedekamer.nl, zeelandnet.nl",
+            "source": "gooieneemlander.nl, zeelandnet.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad | De Gooi",
                     "source": "gooieneemlander.nl",
                     "link": "https://www.gooieneemlander.nl/binnenland/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad/165822675.html",
                     "publishedDate": "09/12/2026 14:07"
-                },
-                {
-                    "title": "Schriftelijke vragen : Het artikel 'Personeel zorginstelling slaat en schopt bewoners maandenlang",
-                    "source": "tweedekamer.nl",
-                    "link": "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z27985&did=2026D64866",
-                    "publishedDate": "09/12/2026 14:38"
                 }
             ],
             "belangrijkheid": 0
@@ -986,6 +989,17 @@
             "link": "https://www.oost.nl/amp/nieuws/3728694/bewoners-zorgcentrum-de-posten-in-enschede-hebben-al-week-lang-geen-warm-water",
             "publishedDate": "09/12/2026 15:14",
             "source": "oost.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Schriftelijke vragen : Het artikel 'Personeel zorginstelling slaat en schopt bewoners maandenlang",
+            "link": "https://www.tweedekamer.nl/kamerstukken/kamervragen/detail?id=2026Z27985&did=2026D64866",
+            "publishedDate": "09/12/2026 14:38",
+            "source": "tweedekamer.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
@@ -1025,30 +1039,25 @@
             "title": "Lokaal Bestuur Geraardsbergen werkt verder aan beleid ouderenzorg",
             "link": "https://www.geraardsbergen.be/lokaal-bestuur-geraardsbergen-werkt-verder-aan-beleid-ouderenzorg",
             "publishedDate": "09/12/2026 14:32",
-            "source": "geraardsbergen.be, persinfo.org",
+            "source": "geraardsbergen.be, nuus.be, persinfo.org",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Geraardsbergen werkt verder aan toekomstgericht beleid voor ouderenzorg - Persinfo.org",
                     "source": "persinfo.org",
                     "link": "https://www.persinfo.org/nl/nieuws/artikel/geraardsbergen-werkt-verder-aan-toekomstgericht-beleid-voor-ouderenzorg/67509",
                     "publishedDate": "09/12/2026 10:36"
+                },
+                {
+                    "title": "Geraardsbergen zoekt (priv\u00e9)partners voor toekomst van Denderoord en De Populier",
+                    "source": "nuus.be",
+                    "link": "https://www.nuus.be/2026/12/09/geraardsbergen-zoekt-privepartners-voor-toekomst-van-denderoord-en-de-populier/",
+                    "publishedDate": "09/12/2026 10:16"
                 }
             ],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
-            "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
-            "publishedDate": "09/12/2026 14:31",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Twee praktijkstages van Slingeland Ziekenhuis uitgeroepen tot beste van de opleidingsregio",
@@ -1178,17 +1187,6 @@
             "source": "cvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Geraardsbergen zoekt (priv\u00e9)partners voor toekomst van Denderoord en De Populier",
-            "link": "https://www.nuus.be/2026/12/09/geraardsbergen-zoekt-privepartners-voor-toekomst-van-denderoord-en-de-populier/",
-            "publishedDate": "09/12/2026 10:16",
-            "source": "nuus.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
