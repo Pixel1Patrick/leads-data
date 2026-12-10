@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Duitsland krijgt nieuwe donorwet: iedereen is donor, tenzij je bezwaar maakt - NOS",
+            "link": "https://nos.nl/artikel/2643127-duitsland-krijgt-nieuwe-donorwet-iedereen-is-donor-tenzij-je-bezwaar-maakt",
+            "publishedDate": "10/12/2026 10:54",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Vandaag Inside-bargast Arend Jan Boekestijn dankbaar voor adequaat handelen ...",
             "link": "https://www.rtl.nl/boulevard/artikel/5669815/arend-jan-boekestijn-dankbaar-voor-adequaat-handelen-zorgpersoneel-na",
             "publishedDate": "10/12/2026 10:19",
@@ -888,17 +899,6 @@
             "source": "demorgen.be",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Voetganger geschept door auto in Bemmel, gewond naar het ziekenhuis - De Gelderlander",
-            "link": "https://www.gelderlander.nl/112-nieuws-lingewaard/voetganger-geschept-door-auto-in-bemmel-gewond-naar-het-ziekenhuis~a13fc5a5/",
-            "publishedDate": "09/12/2026 19:33",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1921,7 +1921,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
@@ -1936,21 +1936,27 @@
                     "publishedDate": "07/12/2026 15:38"
                 },
                 {
-                    "title": "Onderzoek leeftijd donoren",
+                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
                     "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
-                    "publishedDate": "08/12/2026 10:05"
-                },
+                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
+                    "publishedDate": "07/12/2026 15:38"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Onderzoek leeftijd donoren",
+            "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
+            "publishedDate": "08/12/2026 10:05",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Onderzoek Cdkb naar leeftijd donoren",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
-                    "publishedDate": "07/12/2026 15:38"
-                },
-                {
-                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
                     "publishedDate": "07/12/2026 15:38"
                 }
             ],
