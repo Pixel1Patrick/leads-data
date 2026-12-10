@@ -624,7 +624,7 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -777,11 +777,17 @@
             "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig | Binnenlands nieuws",
             "link": "https://drimble.nl/binnenlands-nieuws/108865287/ziekenhuizen-melden-minder-calamiteiten-oorzaak-niet-eenduidig.html",
             "publishedDate": "10/12/2026 14:16",
-            "source": "drimble.nl, igj.nl",
+            "source": "blikopnieuws.nl, drimble.nl, igj.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
+                {
+                    "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig - Blik op nieuws",
+                    "source": "blikopnieuws.nl",
+                    "link": "https://www.blikopnieuws.nl/gezondheid/311810/ziekenhuizen-melden-minder-calamiteiten-oorzaak-niet-eenduidig.html",
+                    "publishedDate": "10/12/2026 14:04"
+                },
                 {
                     "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig",
                     "source": "igj.nl",
@@ -1182,6 +1188,17 @@
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Jetten onder de indruk van Zwolse aanpak jeugdhulp: `Kan voorbeeld zijn` | Zwolle",
+            "link": "https://drimble.nl/regio/overijssel/zwolle/108858277/jetten-onder-de-indruk-van-zwolse-aanpak-jeugdhulp-kan-voorbeeld-zijn.html",
+            "publishedDate": "10/12/2026 11:16",
+            "source": "drimble.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1653,17 +1670,6 @@
             "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Jetten onder de indruk van Zwolse aanpak jeugdhulp: `Kan voorbeeld zijn` | Zwolle",
-            "link": "https://drimble.nl/regio/overijssel/zwolle/108858277/jetten-onder-de-indruk-van-zwolse-aanpak-jeugdhulp-kan-voorbeeld-zijn.html",
-            "publishedDate": "09/12/2026 23:16",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
