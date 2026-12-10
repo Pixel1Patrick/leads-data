@@ -1,14 +1,32 @@
 {
     "artikelen": [
         {
+            "title": "Risicogerichte handhaving en geen verzuimboetes bij schijnzelfstandigheid tot Zelfstandigenwet",
+            "link": "https://www.lhv.nl/nieuws/risicogerichte-handhaving-en-geen-verzuimboetes-bij-schijnzelfstandigheid-tot-zelfstandigenwet/",
+            "publishedDate": "10/12/2026 13:35",
+            "source": "lhv.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "LHV Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "GGZ-verpleegkundige Glenn staakt vandaag: 'Goede afspraken zijn belangrijk' - in Brabant",
             "link": "https://www.omroepbrabant.nl/nieuws/6035820/ggz-verpleegkundige-glenn-staakt-vandaag-goede-afspraken-zijn-belangrijk",
             "publishedDate": "10/12/2026 12:07",
-            "source": "omroepbrabant.nl",
+            "source": "omroepbrabant.nl, veluwefm.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Ggz-medewerkers op Noord-Veluwe voeren actie voor betere cao",
+                    "source": "veluwefm.nl",
+                    "link": "https://veluwefm.nl/ggz-medewerkers-op-noord-veluwe-voeren-actie-voor-betere-cao/",
+                    "publishedDate": "10/12/2026 11:40"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -18,17 +36,6 @@
             "source": "umcutrecht.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Ggz-medewerkers op Noord-Veluwe voeren actie voor betere cao",
-            "link": "https://veluwefm.nl/ggz-medewerkers-op-noord-veluwe-voeren-actie-voor-betere-cao/",
-            "publishedDate": "10/12/2026 11:40",
-            "source": "veluwefm.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -212,15 +219,8 @@
             "source": "unia.be",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Eerste barometer van de mensenrechten: kloof tussen rechten en\u2026 - Unia",
-                    "source": "unia.be",
-                    "link": "https://www.unia.be/nl/actua/eerste-barometer-van-de-mensenrechten-in-belgie",
-                    "publishedDate": "10/12/2026 08:52"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -274,6 +274,17 @@
             "source": "radiomig.be",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eerste barometer van de mensenrechten: kloof tussen rechten en\u2026 - Unia",
+            "link": "https://www.unia.be/nl/actua/eerste-barometer-van-de-mensenrechten-in-belgie",
+            "publishedDate": "10/12/2026 08:52",
+            "source": "unia.be",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2086,7 +2097,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
@@ -2098,6 +2109,12 @@
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Nieuwe gegevens over donorconceptie in het (recente) verleden",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ab5cc2d4-176f-484c-9b88-9ca66974e09c",
+                    "publishedDate": "07/12/2026 15:38"
+                },
+                {
+                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
                     "publishedDate": "07/12/2026 15:38"
                 }
             ],
@@ -2254,12 +2271,18 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 7,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6d4a9908-df18-4b69-98e5-c1a6a3475c3d",
+                    "publishedDate": "07/12/2026 16:33"
+                },
+                {
+                    "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
                     "publishedDate": "07/12/2026 16:33"
                 },
                 {
@@ -2287,28 +2310,6 @@
                     "publishedDate": "07/12/2026 16:33"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kansen voor meer herbruikbare hulpmiddelen in de zorg - Analyse van opschalingsrichtingen voor wasserij- en sterilisatie-faciliteiten",
-            "link": "https://open.overheid.nl/details/c7df7205-8d76-4713-9b0f-ccd6edde9ed9",
-            "publishedDate": "07/12/2026 16:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
-            "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
-            "publishedDate": "07/12/2026 15:38",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2746,17 +2747,6 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "NZa-tarieven 2027 bekend",
-            "link": "https://www.lhv.nl/nieuws/nza-tarieven-2027-bekend/",
-            "publishedDate": "03/12/2026 05:15",
-            "source": "lhv.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "LHV Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
