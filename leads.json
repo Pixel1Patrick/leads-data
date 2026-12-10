@@ -12,6 +12,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Burgerinitiatief om sluiting van de huisartsenpost in Hengelo te voorkomen",
+            "link": "https://huisartsvandaag.nl/burgerinitiatief-om-sluiting-van-de-huisartsenpost-in-hengelo-te-voorkomen/",
+            "publishedDate": "10/12/2026 00:09",
+            "source": "huisartsvandaag.nl",
+            "category": "Overig",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Martini Ziekenhuis test AI om tijdens een borstoperatie tumorresten zichtbaar te maken",
             "link": "https://huisartsvandaag.nl/martini-ziekenhuis-test-ai-om-tijdens-een-borstoperatie-tumorresten-zichtbaar-te-maken/",
             "publishedDate": "10/12/2026 00:09",
@@ -40,7 +51,7 @@
             "source": "fd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 1
         },
@@ -191,8 +202,8 @@
             "publishedDate": "09/12/2026 22:58",
             "source": "avl.nl",
             "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -258,17 +269,22 @@
             "title": "GGZ-actie raakt teams in Assen en Emmen, spoedzorg gaat door - Assenstad.nl",
             "link": "https://www.assenstad.nl/assen/15122-ggz-actie-raakt-teams-in-assen-en-emmen-spoedzorg-gaat-door",
             "publishedDate": "09/12/2026 21:44",
-            "source": "assenstad.nl, haarlemsdagblad.nl, nl.headtopics.com, rtvdrenthe.nl",
+            "source": "assenstad.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 4,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - Head Topics",
+            "link": "https://nl.headtopics.com/news/grootste-ggz-staking-ooit-heeft-gevolgen-afspraken-worden-90601517",
+            "publishedDate": "09/12/2026 21:25",
+            "source": "haarlemsdagblad.nl, nl.headtopics.com, rtvdrenthe.nl",
+            "category": "Overig",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 3,
             "extra_bronnen": [
-                {
-                    "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/grootste-ggz-staking-ooit-heeft-gevolgen-afspraken-worden-90601517",
-                    "publishedDate": "09/12/2026 21:25"
-                },
                 {
                     "title": "Grootste GGZ-staking ooit heeft gevolgen: 'Afspraken worden verplaatst' - RTV Drenthe",
                     "source": "rtvdrenthe.nl",
@@ -547,28 +563,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vader van gezin in coma na explosie in flat: 'Mijn moeder en zusje moesten ook aan beademing'",
-            "link": "https://www.omroepwest.nl/112/5180989/vader-van-gezin-in-coma-na-explosie-in-flat-mijn-moeder-en-zusje-moesten-ook-aan-beademing",
-            "publishedDate": "09/12/2026 19:16",
-            "source": "omroepwest.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Reistijd naar dichtstbijzijnde ziekenhuis in Drimmelen kost gemiddeld 15 minuten",
-            "link": "https://drimmelen.nieuws.nl/nieuws/reistijd-naar-dichtstbijzijnde-ziekenhuis-in-drimmelen-kost-gemiddeld-15-minuten",
-            "publishedDate": "09/12/2026 19:15",
-            "source": "drimmelen.nieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Zuyderland investeert in operatierobot voor complexe zorg - ICT&amp;health",
             "link": "https://www.icthealth.nl/nieuws/zuyderland-investeert-in-operatierobot-voor-complexe-zorg",
             "publishedDate": "09/12/2026 19:01",
@@ -656,19 +650,12 @@
             "title": "Griep en corona verspreiden zich: aantal zieken neemt snel toe | Hart van Nederland",
             "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/griep-en-corona-verspreiden-zich-aantal-zieken-neemt-snel-toe",
             "publishedDate": "09/12/2026 18:05",
-            "source": "hartvannederland.nl, rivm.nl",
+            "source": "hartvannederland.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
-                    "source": "rivm.nl",
-                    "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
-                    "publishedDate": "09/12/2026 14:31"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Duurste basisverzekering kost meer dan basisverzekering met een uitgebreid aanvullend pakket",
@@ -1054,25 +1041,30 @@
             "title": "Lokaal Bestuur Geraardsbergen werkt verder aan beleid ouderenzorg",
             "link": "https://www.geraardsbergen.be/lokaal-bestuur-geraardsbergen-werkt-verder-aan-beleid-ouderenzorg",
             "publishedDate": "09/12/2026 14:32",
-            "source": "geraardsbergen.be, nuus.be, persinfo.org",
+            "source": "geraardsbergen.be, persinfo.org",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Geraardsbergen werkt verder aan toekomstgericht beleid voor ouderenzorg - Persinfo.org",
                     "source": "persinfo.org",
                     "link": "https://www.persinfo.org/nl/nieuws/artikel/geraardsbergen-werkt-verder-aan-toekomstgericht-beleid-voor-ouderenzorg/67509",
                     "publishedDate": "09/12/2026 10:36"
-                },
-                {
-                    "title": "Geraardsbergen zoekt (priv\u00e9)partners voor toekomst van Denderoord en De Populier",
-                    "source": "nuus.be",
-                    "link": "https://www.nuus.be/2026/12/09/geraardsbergen-zoekt-privepartners-voor-toekomst-van-denderoord-en-de-populier/",
-                    "publishedDate": "09/12/2026 10:16"
                 }
             ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+            "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
+            "publishedDate": "09/12/2026 14:31",
+            "source": "rivm.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "RIVM Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Twee praktijkstages van Slingeland Ziekenhuis uitgeroepen tot beste van de opleidingsregio",
@@ -1202,6 +1194,28 @@
             "source": "cvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "CDA Dinkelland slaat alarm: spoedzorg dreigt verder uit zicht te raken",
+            "link": "https://www.cda.nl/overijssel/dinkelland/nieuws/cda-dinkelland-slaat-alarm-spoedzorg-dreigt-verder-uit-zicht-te-raken-voor-noordoost-twente/",
+            "publishedDate": "09/12/2026 10:17",
+            "source": "cda.nl",
+            "category": "Overig",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Geraardsbergen zoekt (priv\u00e9)partners voor toekomst van Denderoord en De Populier",
+            "link": "https://www.nuus.be/2026/12/09/geraardsbergen-zoekt-privepartners-voor-toekomst-van-denderoord-en-de-populier/",
+            "publishedDate": "09/12/2026 10:16",
+            "source": "nuus.be",
+            "category": "Overig",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
