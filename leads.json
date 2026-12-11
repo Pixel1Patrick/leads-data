@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Medicijntekorten: hierdoor komen die zo vaak voor in Nederland - EenVandaag",
+            "link": "https://eenvandaag.avrotros.nl/uitlegvideos/medicijntekorten-hierdoor-komen-die-zo-vaak-voor-in-nederland-165623",
+            "publishedDate": "11/12/2026 09:05",
+            "source": "eenvandaag.avrotros.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Jeugdzorgactivist Jason Bhugwandass in postuum manifest: 'Ik heb de straf uitgezeten van ...",
             "link": "https://www.parool.nl/amsterdam/jeugdzorgactivist-jason-bhugwandass-in-postuum-manifest-ik-heb-de-straf-uitgezeten-van-de-man-die-mij-heeft-misbruikt~bb7fa65d/",
             "publishedDate": "11/12/2026 08:34",
@@ -54,6 +65,35 @@
             "belangrijkheid": 0
         },
         {
+            "title": "'Poepvirus' maakt opmars vlak voor kerst: RIVM ziet nu veel meer besmettingen | De Gelderlander.nl",
+            "link": "https://www.gelderlander.nl/gezond/poepvirus-maakt-opmars-vlak-voor-kerst-rivm-ziet-nu-veel-meer-besmettingen~a9c98f60/",
+            "publishedDate": "11/12/2026 07:31",
+            "source": "gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Standpunt bijwerkingen medicijnen en aftrek extra uitgaven kleding en beddengoed",
+            "link": "https://www.taxence.nl/nieuws/standpunt-bijwerkingen-medicijnen-en-aftrek-extra-uitgaven-kleding-en-beddengoed/",
+            "publishedDate": "11/12/2026 07:04",
+            "source": "taxence.nl, taxlive.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kennisgroep: extra waskosten door bijwerkingen medicijnen aftrekbaar als specifieke zorgkosten",
+                    "source": "taxlive.nl",
+                    "link": "https://www.taxlive.nl/nl/documenten/vn-vandaag/kennisgroep-extra-waskosten-door-bijwerkingen-medicijnen-aftrekbaar-als-specifieke-zorgkosten/",
+                    "publishedDate": "10/12/2026 14:31"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Op meer dan 70 plekken in Vlaardingen is het een zooitje op straat: 'Wekelijks tafereel' - AD",
             "link": "https://www.ad.nl/vlaardingen/op-meer-dan-70-plekken-in-vlaardingen-is-het-een-zooitje-op-straat-wekelijks-tafereel~a1d8d592/",
             "publishedDate": "11/12/2026 06:04",
@@ -68,24 +108,11 @@
             "title": "Zorgonderneemster uit Koekange failliet, twee keer op de vingers getikt door inspectie - RTV Drenthe",
             "link": "https://www.rtvdrenthe.nl/nieuws/19023105/zorgonderneemster-uit-koekange-failliet-twee-keer-op-de-vingers-getikt-door-inspectie",
             "publishedDate": "11/12/2026 06:03",
-            "source": "igj.nl, rtvdrenthe.nl, rtvutrecht.nl",
+            "source": "rtvdrenthe.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Jeugdzorginstelling in Houten haalt camera's weg na tik op de vingers van inspectie - RTV Utrecht",
-                    "source": "rtvutrecht.nl",
-                    "link": "https://www.rtvutrecht.nl/nieuws/4131282/jeugdzorginstelling-in-houten-haalt-cameras-weg-na-tik-op-de-vingers-van-inspectie",
-                    "publishedDate": "10/12/2026 21:25"
-                },
-                {
-                    "title": "Einde aanwijzing voor De Grote Geer in Houten",
-                    "source": "igj.nl",
-                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
-                    "publishedDate": "08/12/2026 11:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -385,19 +412,49 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Jeugdzorginstelling in Houten haalt camera's weg na tik op de vingers van inspectie - RTV Utrecht",
+            "link": "https://www.rtvutrecht.nl/nieuws/4131282/jeugdzorginstelling-in-houten-haalt-cameras-weg-na-tik-op-de-vingers-van-inspectie",
+            "publishedDate": "10/12/2026 21:25",
+            "source": "igj.nl, rtvutrecht.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Einde aanwijzing voor De Grote Geer in Houten",
+                    "source": "igj.nl",
+                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
+                    "publishedDate": "08/12/2026 11:01"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Conflict over jeugdzorg in Flevoland uitgevochten bij de rechter: hulpverleners willen half ...",
             "link": "https://www.destentor.nl/flevoland/conflict-over-jeugdzorg-in-flevoland-uitgevochten-bij-de-rechter-hulpverleners-willen-half-miljoen-euro~ae5ce19e/",
             "publishedDate": "10/12/2026 20:59",
-            "source": "ad.nl, destentor.nl",
+            "source": "ad.nl, destentor.nl, omroepflevoland.nl, rd.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Conflict over jeugdzorg in Flevoland uitgevochten bij de rechter: hulpverleners willen half ...",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/lelystad/conflict-over-jeugdzorg-in-flevoland-uitgevochten-bij-de-rechter-hulpverleners-willen-half-miljoen-euro~ae5ce19e/",
                     "publishedDate": "10/12/2026 20:57"
+                },
+                {
+                    "title": "Zorgaanbieder sleept gemeenten voor rechter \u2022 Heldenmedaille voor Almeerse - Omroep Flevoland",
+                    "source": "omroepflevoland.nl",
+                    "link": "https://www.omroepflevoland.nl/nieuws/534759/nieuwsoverzicht-1012-or-zorgaanbieder-sleept-gemeenten-voor-rechter-*-heldenmedaille-voor-almeerse",
+                    "publishedDate": "10/12/2026 18:54"
+                },
+                {
+                    "title": "Flevolandse gemeenten en aanbieder botsen over jeugdhulp - Reformatorisch Dagblad",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp",
+                    "publishedDate": "10/12/2026 16:08"
                 }
             ],
             "belangrijkheid": 1
@@ -661,17 +718,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zorgaanbieder sleept gemeenten voor rechter \u2022 Heldenmedaille voor Almeerse - Omroep Flevoland",
-            "link": "https://www.omroepflevoland.nl/nieuws/534759/nieuwsoverzicht-1012-or-zorgaanbieder-sleept-gemeenten-voor-rechter-*-heldenmedaille-voor-almeerse",
-            "publishedDate": "10/12/2026 18:54",
-            "source": "omroepflevoland.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorgaanbieder",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Apotheek.nl en Kijksluiter bundelen krachten voor begrijpelijke medicijninformatie | KNMP",
             "link": "https://www.knmp.nl/ua-magazine/apotheeknl-en-kijksluiter-bundelen-krachten-voor-begrijpelijke-medicijninformatie",
             "publishedDate": "10/12/2026 18:48",
@@ -880,12 +926,19 @@
             "title": "Er is een golf van luchtweginfecties in Nederland - Zorgkrant",
             "link": "https://www.zorgkrant.nl/acute-zorg/21771-er-is-een-golf-van-luchtweginfecties-in-nederland",
             "publishedDate": "10/12/2026 17:35",
-            "source": "zorgkrant.nl",
+            "source": "rivm.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
+                    "publishedDate": "09/12/2026 14:31"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Uniek zorgaanbod in psychatrisch dagziekenhuis SFZ - Internetgazet Heusden-Zolder",
@@ -1005,17 +1058,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Flevolandse gemeenten en aanbieder botsen over jeugdhulp - Reformatorisch Dagblad",
-            "link": "https://www.rd.nl/artikel/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp",
-            "publishedDate": "10/12/2026 16:08",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "NZa past onderdelen tarieven mondzorg 2027 aan",
@@ -1138,28 +1180,16 @@
             "title": "Na pati\u00ebntenraad steunt ook zorgverzekeraar Menzis sluiting spoedpost Hengelo - De Gelderlander",
             "link": "https://www.gelderlander.nl/enschede/na-patientenraad-steunt-ook-zorgverzekeraar-menzis-sluiting-spoedpost-hengelo~abe06693/",
             "publishedDate": "10/12/2026 15:30",
-            "source": "gelderlander.nl, goorsnieuws.nl, tubantia.nl, twentefm.nl",
+            "source": "gelderlander.nl, tubantia.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 6,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Na pati\u00ebntenraad steunt ook zorgverzekeraar Menzis sluiting spoedpost Hengelo - Tubantia",
                     "source": "tubantia.nl",
                     "link": "https://www.tubantia.nl/hengelo/na-patientenraad-steunt-ook-zorgverzekeraar-menzis-sluiting-spoedpost-hengelo~abe06693/",
                     "publishedDate": "10/12/2026 15:02"
-                },
-                {
-                    "title": "SP Hengelo start petitie tegen sluiting spoedpost: 'Gemeenten, verleid jonge huisartsen om ...",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6466447/sp-hengelo-start-petitie-tegen-sluiting-huisartsenpost",
-                    "publishedDate": "10/12/2026 15:06"
-                },
-                {
-                    "title": "Petitie tegen sluiting huisartsenpost Hengelo - Goorsnieuws.nl",
-                    "source": "goorsnieuws.nl",
-                    "link": "https://www.goorsnieuws.nl/?p=155192",
-                    "publishedDate": "10/12/2026 12:51"
                 }
             ],
             "belangrijkheid": 1
@@ -1214,6 +1244,24 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
+        },
+        {
+            "title": "SP Hengelo start petitie tegen sluiting spoedpost: 'Gemeenten, verleid jonge huisartsen om ...",
+            "link": "https://www.twentefm.nl/artikel/6466447/sp-hengelo-start-petitie-tegen-sluiting-huisartsenpost",
+            "publishedDate": "10/12/2026 15:06",
+            "source": "goorsnieuws.nl, twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Petitie tegen sluiting huisartsenpost Hengelo - Goorsnieuws.nl",
+                    "source": "goorsnieuws.nl",
+                    "link": "https://www.goorsnieuws.nl/?p=155192",
+                    "publishedDate": "10/12/2026 12:51"
+                }
+            ],
+            "belangrijkheid": 0
         },
         {
             "title": "Dit zijn de beste zorgverzekeringen voor psychologische hulp in 2027 - Zorgwijzer",
@@ -1291,17 +1339,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Kennisgroep: extra waskosten door bijwerkingen medicijnen aftrekbaar als specifieke zorgkosten",
-            "link": "https://www.taxlive.nl/nl/documenten/vn-vandaag/kennisgroep-extra-waskosten-door-bijwerkingen-medicijnen-aftrekbaar-als-specifieke-zorgkosten/",
-            "publishedDate": "10/12/2026 14:31",
-            "source": "taxlive.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "[Beslisnota] Beslisnota bij Aanbiedingsbrief antwoorden op Kamervragen over suppletoire begroting december 2026 VWS",
@@ -1469,7 +1506,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie amendementen Ontwerpbegroting VWS 2027",
@@ -1482,6 +1519,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3e75da18-b16a-44cd-8530-c759dece4374",
                     "publishedDate": "04/12/2026 17:48"
+                },
+                {
+                    "title": "appreciaties op amendementen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/57408070-6bbf-45a1-9e82-b8d409d859de",
+                    "publishedDate": "10/12/2026 13:26"
                 }
             ],
             "belangrijkheid": 0
@@ -1496,17 +1539,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "appreciaties op amendementen",
-            "link": "https://open.overheid.nl/details/57408070-6bbf-45a1-9e82-b8d409d859de",
-            "publishedDate": "10/12/2026 13:26",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "Eigen bijdrage jeugdzorg onder vuur - RTV Midden-Groningen",
@@ -1564,28 +1596,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "'Geen weerbare zorg zonder geneesmiddelensector' - ANP Persportaal",
-            "link": "https://persportaal.anp.nl/artikel/8c60f8ea-86b7-4073-b54c-71ea0c663cc5/geen-weerbare-zorg-zonder-geneesmiddelensector",
-            "publishedDate": "10/12/2026 12:20",
-            "source": "persportaal.anp.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Medisch Centrum West: Pati\u00ebnt belandt na een intiem experiment in het ziekenhuis - KIJK",
-            "link": "https://www.kijk.nl/programmas/medisch-centrum-west/TiVpIfliaANEkg",
-            "publishedDate": "10/12/2026 12:11",
-            "source": "kijk.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "38 ERC-beurzen voor ervaren wetenschappers in Nederland - DUB UU - Universiteit Utrecht",
             "link": "https://dub.uu.nl/nl/nieuws/38-erc-beurzen-voor-ervaren-wetenschappers-nederland",
             "publishedDate": "10/12/2026 12:03",
@@ -1603,7 +1613,7 @@
             "source": "umcutrecht.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert umc",
-            "duplicate_count": 2,
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1647,17 +1657,6 @@
             "source": "nrc.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Nederlandse pati\u00ebnt krijgt voor het eerst 3D-geprinte medicijnen op maat - RTV-Ridderkerk",
-            "link": "https://www.rtvridderkerk.nl/regionaal/nederlandse-patient-krijgt-voor-het-eerst-3d-geprinte-medicijnen-op-maat/",
-            "publishedDate": "10/12/2026 11:00",
-            "source": "rtvridderkerk.nl",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1926,12 +1925,18 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
+                    "publishedDate": "09/12/2026 15:23"
+                },
+                {
+                    "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
                     "publishedDate": "09/12/2026 15:23"
                 }
             ],
@@ -1960,55 +1965,28 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
-            "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
-            "publishedDate": "09/12/2026 15:23",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over NZa-advies opschaling digitale en hybride zorg in wijkverpleging",
             "link": "https://open.overheid.nl/details/748b0dd2-9aee-4c77-b022-705e64a56c79",
             "publishedDate": "09/12/2026 14:47",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over NZa-advies opschaling digitale en hybride zorg in wijkverpleging",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad40c28c-7b77-4ad3-b2f3-9e583b0d85d5",
                     "publishedDate": "09/12/2026 14:47"
+                },
+                {
+                    "title": "Samen werken aan de opschaling van digitale zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
+                    "publishedDate": "09/12/2026 14:47"
                 }
             ],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Samen werken aan de opschaling van digitale zorg",
-            "link": "https://open.overheid.nl/details/993668bf-b87b-47d5-90e1-e1f818fb889e",
-            "publishedDate": "09/12/2026 14:47",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
-            "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
-            "publishedDate": "09/12/2026 14:31",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Nieuwe handreiking helpt ziekenhuizen bij inzet Medisch Hulpverlener Acute Zorg",
@@ -2221,55 +2199,39 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief publicatie Europese geneesmiddelenregelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/eb884bae-fba3-482a-b53c-7d1308ece794",
                     "publishedDate": "08/12/2026 14:05"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Financi\u00eble impactanalyse EU-regelgeving",
-            "link": "https://open.overheid.nl/details/ff9a6ea5-dc9b-4465-af16-603a2db2dc7c",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Financi\u00eble impactanalyse EU-regelgeving",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ff9a6ea5-dc9b-4465-af16-603a2db2dc7c",
+                    "publishedDate": "08/12/2026 14:05"
+                },
                 {
                     "title": "Bijlage bij Financi\u00eble impactanalyse EU-regelgeving",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/070987a3-e94d-4424-b42c-ebbabf92769d",
                     "publishedDate": "08/12/2026 14:05"
+                },
+                {
+                    "title": "Overzicht implementatietermijnen en bijbehorende maatregelen Europese geneesmiddelenregelgeving",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
+                    "publishedDate": "08/12/2026 14:05"
+                },
+                {
+                    "title": "Toestemming Europese Commissie verlenging pilot ePIL",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
+                    "publishedDate": "08/12/2026 14:05"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overzicht implementatietermijnen en bijbehorende maatregelen Europese geneesmiddelenregelgeving",
-            "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Toestemming Europese Commissie verlenging pilot ePIL",
-            "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2326,7 +2288,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
@@ -2341,27 +2303,21 @@
                     "publishedDate": "07/12/2026 15:38"
                 },
                 {
-                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
+                    "title": "Onderzoek leeftijd donoren",
                     "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
-                    "publishedDate": "07/12/2026 15:38"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoek leeftijd donoren",
-            "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
-            "publishedDate": "08/12/2026 10:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                    "link": "https://open.overheid.nl/details/1aec57fc-da35-48c4-b817-36c184b89a98",
+                    "publishedDate": "08/12/2026 10:05"
+                },
                 {
                     "title": "Onderzoek Cdkb naar leeftijd donoren",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ad63f3a0-78d0-4099-a490-cd63c23212e9",
+                    "publishedDate": "07/12/2026 15:38"
+                },
+                {
+                    "title": "Kamerbrief inzake Correctie verzending document bij brief 4 dec jl. Nieuwe gegevens over donorconceptie in het (recente) verleden",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9a2864c6-f6fa-4473-a928-792b39f0ebbe",
                     "publishedDate": "07/12/2026 15:38"
                 }
             ],
