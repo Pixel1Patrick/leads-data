@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Op meer dan 70 plekken in Vlaardingen is het een zooitje op straat: 'Wekelijks tafereel' - AD",
+            "link": "https://www.ad.nl/vlaardingen/op-meer-dan-70-plekken-in-vlaardingen-is-het-een-zooitje-op-straat-wekelijks-tafereel~a1d8d592/",
+            "publishedDate": "11/12/2026 06:04",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zorgonderneemster uit Koekange failliet, twee keer op de vingers getikt door inspectie - RTV Drenthe",
             "link": "https://www.rtvdrenthe.nl/nieuws/19023105/zorgonderneemster-uit-koekange-failliet-twee-keer-op-de-vingers-getikt-door-inspectie",
             "publishedDate": "11/12/2026 06:03",
@@ -385,10 +396,10 @@
             "title": "In een postuum pamflet legt Jason Bhugwandass uit waarom hij zijn strijd tegen jeugdzorg staakte",
             "link": "https://drimble.nl/binnenlands-nieuws/108868272/in-een-postuum-pamflet-legt-jason-bhugwandass-uit-waarom-hij-zijn-strijd-tegen-jeugdzorg-staakte.html",
             "publishedDate": "10/12/2026 20:26",
-            "source": "drimble.nl, nieuws.nl, nrc.nl, trouw.nl",
+            "source": "drimble.nl, nieuws.nl, nrc.nl, rd.nl, trouw.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 5,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "In een postuum pamflet legt Jason Bhugwandass uit waarom hij zijn strijd tegen jeugdzorg staakte",
@@ -407,6 +418,12 @@
                     "source": "nrc.nl",
                     "link": "https://www.nrc.nl/nieuws/2026/12/10/ik-ben-nooit-heel-geworden-van-wat-mij-is-aangedaan-schrijft-jason-bhugwandass-in-zijn-pleidooi-voor-de-vrijheid-dat-postuum-verschijnt-a4943320",
                     "publishedDate": "10/12/2026 20:00"
+                },
+                {
+                    "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad",
+                    "publishedDate": "10/12/2026 01:43"
                 }
             ],
             "belangrijkheid": 1
@@ -560,11 +577,18 @@
             "title": "Postcovidcentra tot zeker eind 2029 open na steun Tweede Kamer - RTL Nieuws",
             "link": "https://www.rtl.nl/nieuws/politiek/artikel/5669728/postcovid-geld-centra-patienten-sophie-hermans",
             "publishedDate": "10/12/2026 19:11",
-            "source": "rtl.nl",
+            "source": "dvhn.nl, rtl.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Julian Bushoff (Pro) krijgt Kamermeerderheid achter redding postcovidcentra - DVHN",
+                    "source": "dvhn.nl",
+                    "link": "https://www.dvhn.nl/regio/groningen/julian-bushoff-pro-krijgt-kamermeerderheid-achter-redding-postcovidcentra/165914940.html",
+                    "publishedDate": "10/12/2026 18:20"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -703,17 +727,6 @@
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Julian Bushoff (Pro) krijgt Kamermeerderheid achter redding postcovidcentra - DVHN",
-            "link": "https://www.dvhn.nl/regio/groningen/julian-bushoff-pro-krijgt-kamermeerderheid-achter-redding-postcovidcentra/165914940.html",
-            "publishedDate": "10/12/2026 18:20",
-            "source": "dvhn.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
         },
@@ -1775,17 +1788,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Halsema ge\u00ebmotioneerd bij herdenking Jason Bhugwandass in de raad",
-            "link": "https://www.rd.nl/artikel/halsema-geemotioneerd-bij-herdenking-jason-bhugwandass-in-de-raad",
-            "publishedDate": "10/12/2026 01:43",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Waarom onderhandelt het UMCG ieder jaar met zorgverzekeraars?",
             "link": "https://nieuws.umcg.nl/w/achtergronden-gesprekken-zorgverzekeraars",
             "publishedDate": "09/12/2026 22:01",
@@ -1915,14 +1917,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 7,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kabinetsreactie op advies NCDR 'Een samenleving zonder drempels'",
+            "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
+            "publishedDate": "09/12/2026 15:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 6,
             "extra_bronnen": [
-                {
-                    "title": "Kabinetsreactie op advies NCDR 'Een samenleving zonder drempels'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/6154de75-419b-4dba-9427-db3bf197cc9f",
-                    "publishedDate": "09/12/2026 15:33"
-                },
                 {
                     "title": "Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap",
                     "source": "open.overheid.nl",
@@ -2207,7 +2214,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief publicatie Europese geneesmiddelenregelgeving",
@@ -2232,19 +2239,14 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
                     "publishedDate": "08/12/2026 14:05"
+                },
+                {
+                    "title": "Toestemming Europese Commissie verlenging pilot ePIL",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
+                    "publishedDate": "08/12/2026 14:05"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Toestemming Europese Commissie verlenging pilot ePIL",
-            "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
-            "publishedDate": "08/12/2026 14:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
