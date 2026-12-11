@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Nieuwe beleidsregel NZa ondersteunt impactvolle zorgvernieuwingen",
+            "link": "https://www.nza.nl/actueel/nieuws/2026/12/11/nieuwe-beleidsregel-nza-ondersteunt-impactvolle-zorgvernieuwingen",
+            "publishedDate": "11/12/2026 09:30",
+            "source": "nza.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "NZa Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Medicijntekorten: hierdoor komen die zo vaak voor in Nederland - EenVandaag",
             "link": "https://eenvandaag.avrotros.nl/uitlegvideos/medicijntekorten-hierdoor-komen-die-zo-vaak-voor-in-nederland-165623",
             "publishedDate": "11/12/2026 09:05",
@@ -692,18 +703,22 @@
             "title": "Studie: Meer dan de helft van de ziekenhuizen verouderd en toe aan renovatie - Cobouw",
             "link": "https://www.cobouw.nl/341385/studie-meer-dan-de-helft-van-de-ziekenhuizen-verouderd-en-toe-aan-renovatie",
             "publishedDate": "10/12/2026 19:04",
-            "source": "cobouw.nl, financieel-management.nl",
+            "source": "cobouw.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen: 9 miljard nodig voor vastgoed, maar een derde kan vernieuwing niet betalen",
-                    "source": "financieel-management.nl",
-                    "link": "https://financieel-management.nl/artikel/ziekenhuizen-9-miljard-nodig-voor-vastgoed-maar-een-derde-kan-vernieuwing-niet-betalen/",
-                    "publishedDate": "10/12/2026 19:02"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen: 9 miljard nodig voor vastgoed, maar een derde kan vernieuwing niet betalen",
+            "link": "https://financieel-management.nl/artikel/ziekenhuizen-9-miljard-nodig-voor-vastgoed-maar-een-derde-kan-vernieuwing-niet-betalen/",
+            "publishedDate": "10/12/2026 19:02",
+            "source": "financieel-management.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -1717,17 +1732,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Groen Geraardsbergen verzet zich tegen mogelijke privatisering van Denderoord",
-            "link": "https://radiomig.be/streeknieuws/groen-geraardsbergen-verzet-zich-tegen-mogelijke-privatisering-van-denderoord/",
-            "publishedDate": "10/12/2026 09:01",
-            "source": "radiomig.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op petitie 'Schrap de bezuinigingen op de luisterlijn'",
             "link": "https://open.overheid.nl/details/ee08bfc2-181b-43ca-a5fa-72c21d294d01",
             "publishedDate": "10/12/2026 08:46",
@@ -1743,17 +1747,6 @@
                     "publishedDate": "10/12/2026 08:46"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Geraardsbergen onderzoekt toekomst van woonzorgcentra: samenwerking met partners op tafel",
-            "link": "https://radiomig.be/streeknieuws/geraardsbergen-onderzoekt-toekomst-van-woonzorgcentra-samenwerking-met-partners-op-tafel/",
-            "publishedDate": "10/12/2026 08:31",
-            "source": "radiomig.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2199,7 +2192,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief publicatie Europese geneesmiddelenregelgeving",
@@ -2224,14 +2217,19 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/8cffc7fe-4817-4dac-b3a9-f6d97fd2d40b",
                     "publishedDate": "08/12/2026 14:05"
-                },
-                {
-                    "title": "Toestemming Europese Commissie verlenging pilot ePIL",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
-                    "publishedDate": "08/12/2026 14:05"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Toestemming Europese Commissie verlenging pilot ePIL",
+            "link": "https://open.overheid.nl/details/79ee9225-625a-412a-b906-f1fd775c1617",
+            "publishedDate": "08/12/2026 14:05",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
