@@ -1,50 +1,43 @@
 {
-  "bijgewerkt_op": "11-12-2026 15:43",
+  "bijgewerkt_op": "11-12-2026 15:58",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 3,
   "aantal_kleine_punten": 0,
   "artikelen": [
     {
       "link": "https://www.skipr.nl/nieuws/bij-ten-minste-tien-specialismes-worden-treeknormen-niet-gehaald/",
-      "title": "Bij ten minste tien specialismes worden Treeknormen niet gehaald",
+      "title": "Bij ten minste tien specialismen worden treeknormen niet gehaald",
       "author": "Wilbert Zuil",
       "pub_datum": "11-12-2026 15:36",
       "pub_ts": 1796999812,
-      "woorden": 231,
+      "woorden": 229,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat taalkundige inconsistenties in het gebruik van 'specialismen' versus 'specialismes' en hoofdlettergebruik bij 'Treeknormen'. Daarnaast is de tekst op punten feitelijk onduidelijk.",
+      "samenvatting": "Het artikel bevat een storende grammaticale en feitelijke inconsistentie over de cardiologiewachttijden, en enkele kleine stijlonvolkomenheden zoals inconsequent hoofdgebruik bij 'treeknormen'.",
       "bevindingen": [
         {
           "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "Bij ten minste tien specialismes",
-          "uitleg": "Het woord 'specialismen' is de correcte meervoudsvorm, 'specialismes' is ongebruikelijk en inconsistent met de rest van het artikel.",
-          "suggestie": "Bij ten minste tien specialismen"
-        },
-        {
-          "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "niet gehaald op landelijke niveau",
-          "uitleg": "Foutief lidwoord (het niveau).",
-          "suggestie": "op landelijk niveau"
+          "ernst": "Hoog",
+          "citaat": "Alleen voor een afspraak bij de cardiologie wordt in de noordelijke provincies de treeknormen net gehaald. Op landelijk niveau worden deze juist niet gehaald.",
+          "uitleg": "Hier sprake is van een grammaticale fout ('de treeknormen wordt' is fout, het moet 'worden' of 'de treeknorm' zijn) én een inhoudelijke tegenstrijdigheid: in de alinea hiervoor staat dat cardiologie landelijk de norm juist *niet* haalt, terwijl hier wordt beweerd dat ze in het noorden de norm wel halen terwijl dat landelijk niet zo is, hoewel in de intro en alinea 2 juist staat dat cardiologie landelijk niet gehaald wordt.",
+          "suggestie": "Alleen voor een afspraak bij de cardiologie wordt in de noordelijke provincies de treeknorm wel gehaald, in tegenstelling tot het landelijk gemiddelde."
         },
         {
           "type": "Taal & spelling",
           "ernst": "Laag",
-          "citaat": "Treeknormen",
-          "uitleg": "Inconsistent gebruik van hoofdletters voor 'Treeknormen' (soms met, soms zonder hoofdletter). De officiële term is treeknormen.",
-          "suggestie": "treeknormen"
+          "citaat": "Ook hier worden de Treeknormen vaak overschreden.",
+          "uitleg": "Treeknormen hoeft hier geen hoofdletter te krijgen, aangezien het geen eigennaam is.",
+          "suggestie": "Ook hier worden de treeknormen vaak overschreden."
         },
         {
-          "type": "Inhoud",
-          "ernst": "Middel",
-          "citaat": "Alleen voor een afspraak bij de cardiologie worden in de noordelijke provincies de treeknormen net gehaald. Op landelijk niveau worden deze juist niet gehaald.",
-          "uitleg": "Deze passage spreekt de eerste alinea tegen waar staat dat bij cardiologie juist de normen niet worden gehaald. Dit is verwarrend voor de lezer.",
-          "suggestie": "Controleer de data over cardiologie; indien de norm landelijk niet gehaald wordt maar in het noorden wel, verduidelijk de context."
+          "type": "Taal & spelling",
+          "ernst": "Laag",
+          "citaat": "dan de Treeknorm.",
+          "uitleg": "Ook hier per abuis een hoofdletter voor treeknorm.",
+          "suggestie": "dan de treeknorm."
         }
       ],
-      "model": "Gemini/gemini-3.1-flash-lite",
-      "gecheckt_op": "2026-12-11T14:42:29.294512+00:00"
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-11T14:57:51.585985+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/amsterdam-umc-concentreert-patientenzorg-definitief-op-locatie-amc/",
