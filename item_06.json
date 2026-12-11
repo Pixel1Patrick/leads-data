@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "11-12-2026 16:46",
+  "bijgewerkt_op": "11-12-2026 17:19",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 0,
@@ -23,27 +23,27 @@
       "author": "Wilbert Zuil",
       "pub_datum": "11-12-2026 15:36",
       "pub_ts": 1796999812,
-      "woorden": 230,
+      "woorden": 229,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een ernstige interne tegenstrijdigheid in de broodtekst over het al dan niet halen van de treeknorm bij cardiologie.",
+      "samenvatting": "Het artikel bevat een ernstige interne tegenstrijdigheid over het wel of niet halen van de treeknorm bij cardiologie.",
       "bevindingen": [
         {
           "type": "Inhoud",
           "ernst": "Hoog",
-          "citaat": "Maar bij cardiologie, dermatologie, gynaecologie, interne geneeskunde, kindergeneeskunde, longziekten, neurologie, oogheelkunde, reumatologie en urologie worden die normen niet gehaald.",
-          "uitleg": "In deze alinea wordt cardiologie genoemd als een van de specialismen waar de normen niet worden gehaald. Verderop in het artikel staat echter dat de norm voor cardiologie in het noorden wél wordt gehaald.",
-          "suggestie": "Pas de opsomming of de latere alinea aan zodat de feiten over cardiologie met elkaar in overeenstemming zijn."
+          "citaat": "Alleen voor een afspraak bij cardiologie wordt in de noordelijke provincies de treeknorm net gehaald. Op landelijk niveau worden deze juist niet gehaald.",
+          "uitleg": "Deze passage spreekt de eerste alinea van het artikel tegen, waar wordt gesteld dat cardiologie een van de specialismen is waar de norm landelijk niet wordt gehaald. Daarnaast is het woord 'deze' in de tweede zin onduidelijk (meervoudsvorm terwijl het over cardiologie gaat).",
+          "suggestie": "Verduidelijk of de landelijke cijfers en de noordelijke cijfers in de context van cardiologie niet met elkaar in tegenspraak zijn, of pas de bewering aan."
         },
         {
           "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "Alleen voor een afspraak bij de cardiologie wordt in de noordelijke provincies de treeknorm net gehaald. Op landelijk niveau worden deze juist niet gehaald.",
-          "uitleg": "'Deze' verwijst naar het meervoud van de normen, maar in de zin ervoor wordt 'de treeknorm' (enkelvoud) gebruikt.",
-          "suggestie": "Maak er 'wordt deze juist niet gehaald' van."
+          "ernst": "Laag",
+          "citaat": "Op landelijk niveau worden deze juist niet gehaald.",
+          "uitleg": "Het verwijswoord 'deze' is hier incorrect omdat het naar 'cardiologie' (enkelvoud) verwijst, maar 'deze' meervoud suggereert.",
+          "suggestie": "Op landelijk niveau wordt deze norm juist niet gehaald."
         }
       ],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T15:29:57.777165+00:00"
+      "model": "Gemini/gemini-3.1-flash-lite",
+      "gecheckt_op": "2026-12-11T16:18:51.584192+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/amsterdam-umc-concentreert-patientenzorg-definitief-op-locatie-amc/",
