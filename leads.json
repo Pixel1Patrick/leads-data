@@ -1,6 +1,24 @@
 {
     "artikelen": [
         {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Beleidsreactie op het advies Risicostratificatie binnen de bevolkingsonderzoeken naar kanker",
+            "link": "https://open.overheid.nl/details/eb4159e0-ee71-4f1c-9289-066978b28056",
+            "publishedDate": "11/12/2026 15:44",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Kamerbrief over Beleidsreactie op het advies Risicostratificatie binnen de bevolkingsonderzoeken naar kanker",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/4b6abaa5-62d7-481d-b1ee-972f8c9dc13f",
+                    "publishedDate": "11/12/2026 15:44"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Grote verkeerscontrole bij Heerde: agenten vonden vuurwerk, medicijnen, munitie en nepgeld - AD",
             "link": "https://www.ad.nl/heerde/grote-verkeerscontrole-bij-heerde-agenten-vonden-vuurwerk-medicijnen-munitie-en-nepgeld~a12e5134/",
             "publishedDate": "11/12/2026 15:35",
@@ -176,12 +194,19 @@
             "title": "Golf van griep en corona: houd rekening met meer verzuim - Personeelsnet",
             "link": "https://www.personeelsnet.nl/bericht/golf-van-griep-en-corona-houd-rekening-met-meer-ziekteverzuim",
             "publishedDate": "11/12/2026 14:16",
-            "source": "personeelsnet.nl",
+            "source": "personeelsnet.nl, rivm.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
+                    "publishedDate": "09/12/2026 14:31"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "SGP-fractie maakt kennis met de dagelijkse praktijk bij Sjaloom Zorg | Eilanden-Nieuws",
@@ -255,16 +280,70 @@
             "title": "Duizenden ggz-werknemers in actie voor betere cao - CNV",
             "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
             "publishedDate": "11/12/2026 13:21",
-            "source": "cnv.nl, fnv.nl",
+            "source": "1zwolle.nl, cnv.nl, denederlandseggz.nl, fd.nl, fnv.nl, ggznieuws.nl, nl.headtopics.com, nu91.nl, rtvdrenthe.nl",
             "category": "Vakbonden",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
+            "duplicate_count": 12,
             "extra_bronnen": [
                 {
                     "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
                     "source": "fnv.nl",
                     "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
                     "publishedDate": "09/12/2026 14:52"
+                },
+                {
+                    "title": "Acties in ggz-instellingen rondom cao - - GGZ nieuws",
+                    "source": "ggznieuws.nl",
+                    "link": "https://www.ggznieuws.nl/acties-in-ggz-instellingen-rondom-cao/",
+                    "publishedDate": "11/12/2026 10:12"
+                },
+                {
+                    "title": "[GGZ] Acties in ggz-instellingen rondom cao",
+                    "source": "denederlandseggz.nl",
+                    "link": "https://www.denederlandseggz.nl/nieuws/2026/acties-in-ggz-instellingen-rondom-cao",
+                    "publishedDate": "10/12/2026 08:34"
+                },
+                {
+                    "title": "GGZ-personeel staakt voor het eerst in dertig jaar voor betere cao | Ggz-Actie - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/het-houdt-een-keer-op-en-dat-is-nu-personeel-parnassia-90629968",
+                    "publishedDate": "11/12/2026 05:48"
+                },
+                {
+                    "title": "Medewerkers in geestelijke gezondheidszorg leggen werk neer voor loonsverhoging",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/economie/1622137/medewerkers-in-geestelijke-gezondheidszorg-leggen-werk-neer-voor-loonsverhoging",
+                    "publishedDate": "11/12/2026 01:05"
+                },
+                {
+                    "title": "Uitgeblust ggz-personeel staakt: 'We staan op verzuipen' - RTV Drenthe",
+                    "source": "rtvdrenthe.nl",
+                    "link": "https://www.rtvdrenthe.nl/nieuws/19024695/uitgeblust-ggz-personeel-staakt-we-staan-op-verzuipen",
+                    "publishedDate": "10/12/2026 19:58"
+                },
+                {
+                    "title": "GGZ-medewerkers Dimence staken vandaag, behandelafspraken mogelijk afgezegd",
+                    "source": "1zwolle.nl",
+                    "link": "https://1zwolle.nl/nieuws/219486/ggz-medewerkers-dimence-staken-vandaag-behandelafspraken-mogelijk-afgezegd.html",
+                    "publishedDate": "10/12/2026 19:15"
+                },
+                {
+                    "title": "GGz-staking Gelderland: Crisiszorg gegarandeerd ondanks zondagsdiensten - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/ggz-staking-gelderland-crisiszorg-gegarandeerd-ondanks-90619975",
+                    "publishedDate": "10/12/2026 18:23"
+                },
+                {
+                    "title": "GGZ-verpleegkundige Glenn staakt vandaag: 'Goede afspraken zijn belangrijk' | Zorg",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/ggz-verpleegkundige-glenn-staakt-vandaag-goede-afspraken-90619573",
+                    "publishedDate": "10/12/2026 18:18"
+                },
+                {
+                    "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
+                    "publishedDate": "09/12/2026 09:09"
                 }
             ],
             "belangrijkheid": 1
@@ -331,15 +410,8 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuiscontracten 2027: heeft jouw ziekenhuis een contract? - Zorgwijzer",
-                    "source": "zorgwijzer.nl",
-                    "link": "https://www.zorgwijzer.nl/zorgverzekering-vergelijken/ziekenhuiscontract",
-                    "publishedDate": "10/12/2026 18:58"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -435,15 +507,8 @@
             "source": "nivel.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "wekelijkse aantallen contacten in medicatievoorschriften in 2024-2026. - Nivel",
-                    "source": "nivel.nl",
-                    "link": "https://www.nivel.nl/nl/publicatie/obesitas-de-huisartsenpraktijk-wekelijkse-aantallen-contacten-medicatievoorschriften",
-                    "publishedDate": "11/12/2026 09:43"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -585,24 +650,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Acties in ggz-instellingen rondom cao - - GGZ nieuws",
-            "link": "https://www.ggznieuws.nl/acties-in-ggz-instellingen-rondom-cao/",
-            "publishedDate": "11/12/2026 10:12",
-            "source": "denederlandseggz.nl, ggznieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[GGZ] Acties in ggz-instellingen rondom cao",
-                    "source": "denederlandseggz.nl",
-                    "link": "https://www.denederlandseggz.nl/nieuws/2026/acties-in-ggz-instellingen-rondom-cao",
-                    "publishedDate": "10/12/2026 08:34"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Stap voor stap naar een digitale rode telefoon - ICT&amp;health",
             "link": "https://www.icthealth.nl/magazine/editie-6-2026/stap-voor-stap-naar-een-digitale-rode-telefoon",
             "publishedDate": "11/12/2026 10:07",
@@ -620,6 +667,17 @@
             "source": "middengroningennieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "wekelijkse aantallen contacten in medicatievoorschriften in 2024-2026. - Nivel",
+            "link": "https://www.nivel.nl/nl/publicatie/obesitas-de-huisartsenpraktijk-wekelijkse-aantallen-contacten-medicatievoorschriften",
+            "publishedDate": "11/12/2026 09:43",
+            "source": "nivel.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -843,17 +901,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "GGZ-personeel staakt voor het eerst in dertig jaar voor betere cao | Ggz-Actie - Head Topics",
-            "link": "https://nl.headtopics.com/news/het-houdt-een-keer-op-en-dat-is-nu-personeel-parnassia-90629968",
-            "publishedDate": "11/12/2026 05:48",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Net als Jelle (14) eindelijk zijn plek vindt, hangt jeugdhulp wekenlang aan zijden draad",
             "link": "https://www.ad.nl/alphen-aan-den-rijn/net-als-jelle-14-eindelijk-zijn-plek-vindt-hangt-jeugdhulp-wekenlang-aan-zijden-draad~a72f6be6/",
             "publishedDate": "11/12/2026 05:35",
@@ -955,30 +1002,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Medewerkers in geestelijke gezondheidszorg leggen werk neer voor loonsverhoging",
-            "link": "https://fd.nl/economie/1622137/medewerkers-in-geestelijke-gezondheidszorg-leggen-werk-neer-voor-loonsverhoging",
-            "publishedDate": "11/12/2026 01:05",
-            "source": "cnv.nl, fd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
-                    "publishedDate": "08/12/2026 10:05"
-                },
-                {
-                    "title": "[CNV] GGZ in actie op 10 december",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
-                    "publishedDate": "08/12/2026 07:00"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "[Nieuws] ActiZ: laat het leven leidend zijn in de laatste levensfase",
@@ -1119,22 +1142,16 @@
             "title": "Conflict over jeugdzorg in Flevoland uitgevochten bij de rechter: hulpverleners willen half ...",
             "link": "https://www.destentor.nl/flevoland/conflict-over-jeugdzorg-in-flevoland-uitgevochten-bij-de-rechter-hulpverleners-willen-half-miljoen-euro~ae5ce19e/",
             "publishedDate": "10/12/2026 20:59",
-            "source": "ad.nl, destentor.nl, rd.nl",
+            "source": "ad.nl, destentor.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Conflict over jeugdzorg in Flevoland uitgevochten bij de rechter: hulpverleners willen half ...",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/lelystad/conflict-over-jeugdzorg-in-flevoland-uitgevochten-bij-de-rechter-hulpverleners-willen-half-miljoen-euro~ae5ce19e/",
                     "publishedDate": "10/12/2026 20:57"
-                },
-                {
-                    "title": "Flevolandse gemeenten en aanbieder botsen over jeugdhulp - Reformatorisch Dagblad",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp",
-                    "publishedDate": "10/12/2026 16:08"
                 }
             ],
             "belangrijkheid": 1
@@ -1228,17 +1245,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Uitgeblust ggz-personeel staakt: 'We staan op verzuipen' - RTV Drenthe",
-            "link": "https://www.rtvdrenthe.nl/nieuws/19024695/uitgeblust-ggz-personeel-staakt-we-staan-op-verzuipen",
-            "publishedDate": "10/12/2026 19:58",
-            "source": "rtvdrenthe.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Brand op Praktijk Huisarts Twenthe-plein in Almelo - 112Meldkamer.nl",
             "link": "https://112meldkamer.nl/nieuws/2026/12/10/brand-op-praktijk-huisarts-twenthe-plein-in-almelo",
             "publishedDate": "10/12/2026 19:47",
@@ -1296,15 +1302,15 @@
             "belangrijkheid": 0
         },
         {
-            "title": "GGZ-medewerkers Dimence staken vandaag, behandelafspraken mogelijk afgezegd",
-            "link": "https://1zwolle.nl/nieuws/219486/ggz-medewerkers-dimence-staken-vandaag-behandelafspraken-mogelijk-afgezegd.html",
-            "publishedDate": "10/12/2026 19:15",
-            "source": "1zwolle.nl",
+            "title": "Ziekenhuiscontracten 2027: heeft jouw ziekenhuis een contract? - Zorgwijzer",
+            "link": "https://www.zorgwijzer.nl/zorgverzekering-vergelijken/ziekenhuiscontract",
+            "publishedDate": "10/12/2026 18:58",
+            "source": "zorgwijzer.nl",
             "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 3,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Zorgaanbieder sleept gemeenten voor rechter \u2022 Heldenmedaille voor Almeerse - Omroep Flevoland",
@@ -1321,31 +1327,19 @@
             "title": "Forum voor Democratie komt met motie tegen eigen bijdrage jeugdzorg | Groningen Stad",
             "link": "https://drimble.nl/regio/groningen/groningen-stad/108864150/forum-voor-democratie-komt-met-motie-tegen-eigen-bijdrage-jeugdzorg.html",
             "publishedDate": "10/12/2026 18:38",
-            "source": "drimble.nl, fd.nl, menterwolde.info, middengroningennieuws.nl",
+            "source": "drimble.nl, menterwolde.info",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Forum voor Democratie komt met motie tegen eigen bijdrage jeugdzorg - Menterwolde.info",
                     "source": "menterwolde.info",
                     "link": "https://www.menterwolde.info/politiek/gemeenteraad/forum-voor-democratie-komt-met-motie-tegen-eigen-bijdrage-jeugdzorg/",
                     "publishedDate": "10/12/2026 12:04"
-                },
-                {
-                    "title": "Eigen bijdrage jeugdzorg bedreigt kinderrechten - Het Financieele Dagblad",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/opinie/1622086/eigen-bijdrage-jeugdzorg-bedreigt-kinderrechten",
-                    "publishedDate": "10/12/2026 15:00"
-                },
-                {
-                    "title": "Eigen bijdrage jeugdzorg onder vuur - RTV Midden-Groningen",
-                    "source": "middengroningennieuws.nl",
-                    "link": "https://www.middengroningennieuws.nl/eigen-bijdrage-jeugdzorg-onder-vuur/",
-                    "publishedDate": "10/12/2026 13:25"
                 }
             ],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Aantal zelfdodingen in Vlaanderen op laagste niveau in 25 jaar - Domus Medica",
@@ -1379,28 +1373,6 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "GGz-staking Gelderland: Crisiszorg gegarandeerd ondanks zondagsdiensten - Head Topics",
-            "link": "https://nl.headtopics.com/news/ggz-staking-gelderland-crisiszorg-gegarandeerd-ondanks-90619975",
-            "publishedDate": "10/12/2026 18:23",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "GGZ-verpleegkundige Glenn staakt vandaag: 'Goede afspraken zijn belangrijk' | Zorg",
-            "link": "https://nl.headtopics.com/news/ggz-verpleegkundige-glenn-staakt-vandaag-goede-afspraken-90619573",
-            "publishedDate": "10/12/2026 18:18",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "Viroloog Steven Van Gucht: 'Er liggen meer pati\u00ebnten met griep en RSV in het ziekenhuis ... - Knack",
@@ -1599,6 +1571,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Flevolandse gemeenten en aanbieder botsen over jeugdhulp - Reformatorisch Dagblad",
+            "link": "https://www.rd.nl/artikel/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp",
+            "publishedDate": "10/12/2026 16:08",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "NZa past onderdelen tarieven mondzorg 2027 aan",
             "link": "https://www.nza.nl/actueel/nieuws/2026/12/10/nza-past-onderdelen-tarieven-mondzorg-2027-aan",
             "publishedDate": "10/12/2026 16:00",
@@ -1703,6 +1686,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Eigen bijdrage jeugdzorg bedreigt kinderrechten - Het Financieele Dagblad",
+            "link": "https://fd.nl/opinie/1622086/eigen-bijdrage-jeugdzorg-bedreigt-kinderrechten",
+            "publishedDate": "10/12/2026 15:00",
+            "source": "fd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Aanbiedingsbrief antwoorden op Kamervragen over suppletoire begroting december 2026 VWS",
@@ -1814,6 +1808,17 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eigen bijdrage jeugdzorg onder vuur - RTV Midden-Groningen",
+            "link": "https://www.middengroningennieuws.nl/eigen-bijdrage-jeugdzorg-onder-vuur/",
+            "publishedDate": "10/12/2026 13:25",
+            "source": "middengroningennieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1938,26 +1943,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over aanbieding ontwerpregeling Verlenging Subsidie medisch noodzakelijke zorg aan onverzekerden 2027-2030 (SOV)",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/288c53fa-bcd4-4592-bad3-804c585ab1b3",
                     "publishedDate": "09/12/2026 17:27"
+                },
+                {
+                    "title": "Concept - Wijzigingsregeling verlenging SOV 2027-2030 tekst en toelichting",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3b7d8df5-8f23-4468-b178-74f7c81519a1",
+                    "publishedDate": "09/12/2026 17:27"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Concept - Wijzigingsregeling verlenging SOV 2027-2030 tekst en toelichting",
-            "link": "https://open.overheid.nl/details/3b7d8df5-8f23-4468-b178-74f7c81519a1",
-            "publishedDate": "09/12/2026 17:27",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2128,17 +2128,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
-            "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
-            "publishedDate": "09/12/2026 14:31",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Nieuwe handreiking helpt ziekenhuizen bij inzet Medisch Hulpverlener Acute Zorg",
             "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/nieuwe-handreiking-helpt-ziekenhuizen-bij-inzet-medisch-hulpverlener-acute",
             "publishedDate": "09/12/2026 13:35",
@@ -2218,17 +2207,6 @@
             "source": "denederlandseggz.nl",
             "category": "Overig",
             "feed_label": "Nederlandse ggz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
-            "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
-            "publishedDate": "09/12/2026 09:09",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2446,6 +2424,24 @@
                 }
             ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
+            "publishedDate": "08/12/2026 10:05",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[CNV] GGZ in actie op 10 december",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
+                    "publishedDate": "08/12/2026 07:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
