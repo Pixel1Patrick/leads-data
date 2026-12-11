@@ -25,7 +25,49 @@
             "source": "zorgwijzer.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Ziekenhuiscontracten 2027: heeft jouw ziekenhuis een contract? - Zorgwijzer",
+                    "source": "zorgwijzer.nl",
+                    "link": "https://www.zorgwijzer.nl/zorgverzekering-vergelijken/ziekenhuiscontract",
+                    "publishedDate": "10/12/2026 18:58"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Anna Ziekenhuis voor derde jaar op rij best beoordeelde ziekenhuis van Nederland - AD",
+            "link": "https://www.ad.nl/geldrop-mierlo/anna-ziekenhuis-voor-derde-jaar-op-rij-best-beoordeelde-ziekenhuis-van-nederland~ad2390b8/",
+            "publishedDate": "11/12/2026 15:45",
+            "source": "ad.nl, persportaal.anp.nl, zorgwijzer.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Dit zijn de 10 beste ziekenhuizen van Nederland volgens pati\u00ebnten - Zorgwijzer",
+                    "source": "zorgwijzer.nl",
+                    "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/dit-zijn-de-10-beste-ziekenhuizen-van-nederland-volgens-patienten",
+                    "publishedDate": "10/12/2026 18:26"
+                },
+                {
+                    "title": "Pati\u00ebnten geven Nederlandse ziekenhuizen gemiddeld een 8,6 - ANP Persportaal",
+                    "source": "persportaal.anp.nl",
+                    "link": "https://persportaal.anp.nl/artikel/a1865ae2-5a92-44cb-aeec-d57b3ae89ffe/patinten-geven-nederlandse-ziekenhuizen-gemiddeld-een-86",
+                    "publishedDate": "10/12/2026 15:30"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Mogelijk sprake van belangenverstrengeling met dubbele functie Sergio Lagadeau",
+            "link": "https://sun.sr/nieuws/lokaal/mogelijk-sprake-van-belangenverstrengeling-met-dubbele-functie-sergio-lagadeau?id=46499",
+            "publishedDate": "11/12/2026 15:44",
+            "source": "sun.sr",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -106,18 +148,11 @@
             "title": "Werkbezoek Marga Klomp\u00e9 - WINTERSWIJK - VVD",
             "link": "https://www.vvd.nl/gemeente-winterswijk/nieuws/werkbezoek-marga-klompe/",
             "publishedDate": "11/12/2026 15:11",
-            "source": "eilandennieuws.nl, vvd.nl",
+            "source": "vvd.nl",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "SGP-fractie maakt kennis met de dagelijkse praktijk bij Sjaloom Zorg | Eilanden-Nieuws",
-                    "source": "eilandennieuws.nl",
-                    "link": "https://www.eilandennieuws.nl/algemeen/algemeen/29160/sgp-fractie-maakt-kennis-met-de-dagelijkse-praktijk-bij-sjaloom-zorg",
-                    "publishedDate": "11/12/2026 14:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -127,6 +162,17 @@
             "source": "huizernieuws.nl",
             "category": "Overig",
             "feed_label": "Alert zorgorganisatie",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Als we niet naar Duitsland waren gegaan, was hij er nu niet geweest - Stirezo Pro Life",
+            "link": "https://stirezo.nl/artikelen/als-we-niet-naar-duitsland-waren-gegaan-was-hij-er-nu-niet-geweest",
+            "publishedDate": "11/12/2026 15:02",
+            "source": "stirezo.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -151,6 +197,24 @@
             "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Congres verduurzaming in de zorg: samen maak je het verschil - NVZ-ziekenhuizen.nl",
+            "link": "https://www.nvz-ziekenhuizen.nl/actualiteit-en-opinie/congres-verduurzaming-de-zorg-samen-maak-je-het-verschil",
+            "publishedDate": "11/12/2026 14:51",
+            "source": "nvz-ziekenhuizen.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Congres verduurzaming in de zorg: samen maak je het verschil",
+                    "source": "nvz-ziekenhuizen.nl",
+                    "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/congres-verduurzaming-de-zorg-samen-maak-je-het-verschil",
+                    "publishedDate": "11/12/2026 11:13"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -212,11 +276,18 @@
             "title": "Pati\u00ebnt krijgt eerste 3D-geprint medicijn: durven Rotterdammers ze te slikken?",
             "link": "https://openrotterdam.nl/patient-krijgt-eerste-3d-geprint-medicijn-durven-rotterdammers-ze-te-slikken/",
             "publishedDate": "11/12/2026 14:26",
-            "source": "openrotterdam.nl",
+            "source": "openrotterdam.nl, volkskrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dappere proefpersonen in Nijmegen met malaria besmet om nieuwe medicijnen te testen",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/wetenschap/dappere-proefpersonen-in-nijmegen-met-malaria-besmet-om-nieuwe-medicijnen-te-testen-het-leek-mij-interessant-om-mee-te-maken~bd385d47/",
+                    "publishedDate": "11/12/2026 05:24"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -234,9 +305,33 @@
             "title": "Golf van griep en corona: houd rekening met meer verzuim - Personeelsnet",
             "link": "https://www.personeelsnet.nl/bericht/golf-van-griep-en-corona-houd-rekening-met-meer-ziekteverzuim",
             "publishedDate": "11/12/2026 14:16",
-            "source": "personeelsnet.nl",
+            "source": "knack.be, personeelsnet.nl, rivm.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Viroloog Steven Van Gucht: 'Er liggen meer pati\u00ebnten met griep en RSV in het ziekenhuis ... - Knack",
+                    "source": "knack.be",
+                    "link": "https://www.knack.be/nieuws/gezondheid/steven-van-gucht-over-de-wintervirussen-mocht-dit-scenario-zich-vijf-jaar-gelden-hebben-afgespeeld-dan-zaten-we-met-een-enorm-probleem/",
+                    "publishedDate": "10/12/2026 18:11"
+                },
+                {
+                    "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
+                    "publishedDate": "09/12/2026 14:31"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "SGP-fractie maakt kennis met de dagelijkse praktijk bij Sjaloom Zorg | Eilanden-Nieuws",
+            "link": "https://www.eilandennieuws.nl/algemeen/algemeen/29160/sgp-fractie-maakt-kennis-met-de-dagelijkse-praktijk-bij-sjaloom-zorg",
+            "publishedDate": "11/12/2026 14:01",
+            "source": "eilandennieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgorganisatie",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -256,33 +351,82 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "lad.nl",
+            "source": "1zwolle.nl, cnv.nl, denederlandseggz.nl, fd.nl, fnv.nl, ggznieuws.nl, lad.nl, nl.headtopics.com, nu91.nl, rtvdrenthe.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 11,
+            "extra_bronnen": [
+                {
+                    "title": "Duizenden ggz-werknemers in actie voor betere cao - CNV",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+                    "publishedDate": "11/12/2026 13:21"
+                },
+                {
+                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+                    "publishedDate": "09/12/2026 14:52"
+                },
+                {
+                    "title": "Acties in ggz-instellingen rondom cao - - GGZ nieuws",
+                    "source": "ggznieuws.nl",
+                    "link": "https://www.ggznieuws.nl/acties-in-ggz-instellingen-rondom-cao/",
+                    "publishedDate": "11/12/2026 10:12"
+                },
+                {
+                    "title": "[GGZ] Acties in ggz-instellingen rondom cao",
+                    "source": "denederlandseggz.nl",
+                    "link": "https://www.denederlandseggz.nl/nieuws/2026/acties-in-ggz-instellingen-rondom-cao",
+                    "publishedDate": "10/12/2026 08:34"
+                },
+                {
+                    "title": "GGZ-personeel staakt voor het eerst in dertig jaar voor betere cao | Ggz-Actie - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/het-houdt-een-keer-op-en-dat-is-nu-personeel-parnassia-90629968",
+                    "publishedDate": "11/12/2026 05:48"
+                },
+                {
+                    "title": "Medewerkers in geestelijke gezondheidszorg leggen werk neer voor loonsverhoging",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/economie/1622137/medewerkers-in-geestelijke-gezondheidszorg-leggen-werk-neer-voor-loonsverhoging",
+                    "publishedDate": "11/12/2026 01:05"
+                },
+                {
+                    "title": "Uitgeblust ggz-personeel staakt: 'We staan op verzuipen' - RTV Drenthe",
+                    "source": "rtvdrenthe.nl",
+                    "link": "https://www.rtvdrenthe.nl/nieuws/19024695/uitgeblust-ggz-personeel-staakt-we-staan-op-verzuipen",
+                    "publishedDate": "10/12/2026 19:58"
+                },
+                {
+                    "title": "GGZ-medewerkers Dimence staken vandaag, behandelafspraken mogelijk afgezegd",
+                    "source": "1zwolle.nl",
+                    "link": "https://1zwolle.nl/nieuws/219486/ggz-medewerkers-dimence-staken-vandaag-behandelafspraken-mogelijk-afgezegd.html",
+                    "publishedDate": "10/12/2026 19:15"
+                },
+                {
+                    "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
+                    "publishedDate": "09/12/2026 09:09"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Weemen Foundation schenkt \u20ac11.000 aan regionale ziekenhuizen - De Maas Driehoek",
             "link": "https://www.kliknieuwsdemaasdriehoek.nl/nieuws/algemeen/260245/weemen-foundation-schenkt-euro11-000-aan-regionale-ziekenhuizen",
             "publishedDate": "11/12/2026 13:51",
-            "source": "ad.nl, gelderlander.nl, kliknieuwsdemaasdriehoek.nl",
+            "source": "ad.nl, kliknieuwsdemaasdriehoek.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Weemen Foundation schenkt 11.000 euro aan kinderafdelingen van regionale ziekenhuizen - AD",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/nijmegen/weemen-foundation-schenkt-11-000-euro-aan-kinderafdelingen-van-regionale-ziekenhuizen~ad79aa59/",
                     "publishedDate": "11/12/2026 12:46"
-                },
-                {
-                    "title": "Weemen Foundation schenkt 11.000 euro aan kinderafdelingen van regionale ziekenhuizen | Regio",
-                    "source": "gelderlander.nl",
-                    "link": "https://www.gelderlander.nl/venlo/weemen-foundation-schenkt-11-000-euro-aan-kinderafdelingen-van-regionale-ziekenhuizen~a5e76a24/",
-                    "publishedDate": "11/12/2026 11:07"
                 }
             ],
             "belangrijkheid": 0
@@ -297,24 +441,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Duizenden ggz-werknemers in actie voor betere cao - CNV",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-            "publishedDate": "11/12/2026 13:21",
-            "source": "cnv.nl, fnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
-                    "publishedDate": "09/12/2026 14:52"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "De Hoogstraat start blended revalidatiezorg met Minddistrict - ICT&amp;health",
@@ -366,8 +492,8 @@
             "publishedDate": "11/12/2026 12:49",
             "source": "consumentenbond.nl",
             "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -426,17 +552,11 @@
             "title": "Ziekenhuizen melden minder calamiteiten bij de inspectie maar een eenduidige oorzaak ontbreekt",
             "link": "https://huisartsvandaag.nl/ziekenhuizen-melden-minder-calamiteiten-bij-de-inspectie-maar-een-eenduidige-oorzaak-ontbreekt/",
             "publishedDate": "11/12/2026 12:12",
-            "source": "huisartsvandaag.nl, igj.nl, zorgkrant.nl",
+            "source": "huisartsvandaag.nl, igj.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Daling melden calamiteiten door ziekenhuizen - Zorgkrant",
-                    "source": "zorgkrant.nl",
-                    "link": "https://www.zorgkrant.nl/ziekenhuis/21774-daling-melden-calamiteiten-door-ziekenhuizen",
-                    "publishedDate": "11/12/2026 09:11"
-                },
                 {
                     "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig",
                     "source": "igj.nl",
@@ -483,35 +603,18 @@
             "title": "Artsen roepen op: 'Stel een minimumleeftijd van 16 jaar in voor alle e-bikes'",
             "link": "https://demedischspecialist.nl/nieuwsoverzicht/nieuws/artsen-roepen-op-stel-een-minimumleeftijd-van-16-jaar-voor-alle-e-bikes",
             "publishedDate": "11/12/2026 11:38",
-            "source": "demedischspecialist.nl, medischcontact.nl, vn.nl",
+            "source": "demedischspecialist.nl, medischcontact.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Artsen roepen op: 'Stel een minimumleeftijd van 16 jaar in voor alle e-bikes'",
                     "source": "medischcontact.nl",
                     "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/nieuwsartikel/artsen-roepen-op-stel-een-minimumleeftijd-van-16-jaar-in-voor-alle-e-bikes",
                     "publishedDate": "10/12/2026 19:28"
-                },
-                {
-                    "title": "Artsen waarschuwen: wildgroei aan medische webshops gaat zeker tot doden leiden",
-                    "source": "vn.nl",
-                    "link": "https://www.vn.nl/wildgroei-aan-medische-webshops-leidt-tot-groeiende-risicos-voor-patienten",
-                    "publishedDate": "11/12/2026 05:10"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Congres verduurzaming in de zorg: samen maak je het verschil",
-            "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/congres-verduurzaming-de-zorg-samen-maak-je-het-verschil",
-            "publishedDate": "11/12/2026 11:13",
-            "source": "nvz-ziekenhuizen.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "NVZ Nieuws",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -580,17 +683,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "VieCuri krijgt twee nieuwe erkenningen voor topklinische zorg - Peel en Maas Venray",
-            "link": "https://www.peelenmaasvenray.nl/nieuws/nieuws/115965/viecuri-krijgt-twee-nieuwe-erkenningen-voor-topklinische-zorg",
-            "publishedDate": "11/12/2026 10:54",
-            "source": "peelenmaasvenray.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Partijen overleggen voor oplossing huisarts Andijk - Noordhollands Dagblad",
             "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/partijen-overleggen-voor-oplossing-huisarts-andijk/165947369.html",
             "publishedDate": "11/12/2026 10:49",
@@ -608,38 +700,9 @@
             "source": "nvz-ziekenhuizen.nl",
             "category": "Brancheverenigingen",
             "feed_label": "NVZ Nieuws",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgviewer sluit Zorggroep Drenthe aan - Nieuws uit de gemeente Tynaarlo e.o",
-            "link": "https://www.oostermoer.info/nieuws/algemeen/125410/zorgviewer-sluit-zorggroep-drenthe-aan",
-            "publishedDate": "11/12/2026 10:33",
-            "source": "oostermoer.info",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Acties in ggz-instellingen rondom cao - - GGZ nieuws",
-            "link": "https://www.ggznieuws.nl/acties-in-ggz-instellingen-rondom-cao/",
-            "publishedDate": "11/12/2026 10:12",
-            "source": "denederlandseggz.nl, ggznieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[GGZ] Acties in ggz-instellingen rondom cao",
-                    "source": "denederlandseggz.nl",
-                    "link": "https://www.denederlandseggz.nl/nieuws/2026/acties-in-ggz-instellingen-rondom-cao",
-                    "publishedDate": "10/12/2026 08:34"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Stap voor stap naar een digitale rode telefoon - ICT&amp;health",
@@ -675,17 +738,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Personeel AZ Rivierenland neemt massaal fiets naar werk - RTV",
-            "link": "https://www.rtv.be/actualiteit-en-nieuws-gezondheid-en-welzijn/personeel-az-rivierenland-neemt-massaal-fiets-naar-werk",
-            "publishedDate": "11/12/2026 09:40",
-            "source": "rtv.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nieuwe beleidsregel NZa ondersteunt impactvolle zorgvernieuwingen",
             "link": "https://www.nza.nl/actueel/nieuws/2026/12/11/nieuwe-beleidsregel-nza-ondersteunt-impactvolle-zorgvernieuwingen",
             "publishedDate": "11/12/2026 09:30",
@@ -703,17 +755,6 @@
             "source": "hetkontakt.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Marcel Levi gaf leiding aan zeven ziekenhuizen in Londen en was bestuursvoorzitter ... - Instagram",
-            "link": "https://www.instagram.com/reel/Dgw8_lzAKdd/",
-            "publishedDate": "11/12/2026 09:15",
-            "source": "instagram.com",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -874,11 +915,18 @@
             "title": "Zorgonderneemster uit Koekange failliet, twee keer op de vingers getikt door inspectie - RTV Drenthe",
             "link": "https://www.rtvdrenthe.nl/nieuws/19023105/zorgonderneemster-uit-koekange-failliet-twee-keer-op-de-vingers-getikt-door-inspectie",
             "publishedDate": "11/12/2026 06:03",
-            "source": "rtvdrenthe.nl",
+            "source": "destentor.nl, rtvdrenthe.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Vrouw uit Ens verzet zich tegen inbeslagname van 73 dieren: 'Een rommelig erf is geen slechte zorg'",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/noordoostpolder/vrouw-uit-ens-verzet-zich-tegen-inbeslagname-van-73-dieren-een-rommelig-erf-is-geen-slechte-zorg~a1912f08/",
+                    "publishedDate": "10/12/2026 22:30"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -893,34 +941,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "GGZ-personeel staakt voor het eerst in dertig jaar voor betere cao | Ggz-Actie - Head Topics",
-            "link": "https://nl.headtopics.com/news/het-houdt-een-keer-op-en-dat-is-nu-personeel-parnassia-90629968",
-            "publishedDate": "11/12/2026 05:48",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Net als Jelle (14) eindelijk zijn plek vindt, hangt jeugdhulp wekenlang aan zijden draad",
             "link": "https://www.ad.nl/alphen-aan-den-rijn/net-als-jelle-14-eindelijk-zijn-plek-vindt-hangt-jeugdhulp-wekenlang-aan-zijden-draad~a72f6be6/",
             "publishedDate": "11/12/2026 05:35",
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Dappere proefpersonen in Nijmegen met malaria besmet om nieuwe medicijnen te testen",
-            "link": "https://www.volkskrant.nl/wetenschap/dappere-proefpersonen-in-nijmegen-met-malaria-besmet-om-nieuwe-medicijnen-te-testen-het-leek-mij-interessant-om-mee-te-maken~bd385d47/",
-            "publishedDate": "11/12/2026 05:24",
-            "source": "volkskrant.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -973,6 +999,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Artsen waarschuwen: wildgroei aan medische webshops gaat zeker tot doden leiden",
+            "link": "https://www.vn.nl/wildgroei-aan-medische-webshops-leidt-tot-groeiende-risicos-voor-patienten",
+            "publishedDate": "11/12/2026 05:10",
+            "source": "vn.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Kamervragen over misstanden De Beuk Staete en toezicht minister Sterk - Head Topics",
             "link": "https://nl.headtopics.com/news/kamervragen-over-misstanden-de-beuk-staete-en-toezicht-90625589",
             "publishedDate": "11/12/2026 03:23",
@@ -993,30 +1030,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Medewerkers in geestelijke gezondheidszorg leggen werk neer voor loonsverhoging",
-            "link": "https://fd.nl/economie/1622137/medewerkers-in-geestelijke-gezondheidszorg-leggen-werk-neer-voor-loonsverhoging",
-            "publishedDate": "11/12/2026 01:05",
-            "source": "cnv.nl, fd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
-                    "publishedDate": "08/12/2026 10:05"
-                },
-                {
-                    "title": "[CNV] GGZ in actie op 10 december",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
-                    "publishedDate": "08/12/2026 07:00"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "[Nieuws] Eerste stap richting Wmo-hervorming \u00e9n start van het gesprek over \u00e9\u00e9n zorgwet voor ouderen en chronisch zieken",
@@ -1085,34 +1098,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vrouw uit Ens verzet zich tegen inbeslagname van 73 dieren: 'Een rommelig erf is geen slechte zorg'",
-            "link": "https://www.destentor.nl/noordoostpolder/vrouw-uit-ens-verzet-zich-tegen-inbeslagname-van-73-dieren-een-rommelig-erf-is-geen-slechte-zorg~a1912f08/",
-            "publishedDate": "10/12/2026 22:30",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Ik overweeg hormoontherapie tegen overgangsklachten. Moet ik vragen om bio-identieke ...",
             "link": "https://www.trouw.nl/gezondheid/ik-overweeg-hormoontherapie-tegen-overgangsklachten-moet-ik-vragen-om-bio-identieke-hormonen-of-om-synthetische~b6b6717d/",
             "publishedDate": "10/12/2026 22:29",
             "source": "trouw.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Edwin Evers kreeg diabetes type 2. Zijn medicijnen zitten nog in de verpakking - YouTube",
-            "link": "https://www.youtube.com/watch?v=AQA5bPlJ3lk",
-            "publishedDate": "10/12/2026 22:22",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1271,17 +1262,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Uitgeblust ggz-personeel staakt: 'We staan op verzuipen' - RTV Drenthe",
-            "link": "https://www.rtvdrenthe.nl/nieuws/19024695/uitgeblust-ggz-personeel-staakt-we-staan-op-verzuipen",
-            "publishedDate": "10/12/2026 19:58",
-            "source": "rtvdrenthe.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Brand op Praktijk Huisarts Twenthe-plein in Almelo - 112Meldkamer.nl",
             "link": "https://112meldkamer.nl/nieuws/2026/12/10/brand-op-praktijk-huisarts-twenthe-plein-in-almelo",
             "publishedDate": "10/12/2026 19:47",
@@ -1339,28 +1319,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "GGZ-medewerkers Dimence staken vandaag, behandelafspraken mogelijk afgezegd",
-            "link": "https://1zwolle.nl/nieuws/219486/ggz-medewerkers-dimence-staken-vandaag-behandelafspraken-mogelijk-afgezegd.html",
-            "publishedDate": "10/12/2026 19:15",
-            "source": "1zwolle.nl",
-            "category": "Overig",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Ziekenhuiscontracten 2027: heeft jouw ziekenhuis een contract? - Zorgwijzer",
-            "link": "https://www.zorgwijzer.nl/zorgverzekering-vergelijken/ziekenhuiscontract",
-            "publishedDate": "10/12/2026 18:58",
-            "source": "zorgwijzer.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Zorgaanbieder sleept gemeenten voor rechter \u2022 Heldenmedaille voor Almeerse - Omroep Flevoland",
             "link": "https://www.omroepflevoland.nl/nieuws/534759/nieuwsoverzicht-1012-or-zorgaanbieder-sleept-gemeenten-voor-rechter-*-heldenmedaille-voor-almeerse",
             "publishedDate": "10/12/2026 18:54",
@@ -1383,17 +1341,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Dit zijn de 10 beste ziekenhuizen van Nederland volgens pati\u00ebnten - Zorgwijzer",
-            "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/dit-zijn-de-10-beste-ziekenhuizen-van-nederland-volgens-patienten",
-            "publishedDate": "10/12/2026 18:26",
-            "source": "zorgwijzer.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Udens ziekenhuis waarschuwt: pati\u00ebnten moeten mogelijk zelf zorgkosten betalen",
             "link": "https://www.hartvannederland.nl/milieu-gezondheid/zorg/artikelen/noord-brabant-uden-ziekenhuis-bernhoven-zorgverzekeraars-zorgkosten-2027",
             "publishedDate": "10/12/2026 18:25",
@@ -1403,17 +1350,6 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Viroloog Steven Van Gucht: 'Er liggen meer pati\u00ebnten met griep en RSV in het ziekenhuis ... - Knack",
-            "link": "https://www.knack.be/nieuws/gezondheid/steven-van-gucht-over-de-wintervirussen-mocht-dit-scenario-zich-vijf-jaar-gelden-hebben-afgespeeld-dan-zaten-we-met-een-enorm-probleem/",
-            "publishedDate": "10/12/2026 18:11",
-            "source": "knack.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "Wie betaalt de spoedzorg voor onverzekerden? Rechtszaak even stil - Aruba.nu",
@@ -1638,17 +1574,6 @@
             "link": "https://www.despecialist.eu/nl/nieuws/agressie-in-ziekenhuizen-twee-brusselse-ziekenhuizen-testen-online-klachtenprocedure.html",
             "publishedDate": "10/12/2026 15:33",
             "source": "despecialist.eu",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Pati\u00ebnten geven Nederlandse ziekenhuizen gemiddeld een 8,6 - ANP Persportaal",
-            "link": "https://persportaal.anp.nl/artikel/a1865ae2-5a92-44cb-aeec-d57b3ae89ffe/patinten-geven-nederlandse-ziekenhuizen-gemiddeld-een-86",
-            "publishedDate": "10/12/2026 15:30",
-            "source": "persportaal.anp.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
             "duplicate_count": 1,
@@ -1996,39 +1921,59 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 6,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap",
+            "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
+            "publishedDate": "09/12/2026 15:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "Kamerbrief over Voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/de95ecf7-adb3-480a-9669-8f011b18ba07",
-                    "publishedDate": "09/12/2026 15:33"
-                },
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
                     "publishedDate": "09/12/2026 15:23"
-                },
-                {
-                    "title": "[WOO] Stand van zaken aanbevelingen VN-comit\u00e9 Handicap 2026",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
-                    "publishedDate": "09/12/2026 15:23"
-                },
-                {
-                    "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
-                    "publishedDate": "09/12/2026 15:23"
-                },
-                {
-                    "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
-                    "publishedDate": "09/12/2026 15:23"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[WOO] Stand van zaken aanbevelingen VN-comit\u00e9 Handicap 2026",
+            "link": "https://open.overheid.nl/details/bb76e104-7095-42ce-86f3-dc34df3ebae1",
+            "publishedDate": "09/12/2026 15:23",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
+            "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
+            "publishedDate": "09/12/2026 15:23",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
+            "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
+            "publishedDate": "09/12/2026 15:23",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2059,17 +2004,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Golf van luchtweginfecties in Nederland: griep en corona zorgen voor veel zieken",
-            "link": "https://www.rivm.nl/nieuws/golf-van-luchtweginfecties-in-nederland-griep-en-corona-zorgen-voor-veel-zieken",
-            "publishedDate": "09/12/2026 14:31",
-            "source": "rivm.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "RIVM Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Nieuwe handreiking helpt ziekenhuizen bij inzet Medisch Hulpverlener Acute Zorg",
@@ -2151,17 +2085,6 @@
             "source": "denederlandseggz.nl",
             "category": "Overig",
             "feed_label": "Nederlandse ggz",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
-            "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
-            "publishedDate": "09/12/2026 09:09",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2379,6 +2302,24 @@
                 }
             ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] 10 December landelijke actie & stakingsuitkering",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/10-december-landelijke-actie-stakingsuitkering/",
+            "publishedDate": "08/12/2026 10:05",
+            "source": "cnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[CNV] GGZ in actie op 10 december",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/ggz-in-actie-op-10-december/",
+                    "publishedDate": "08/12/2026 07:00"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over nieuwe gegevens over donorconceptie in het (recente) verleden",
