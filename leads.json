@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Nieuw medicijn voor zeldzame galwegziekte PSC",
+            "link": "https://www.cbg-meb.nl/actueel/nieuws/2026/12/11/nieuw-medicijn-voor-zeldzame-galwegziekte",
+            "publishedDate": "11/12/2026 14:00",
+            "source": "cbg-meb.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "College ter Beoordeling van Geneesmiddelen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
@@ -158,15 +169,8 @@
             "source": "nivel.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "wekelijkse aantallen contacten in medicatievoorschriften in 2024-2026. - Nivel",
-                    "source": "nivel.nl",
-                    "link": "https://www.nivel.nl/nl/publicatie/obesitas-de-huisartsenpraktijk-wekelijkse-aantallen-contacten-medicatievoorschriften",
-                    "publishedDate": "11/12/2026 09:43"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -319,6 +323,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "wekelijkse aantallen contacten in medicatievoorschriften in 2024-2026. - Nivel",
+            "link": "https://www.nivel.nl/nl/publicatie/obesitas-de-huisartsenpraktijk-wekelijkse-aantallen-contacten-medicatievoorschriften",
+            "publishedDate": "11/12/2026 09:43",
+            "source": "nivel.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Nieuwe beleidsregel NZa ondersteunt impactvolle zorgvernieuwingen",
             "link": "https://www.nza.nl/actueel/nieuws/2026/12/11/nieuwe-beleidsregel-nza-ondersteunt-impactvolle-zorgvernieuwingen",
             "publishedDate": "11/12/2026 09:30",
@@ -419,18 +434,11 @@
             "title": "Nivel vindt geen duidelijke verklaring voor daling calamiteitenmeldingen ziekenhuizen",
             "link": "https://www.letselschade.nu/overig/nivel-vindt-geen-duidelijke-verklaring-voor-daling-calamiteitenmeldingen-ziekenhuizen/",
             "publishedDate": "11/12/2026 08:06",
-            "source": "igj.nl, letselschade.nu",
+            "source": "letselschade.nu",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig",
-                    "source": "igj.nl",
-                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/10/ziekenhuizen-melden-minder-calamiteiten-oorzaak-niet-eenduidig",
-                    "publishedDate": "10/12/2026 10:00"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -536,11 +544,18 @@
             "title": "Zorgonderneemster uit Koekange failliet, twee keer op de vingers getikt door inspectie - RTV Drenthe",
             "link": "https://www.rtvdrenthe.nl/nieuws/19023105/zorgonderneemster-uit-koekange-failliet-twee-keer-op-de-vingers-getikt-door-inspectie",
             "publishedDate": "11/12/2026 06:03",
-            "source": "rtvdrenthe.nl",
+            "source": "rtvdrenthe.nl, rtvutrecht.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Jeugdzorginstelling in Houten haalt camera's weg na tik op de vingers van inspectie - RTV Utrecht",
+                    "source": "rtvutrecht.nl",
+                    "link": "https://www.rtvutrecht.nl/nieuws/4131282/jeugdzorginstelling-in-houten-haalt-cameras-weg-na-tik-op-de-vingers-van-inspectie",
+                    "publishedDate": "10/12/2026 21:25"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -580,11 +595,24 @@
             "title": "Premier Jetten bezoekt Zwolle: `Alleen meer geld toevoegen is niet de oplossing` - Drimble",
             "link": "https://drimble.nl/regio/overijssel/zwolle/108869928/video-premier-jetten-bezoekt-zwolle-alleen-meer-geld-toevoegen-is-niet-de-oplossing.html",
             "publishedDate": "11/12/2026 05:13",
-            "source": "drimble.nl",
+            "source": "1zwolle.nl, drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "VIDEO | Premier Jetten bezoekt Zwolle: 'Alleen meer geld toevoegen is niet de oplossing'",
+                    "source": "1zwolle.nl",
+                    "link": "https://1zwolle.nl/nieuws/219521/video-premier-jetten-bezoekt-zwolle-alleen-meer-geld-toevoegen-is-niet-de-oplossing.html",
+                    "publishedDate": "10/12/2026 17:34"
+                },
+                {
+                    "title": "Jetten onder de indruk van Zwolse aanpak jeugdhulp: `Kan voorbeeld zijn` | Zwolle",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/overijssel/zwolle/108858277/jetten-onder-de-indruk-van-zwolse-aanpak-jeugdhulp-kan-voorbeeld-zijn.html",
+                    "publishedDate": "10/12/2026 11:16"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -771,45 +799,14 @@
             "belangrijkheid": 1
         },
         {
-            "title": "Jeugdzorginstelling in Houten haalt camera's weg na tik op de vingers van inspectie - RTV Utrecht",
-            "link": "https://www.rtvutrecht.nl/nieuws/4131282/jeugdzorginstelling-in-houten-haalt-cameras-weg-na-tik-op-de-vingers-van-inspectie",
-            "publishedDate": "10/12/2026 21:25",
-            "source": "igj.nl, rtvutrecht.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Einde aanwijzing voor De Grote Geer in Houten",
-                    "source": "igj.nl",
-                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
-                    "publishedDate": "08/12/2026 11:01"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Premier Jetten onder de indruk van jeugdhulp in Zwolle-Zuid",
             "link": "https://zwollezuidnieuws.nl/nieuws/8643-premier-jetten-onder-de-indruk-van-jeugdhulp-in-zwolle-zuid",
             "publishedDate": "10/12/2026 21:02",
-            "source": "1zwolle.nl, drimble.nl, zwollezuidnieuws.nl",
+            "source": "zwollezuidnieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "VIDEO | Premier Jetten bezoekt Zwolle: 'Alleen meer geld toevoegen is niet de oplossing'",
-                    "source": "1zwolle.nl",
-                    "link": "https://1zwolle.nl/nieuws/219521/video-premier-jetten-bezoekt-zwolle-alleen-meer-geld-toevoegen-is-niet-de-oplossing.html",
-                    "publishedDate": "10/12/2026 17:34"
-                },
-                {
-                    "title": "Jetten onder de indruk van Zwolse aanpak jeugdhulp: `Kan voorbeeld zijn` | Zwolle",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/overijssel/zwolle/108858277/jetten-onder-de-indruk-van-zwolse-aanpak-jeugdhulp-kan-voorbeeld-zijn.html",
-                    "publishedDate": "10/12/2026 11:16"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1048,7 +1045,7 @@
             "source": "sjgweert.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1067,18 +1064,22 @@
             "title": "Studie: Meer dan de helft van de ziekenhuizen verouderd en toe aan renovatie - Cobouw",
             "link": "https://www.cobouw.nl/341385/studie-meer-dan-de-helft-van-de-ziekenhuizen-verouderd-en-toe-aan-renovatie",
             "publishedDate": "10/12/2026 19:04",
-            "source": "cobouw.nl, financieel-management.nl",
+            "source": "cobouw.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Ziekenhuizen: 9 miljard nodig voor vastgoed, maar een derde kan vernieuwing niet betalen",
-                    "source": "financieel-management.nl",
-                    "link": "https://financieel-management.nl/artikel/ziekenhuizen-9-miljard-nodig-voor-vastgoed-maar-een-derde-kan-vernieuwing-niet-betalen/",
-                    "publishedDate": "10/12/2026 19:02"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen: 9 miljard nodig voor vastgoed, maar een derde kan vernieuwing niet betalen",
+            "link": "https://financieel-management.nl/artikel/ziekenhuizen-9-miljard-nodig-voor-vastgoed-maar-een-derde-kan-vernieuwing-niet-betalen/",
+            "publishedDate": "10/12/2026 19:02",
+            "source": "financieel-management.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -1672,24 +1673,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Van zorgverzekeraar veranderen? Een beugel, een brug of minder premie geven vaak de doorslag",
-            "link": "https://www.ad.nl/geld/van-zorgverzekeraar-veranderen-een-beugel-een-brug-of-minder-premie-geven-vaak-de-doorslag~a397e99f/",
-            "publishedDate": "10/12/2026 13:53",
-            "source": "ad.nl, bndestem.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Van zorgverzekeraar veranderen? Een beugel, een brug of minder premie geven vaak de doorslag",
-                    "source": "bndestem.nl",
-                    "link": "https://www.bndestem.nl/geld/van-zorgverzekeraar-veranderen-een-beugel-een-brug-of-minder-premie-geven-vaak-de-doorslag~a397e99f/",
-                    "publishedDate": "10/12/2026 13:31"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nieuwe leidraad voor samenwerking tussen pati\u00ebntenorganisaties en medicijnbedrijven",
             "link": "https://nierstichting.nl/nieuws/leidraad-helpt-patientenorganisaties-en-medicijnbedrijven-beter-samenwerken",
             "publishedDate": "10/12/2026 13:49",
@@ -1740,7 +1723,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie amendementen Ontwerpbegroting VWS 2027",
@@ -1753,6 +1736,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3e75da18-b16a-44cd-8530-c759dece4374",
                     "publishedDate": "04/12/2026 17:48"
+                },
+                {
+                    "title": "appreciaties op amendementen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/57408070-6bbf-45a1-9e82-b8d409d859de",
+                    "publishedDate": "10/12/2026 13:26"
                 }
             ],
             "belangrijkheid": 0
@@ -1769,12 +1758,12 @@
             "belangrijkheid": 1
         },
         {
-            "title": "appreciaties op amendementen",
-            "link": "https://open.overheid.nl/details/57408070-6bbf-45a1-9e82-b8d409d859de",
-            "publishedDate": "10/12/2026 13:26",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
+            "title": "Van zorgverzekeraar veranderen? Een beugel, een brug of minder premie geven vaak de doorslag",
+            "link": "https://www.bndestem.nl/geld/van-zorgverzekeraar-veranderen-een-beugel-een-brug-of-minder-premie-geven-vaak-de-doorslag~a397e99f/",
+            "publishedDate": "10/12/2026 13:31",
+            "source": "bndestem.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1787,17 +1776,6 @@
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "LIVE Q&amp;A: 'Kan ik nog overstappen als mijn zorgverzekeraar de premie al heeft afgeschreven?'",
-            "link": "https://www.bd.nl/geld/live-qena-kan-ik-nog-overstappen-als-mijn-zorgverzekeraar-de-premie-al-heeft-afgeschreven~a397e99f/",
-            "publishedDate": "10/12/2026 13:15",
-            "source": "bd.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1835,17 +1813,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Deze zorgverzekeraar wordt al 10 jaar het best beoordeeld (en dit is waarom) - Zorgwijzer",
-            "link": "https://www.zorgwijzer.nl/zorgverzekering-2027/deze-zorgverzekeraar-wordt-al-10-jaar-het-best-beoordeeld-en-dit-is-waarom",
-            "publishedDate": "10/12/2026 11:22",
-            "source": "zorgwijzer.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Menzis zet zorgverzekingsmarkt op scherp - VVP online -",
             "link": "https://vvponline.nl/nieuws/menzis-zet-zorgverzekingsmarkt-op-scherp/?gerelateerde_artikelen-page=1",
             "publishedDate": "10/12/2026 11:09",
@@ -1874,6 +1841,17 @@
             "source": "nza.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "NZa Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ziekenhuizen melden minder calamiteiten, oorzaak niet eenduidig",
+            "link": "https://www.igj.nl/actueel/nieuws/2026/12/10/ziekenhuizen-melden-minder-calamiteiten-oorzaak-niet-eenduidig",
+            "publishedDate": "10/12/2026 10:00",
+            "source": "igj.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "IGJ Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2412,6 +2390,17 @@
             "source": "cnv.nl",
             "category": "Vakbonden",
             "feed_label": "CNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Einde aanwijzing voor De Grote Geer in Houten",
+            "link": "https://www.igj.nl/actueel/nieuws/2026/12/08/einde-aanwijzing-voor-de-grote-geer-in-houten",
+            "publishedDate": "08/12/2026 11:01",
+            "source": "igj.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "IGJ Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
