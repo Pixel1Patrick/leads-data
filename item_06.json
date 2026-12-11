@@ -1,7 +1,7 @@
 {
-  "bijgewerkt_op": "11-12-2026 12:01",
+  "bijgewerkt_op": "11-12-2026 12:16",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 2,
+  "aantal_actie_nodig": 0,
   "aantal_kleine_punten": 1,
   "artikelen": [
     {
@@ -37,26 +37,11 @@
       "pub_datum": "11-12-2026 10:20",
       "pub_ts": 1796980816,
       "woorden": 177,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een duidelijke grammaticafout in de eerste alinea (onderwerp-persoonsvorm) en een interne onlogica met betrekking tot het jaartal 2027 in een artikel gepubliceerd in december 2026.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Hoog",
-          "citaat": "Onder meer de tarieven en prestaties voor fluoridebehandelingen, gevoelige tandhalzen en een spoedtarief voor wortelkanaalbehandelingen wordt aangepast.",
-          "uitleg": "Het onderwerp ('de tarieven en prestaties...') is meervoud, dus de persoonsvorm moet ook meervoud zijn ('worden' in plaats van 'wordt').",
-          "suggestie": "Onder meer de tarieven en prestaties voor fluoridebehandelingen, gevoelige tandhalzen en een spoedtarief voor wortelkanaalbehandelingen worden aangepast."
-        },
-        {
-          "type": "Inhoud",
-          "ernst": "Middel",
-          "citaat": "De NZa wilde bijvoorbeeld voor 2027 nieuwe regels invoeren voor fluoride en gevoelige tandhalzen. Zorgverleners zouden die behandelingen nog maar één keer per jaar mogen rekenen.",
-          "uitleg": "Aangezien de datum van publicatie 11-12-2026 is, is het jaar 2027 volgend jaar. De formulering 'wilde voor 2027' en 'zouden' klonken alsof het over een ver verleden gaat, terwijl het om toekomstige tarieven gaat die net zijn aangepast naar aanleiding van bezwaren. Dit kan scherper geformuleerd worden.",
-          "suggestie": "De NZa wilde voor 2027 aanvankelijk nieuwe regels invoeren..."
-        }
-      ],
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven vanuit een professionele skipr-stijl.",
+      "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T10:45:16.682748+00:00"
+      "gecheckt_op": "2026-12-11T11:16:32.036983+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/amsterdamse-wethouders-overleven-motie-van-afkeuring-over-fraude-met-zorggeld/",
@@ -91,26 +76,11 @@
       "pub_datum": "10-12-2026 17:09",
       "pub_ts": 1796918940,
       "woorden": 241,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een ernstige feitelijke slordigheid: in de slotzin wordt de ggz-instelling 'Arkin' abusief 'Artikel' genoemd. Daarnaast noemt de intro een actiedag op donderdag, terwijl de datum (10-12-2026) volgens de kalender een donderdag is, maar de tekst rept over een 'zondagsdienst' wat redactionele alertheid vereist op logische consistentie.",
-      "bevindingen": [
-        {
-          "type": "Inhoud",
-          "ernst": "Hoog",
-          "citaat": "Parnassia, Fivoor, Mondriaan en Artikel weigeren",
-          "uitleg": "'Artikel' is geen bekende ggz-instelling in dit kader; dit moet vrijwel zeker 'Arkin' zijn, zoals eerder in het artikel ook wordt genoemd.",
-          "suggestie": "Parnassia, Fivoor, Mondriaan en Arkin weigeren"
-        },
-        {
-          "type": "Inhoud",
-          "ernst": "Middel",
-          "citaat": "Cao-onderhandelaar Elise Merlijn (FNV) hekelt in een toespraak voor de aanwezige stakers het bestuur, meldt Zorgvisie. “Arkin heeft in de media laten weten...",
-          "uitleg": "Het artikel verwijst plotseling naar Zorgvisie ('meldt Zorgvisie' en 'Lees op Zorgvisie de complete reacties...'). Skipr is een zustertitel van Zorgvisie, maar interne cross-promotie naar het zusterblad is redactioneel ongebruikelijk en stoort de leeservaring voor de Skipr-lezer.",
-          "suggestie": "Verwijder de verwijzingen naar Zorgvisie of pas deze aan naar Skipr."
-        }
-      ],
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T10:45:16.682748+00:00"
+      "gecheckt_op": "2026-12-11T11:16:32.036983+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp/",
