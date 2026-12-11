@@ -1,29 +1,49 @@
 {
-  "bijgewerkt_op": "11-12-2026 16:14",
+  "bijgewerkt_op": "11-12-2026 16:30",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
-  "aantal_kleine_punten": 1,
+  "aantal_kleine_punten": 0,
   "artikelen": [
     {
+      "link": "https://www.skipr.nl/nieuws/dit-is-het-meest-gewaardeerde-ziekenhuis-van-nederland/",
+      "title": "Dit is het meest gewaardeerde ziekenhuis van Nederland",
+      "author": "Wilbert Zuil",
+      "pub_datum": "11-12-2026 16:04",
+      "pub_ts": 1797001487,
+      "woorden": 137,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig verzorgd en kent geen spelfouten of feitelijke tegenstrijdigheden.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-11T15:29:57.777165+00:00"
+    },
+    {
       "link": "https://www.skipr.nl/nieuws/bij-ten-minste-tien-specialismes-worden-treeknormen-niet-gehaald/",
-      "title": "Bij ten minste tien specialismen worden treeknormen niet gehaald",
+      "title": "Bij ten minste tien specialismen wordt treeknorm niet gehaald",
       "author": "Wilbert Zuil",
       "pub_datum": "11-12-2026 15:36",
       "pub_ts": 1796999812,
       "woorden": 230,
-      "oordeel": "Kleine punten",
-      "samenvatting": "Het artikel is inhoudelijk helder en goed geschreven, maar bevat één kleine tegenstrijdigheid rond de landelijke normen voor cardiologie in de alinea over de noordelijke provincies.",
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat een ernstige interne tegenstrijdigheid in de broodtekst over het al dan niet halen van de treeknorm bij cardiologie.",
       "bevindingen": [
         {
           "type": "Inhoud",
+          "ernst": "Hoog",
+          "citaat": "Maar bij cardiologie, dermatologie, gynaecologie, interne geneeskunde, kindergeneeskunde, longziekten, neurologie, oogheelkunde, reumatologie en urologie worden die normen niet gehaald.",
+          "uitleg": "In deze alinea wordt cardiologie genoemd als een van de specialismen waar de normen niet worden gehaald. Verderop in het artikel staat echter dat de norm voor cardiologie in het noorden wél wordt gehaald.",
+          "suggestie": "Pas de opsomming of de latere alinea aan zodat de feiten over cardiologie met elkaar in overeenstemming zijn."
+        },
+        {
+          "type": "Taal & spelling",
           "ernst": "Middel",
           "citaat": "Alleen voor een afspraak bij de cardiologie wordt in de noordelijke provincies de treeknorm net gehaald. Op landelijk niveau worden deze juist niet gehaald.",
-          "uitleg": "In de alinea erboven staat dat cardiologie juist behoort tot de specialismen waar de norm niet wordt gehaald. Dit strookt niet met elkaar.",
-          "suggestie": "Pas de zin aan zodat de landelijke status van cardiologie consistent blijft met eerdere vermeldingen in het stuk."
+          "uitleg": "'Deze' verwijst naar het meervoud van de normen, maar in de zin ervoor wordt 'de treeknorm' (enkelvoud) gebruikt.",
+          "suggestie": "Maak er 'wordt deze juist niet gehaald' van."
         }
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T15:13:40.671353+00:00"
+      "gecheckt_op": "2026-12-11T15:29:57.777165+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/amsterdam-umc-concentreert-patientenzorg-definitief-op-locatie-amc/",
@@ -143,34 +163,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T10:45:16.682748+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/cnv-duizenden-ggz-medewerkers-deden-mee-aan-actiedag/",
-      "title": "CNV: duizenden ggz-medewerkers deden mee aan actiedag",
-      "author": "Wilbert Zuil",
-      "pub_datum": "10-12-2026 17:09",
-      "pub_ts": 1796918940,
-      "woorden": 242,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat enkele storende taalfouten, waaronder een verkeerde samenstelling ('zondag dienstregeling') en een ontbrekend voorzetsel of onjuiste leestekens in een citaat van FNV naar Zorgvisie.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "## Zondag dienstregeling",
-          "uitleg": "Samenstellingen van een zelfstandig naamwoord en een andere term schrijf je in het Nederlands aan elkaar als één woord.",
-          "suggestie": "## Zondagsdienstregeling"
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Middel",
-          "citaat": "Cao-onderhandelaar Elise Merlijn (FNV) hekelt in een toespraak voor de aanwezige stakers het bestuur meldt Zorgvisie.",
-          "uitleg": "Er ontbreken komma's rond de bijzin 'meldt Zorgvisie' of dit kan beter worden herformulerd voor een betere leesbaarheid.",
-          "suggestie": "Cao-onderhandelaar Elise Merlijn (FNV) hekelt in een toespraak voor de aanwezige stakers het bestuur, meldt Zorgvisie."
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T13:22:46.915306+00:00"
     }
   ]
 }
