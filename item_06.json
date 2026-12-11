@@ -1,9 +1,30 @@
 {
-  "bijgewerkt_op": "11-12-2026 13:50",
+  "bijgewerkt_op": "11-12-2026 14:23",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 2,
+  "aantal_actie_nodig": 3,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/amsterdam-umc-concentreert-patientenzorg-definitief-op-locatie-amc/",
+      "title": "Amsterdam UMC concentreert patiëntenzorg definitief op locatie AMC",
+      "author": "Wilbert Zuil",
+      "pub_datum": "11-12-2026 13:47",
+      "pub_ts": 1796993258,
+      "woorden": 141,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat een duidelijke taalfout in de introductie waarbij een werkwoord ontbreekt in de nevenschikking.",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "Onderzoek, onderwijs en opleiden en valorisatie op beide locaties in de hoofdstad behouden.",
+          "uitleg": "De zin is grammaticaal incompleet en mist een vervoegd werkwoord of een correcte constructie (er staat nu 'behouden' in plaats van 'worden behouden' of 'blijven behouden').",
+          "suggestie": "Onderzoek, onderwijs, opleiden en valorisatie worden op beide locaties in de hoofdstad behouden."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-11T13:22:46.915306+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/wissels-van-de-week-nieuwe-bestuurders-zkn-rijnmond-dokters-en-pink-elephant-care-board/",
       "title": "Wissels van de week | Nieuwe bestuurders ZKN, Rijnmond Dokters en Pink Elephant Care Board",
@@ -116,27 +137,27 @@
       "author": "Wilbert Zuil",
       "pub_datum": "10-12-2026 17:09",
       "pub_ts": 1796918940,
-      "woorden": 240,
+      "woorden": 242,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een grammaticale fout in de intro (tegenstrijdigheid in datum) en een slordige zin in de broodtekst rondom een citaat en bronvermelding.",
+      "samenvatting": "Het artikel bevat enkele storende taalfouten, waaronder een verkeerde samenstelling ('zondag dienstregeling') en een ontbrekend voorzetsel of onjuiste leestekens in een citaat van FNV naar Zorgvisie.",
       "bevindingen": [
         {
-          "type": "Kop & intro",
-          "ernst": "Hoog",
-          "citaat": "hebben donderdag meegedaan",
-          "uitleg": "De publicatiedatum van het artikel is 10-12-2026, wat een donderdag is, maar de intro spreekt over 'donderdag' terwijl actiedagen in de ggz meestal op andere dagen vallen of de tijdsaanduiding kan verwarren in het archief. Belangrijker is echter de bronvermelding in de tekst ('meldt Zorgvisie') die gekoppeld is aan een concurrerend/zusterplatform zonder duidelijke doorverwijzing in Skipr-stijl.",
-          "suggestie": "Controleer of de actiedag daadwerkelijk op de dag van publicatie plaatsvond en pas de dag aanduiding aan indien nodig voor archiefdoeleinden."
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "## Zondag dienstregeling",
+          "uitleg": "Samenstellingen van een zelfstandig naamwoord en een andere term schrijf je in het Nederlands aan elkaar als één woord.",
+          "suggestie": "## Zondagsdienstregeling"
         },
         {
           "type": "Stijl",
           "ernst": "Middel",
-          "citaat": "hekelt in een toespraak voor de aanwezige stakers het bestuur meldt Zorgvisie.",
-          "uitleg": "Deze zin mist interpunctie en loopt niet lekker door de tussengevoegde bronvermelding 'meldt Zorgvisie'.",
-          "suggestie": "hekelt in een toespraak voor de aanwezige stakers het bestuur, meldt Zorgvisie."
+          "citaat": "Cao-onderhandelaar Elise Merlijn (FNV) hekelt in een toespraak voor de aanwezige stakers het bestuur meldt Zorgvisie.",
+          "uitleg": "Er ontbreken komma's rond de bijzin 'meldt Zorgvisie' of dit kan beter worden herformulerd voor een betere leesbaarheid.",
+          "suggestie": "Cao-onderhandelaar Elise Merlijn (FNV) hekelt in een toespraak voor de aanwezige stakers het bestuur, meldt Zorgvisie."
         }
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T12:50:04.252533+00:00"
+      "gecheckt_op": "2026-12-11T13:22:46.915306+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/flevolandse-gemeenten-en-aanbieder-botsen-over-jeugdhulp/",
@@ -165,19 +186,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T12:50:04.252533+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/toezichthouder-nza-roept-vws-op-pgb-houders-structureel-te-compenseren/",
-      "title": "Toezichthouder NZa roept VWS op pgb-houders structureel te compenseren",
-      "author": "Wilbert Zuil",
-      "pub_datum": "10-12-2026 13:51",
-      "pub_ts": 1796907065,
-      "woorden": 308,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig sterk en goed opgebouwd volgens de Skipr-standaarden. Er zijn geen harde fouten of inconsistenties aangetroffen.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T10:45:16.682748+00:00"
     }
   ]
 }
