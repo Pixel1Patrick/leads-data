@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Aantal eboladoden loopt snel op door geweld in Oost-Congo - NOS",
+            "link": "https://nos.nl/artikel/2643412-aantal-eboladoden-loopt-snel-op-door-geweld-in-oost-congo",
+            "publishedDate": "12/12/2026 06:25",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert zorgmedewerker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Hoofdredactie: Isra\u00ebl toont zich met vreedzame machtsoverdracht een sterke democratie",
             "link": "https://www.telegraaf.nl/opinie/hoofdredactie-israel-toont-zich-met-vreedzame-machtsoverdracht-een-sterke-democratie/166024339.html",
             "publishedDate": "12/12/2026 06:16",
@@ -124,18 +135,11 @@
             "title": "Huisartsen eisen ingrijpen bij spoedzorg regio Rijnmond: 'Stop de bezuinigingen' - AD",
             "link": "https://www.ad.nl/rotterdam/huisartsen-eisen-ingrijpen-bij-spoedzorg-regio-rijnmond-stop-de-bezuinigingen~adfff4ae/",
             "publishedDate": "12/12/2026 01:51",
-            "source": "actie.degoedezaak.org, ad.nl",
+            "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "noodkreet huisartsen HAP Rijnmond - DeGoedeZaak",
-                    "source": "actie.degoedezaak.org",
-                    "link": "https://actie.degoedezaak.org/petitions/noodkreet-huisartsen-hap-rijnmond",
-                    "publishedDate": "11/12/2026 14:50"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -169,6 +173,17 @@
             "source": "hetkompassliedrecht.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Hogere straf voor uiten van doodsbedreigingen aan adres van Hoornse burgemeester ...",
+            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/hogere-straf-voor-uiten-van-doodsbedreigingen-aan-adres-van-hoornse-burgemeester.-fouten-in-huwelijksprocedure-blijken-oorzaak-van-woede-uitbarsting/165993281.html",
+            "publishedDate": "12/12/2026 01:04",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorgmedewerker",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -617,22 +632,18 @@
             "title": "Wereldlichtjesdag om taboe te doorbreken: 'Een overleden kind hoort er ook bij' - RTV Noord",
             "link": "https://www.rtvnoord.nl/amp/zorg/1458396/wereldlichtjesdag-om-taboe-te-doorbreken-een-overleden-kind-hoort-er-ook-bij",
             "publishedDate": "11/12/2026 19:03",
-            "source": "rtvnoord.nl",
+            "source": "indebuurt.nl, rtvnoord.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Anita zet zich al jaren in voor Wereldlichtjesdag: 'Ik hoop dat ouders zich gezien voelen'",
-            "link": "https://indebuurt.nl/apeldoorn/apeldoorners/anita-zet-zich-al-jaren-in-voor-wereldlichtjesdag-ik-hoop-dat-ouders-zich-gezien-voelen~aff30651/",
-            "publishedDate": "11/12/2026 19:02",
-            "source": "indebuurt.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Anita zet zich al jaren in voor Wereldlichtjesdag: 'Ik hoop dat ouders zich gezien voelen'",
+                    "source": "indebuurt.nl",
+                    "link": "https://indebuurt.nl/apeldoorn/apeldoorners/anita-zet-zich-al-jaren-in-voor-wereldlichtjesdag-ik-hoop-dat-ouders-zich-gezien-voelen~aff30651/",
+                    "publishedDate": "11/12/2026 19:02"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1142,6 +1153,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "noodkreet huisartsen HAP Rijnmond - DeGoedeZaak",
+            "link": "https://actie.degoedezaak.org/petitions/noodkreet-huisartsen-hap-rijnmond",
+            "publishedDate": "11/12/2026 14:50",
+            "source": "actie.degoedezaak.org",
+            "category": "Overig",
+            "feed_label": "Alert Huisartsenpost",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Belgen leiden investering van 84 miljoen euro in medicijn tegen leukemie | De Tijd",
             "link": "https://www.tijd.be/ondernemen/farma-biotech/belgen-leiden-investering-van-84-miljoen-euro-in-medicijn-tegen-leukemie/10709118.html",
             "publishedDate": "11/12/2026 14:46",
@@ -1233,17 +1255,44 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, ggznieuws.nl, lad.nl, nl.headtopics.com, nu91.nl",
+            "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 9,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Op de e-bike wordt de helm verplicht, hoe krijg je je puber zover? Expert geeft tips | Nieuws",
+            "link": "https://www.bd.nl/gezond/op-de-e-bike-wordt-de-helm-verplicht-hoe-krijg-je-je-puber-zover-expert-geeft-tips~a8960936/",
+            "publishedDate": "11/12/2026 13:39",
+            "source": "bd.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Miljoenen extra voor jeugdzorg MetMaya: 'Dit is geen incident' - De Bunschoter",
+            "link": "https://www.debunschoter-online.nl/politiek/26950/miljoenen-extra-voor-jeugdzorg-metmaya-dit-is-geen-incident",
+            "publishedDate": "11/12/2026 13:36",
+            "source": "debunschoter-online.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Duizenden ggz-werknemers in actie voor betere cao - CNV",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+            "publishedDate": "11/12/2026 13:21",
+            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, ggznieuws.nl, nl.headtopics.com",
+            "category": "Vakbonden",
+            "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 7,
             "extra_bronnen": [
-                {
-                    "title": "Duizenden ggz-werknemers in actie voor betere cao - CNV",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-                    "publishedDate": "11/12/2026 13:21"
-                },
                 {
                     "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
                     "source": "fnv.nl",
@@ -1273,37 +1322,9 @@
                     "source": "nl.headtopics.com",
                     "link": "https://nl.headtopics.com/news/het-houdt-een-keer-op-en-dat-is-nu-personeel-parnassia-90629968",
                     "publishedDate": "11/12/2026 05:48"
-                },
-                {
-                    "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
-                    "source": "nu91.nl",
-                    "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
-                    "publishedDate": "09/12/2026 09:09"
                 }
             ],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Op de e-bike wordt de helm verplicht, hoe krijg je je puber zover? Expert geeft tips | Nieuws",
-            "link": "https://www.bd.nl/gezond/op-de-e-bike-wordt-de-helm-verplicht-hoe-krijg-je-je-puber-zover-expert-geeft-tips~a8960936/",
-            "publishedDate": "11/12/2026 13:39",
-            "source": "bd.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Miljoenen extra voor jeugdzorg MetMaya: 'Dit is geen incident' - De Bunschoter",
-            "link": "https://www.debunschoter-online.nl/politiek/26950/miljoenen-extra-voor-jeugdzorg-metmaya-dit-is-geen-incident",
-            "publishedDate": "11/12/2026 13:36",
-            "source": "debunschoter-online.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "De Hoogstraat start blended revalidatiezorg met Minddistrict - ICT&amp;health",
@@ -2109,18 +2130,12 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief voortgangsrapportage 2026 Werkagenda VN-Verdrag Handicap 2025-2030",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/d30d5b75-d1ca-4b41-8206-5940104df074",
-                    "publishedDate": "09/12/2026 15:23"
-                },
-                {
-                    "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
                     "publishedDate": "09/12/2026 15:23"
                 }
             ],
@@ -2140,6 +2155,17 @@
         {
             "title": "Monitor Nationale Strategie voortgang VN-Verdrag Handicap",
             "link": "https://open.overheid.nl/details/9b969bcf-9df9-4ab3-a354-2c523b36a1d8",
+            "publishedDate": "09/12/2026 15:23",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Voortgangsrapportage 2026 - Werkagenda VN-Verdrag Handicap 2025-2030",
+            "link": "https://open.overheid.nl/details/75ae8d7f-466b-4e8e-9d2b-7c076da53703",
             "publishedDate": "09/12/2026 15:23",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -2268,6 +2294,17 @@
             "source": "denederlandseggz.nl",
             "category": "Overig",
             "feed_label": "Nederlandse ggz",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[NU'91] Actievoeren in de ggz, hoe zit het met je salaris?",
+            "link": "https://nu91.nl/nieuws/779-actievoeren-in-de-ggz-hoe-zit-het-met-je-salaris",
+            "publishedDate": "09/12/2026 09:09",
+            "source": "nu91.nl",
+            "category": "Vakbonden",
+            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
