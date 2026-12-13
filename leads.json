@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "AI is niet meer weg te denken uit de zorg - Bright",
+            "link": "https://www.bright.nl/nieuws/2169643/ai-is-niet-meer-weg-te-denken-uit-de-zorg.html",
+            "publishedDate": "13/12/2026 21:04",
+            "source": "bright.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' - BN DeStem",
             "link": "https://www.bndestem.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
             "publishedDate": "13/12/2026 20:13",
@@ -440,17 +451,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "HMC Den Haag op tweede plaats in Ziekenhuizen Top 10 - Voorburgs Dagblad",
-            "link": "https://voorburgsdagblad.nl/Den%20Haag%20&%20Regio/hmc-den-haag-op-tweede-plaats-in-ziekenhuizen-top-10",
-            "publishedDate": "13/12/2026 16:10",
-            "source": "voorburgsdagblad.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Eva (31) en Timo (35) nemen huisartsenpraktijk over: 'Je wil de familiedokter zijn die iedereen kent'",
             "link": "https://www.rtvdordrecht.nl/nieuws/eva-31-en-timo-35-nemen-sliedrechtse-huisartsenpraktijk-over-je-wil-de-familiedokter-zijn-die-iedereen-kent",
             "publishedDate": "13/12/2026 16:03",
@@ -772,28 +772,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Thijs en Joost Stegeman hebben ouders langs de lijn, nu papa John even geen club heeft",
-            "link": "https://www.destentor.nl/regio-apeldoorn/thijs-en-joost-stegeman-hebben-ouders-langs-de-lijn-nu-papa-john-even-geen-club-heeft-hij-komt-kijken-als-vader-niet-als-trainer~a5a8dd43/",
-            "publishedDate": "12/12/2026 20:34",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "SEH vervolgt ijzersterke reeks \u2022 DSV`61 krijgt pak op de broek | Apeldoorn - Drimble",
-            "link": "https://drimble.nl/regio/gelderland/apeldoorn/108889558/kcvo-en-groen-wit62-spelen-gelijk-seh-vervolgt-ijzersterke-reeks-dsv61-krijgt-pak-op-de-broek.html",
-            "publishedDate": "12/12/2026 20:26",
-            "source": "drimble.nl",
-            "category": "Overig",
-            "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Kleine paarden op bezoek bij ouderen - Bit &amp; Cap",
             "link": "https://www.bitmagazine.nl/fun/fun/127734/kleine-paarden-op-bezoek-bij-ouderen",
             "publishedDate": "12/12/2026 19:36",
@@ -976,11 +954,23 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "denederlandseggz.nl, lad.nl",
+            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+                    "publishedDate": "11/12/2026 12:54"
+                },
+                {
+                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+                    "publishedDate": "09/12/2026 14:52"
+                },
                 {
                     "title": "[GGZ] Acties in ggz-instellingen rondom cao",
                     "source": "denederlandseggz.nl",
@@ -1000,24 +990,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-            "publishedDate": "11/12/2026 12:54",
-            "source": "cnv.nl, fnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
-                    "publishedDate": "09/12/2026 14:52"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Nog geen akkoord over nieuwe Cao Human Total Care",
