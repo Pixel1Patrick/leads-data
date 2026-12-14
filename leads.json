@@ -1,21 +1,36 @@
 {
     "artikelen": [
         {
+            "title": "U of jij - Arts en Auto",
+            "link": "https://www.artsenauto.nl/u-of-jij/",
+            "publishedDate": "14/12/2026 18:22",
+            "source": "artsenauto.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Spoeddienst AZORG overbevraagd door zieke mensen: &quot;Ga eerst naar de huisarts, pas als ...",
+            "link": "https://www.tvoost.be/nieuws/spoeddienst-azorg-overbevraagd-door-zieke-mensen-ga-eerst-naar-de-huisarts-pas-als-het-echt-nodig-is-naar-spoed-216701",
+            "publishedDate": "14/12/2026 18:01",
+            "source": "tvoost.be",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Verzekeraar blijft weigeren: faillissement van ggz-praktijk Maarsingh en Van Steijn onvermijdelijk",
             "link": "https://www.lc.nl/economie/verzekeraar-blijft-weigeren-faillissement-van-ggz-praktijk-maarsingh-en-van-steijn-onvermijdelijk/166126676.html",
             "publishedDate": "14/12/2026 17:39",
-            "source": "lc.nl, nl.headtopics.com",
+            "source": "lc.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Leeuwarder psychologenpraktijk vraagt faillissement aan na conflict met zorgverzekeraar",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/leeuwarder-psychologenpraktijk-vraagt-faillissement-aan-na-90731689",
-                    "publishedDate": "14/12/2026 15:43"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -43,8 +58,27 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
+                    "publishedDate": "14/12/2026 17:32"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -72,28 +106,6 @@
         {
             "title": "RIVM Pilot Implementatie Informatiestandaarden Onderzoek en resultaten",
             "link": "https://open.overheid.nl/details/0445bb5c-193b-4802-9a78-acc60eda42f1",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -147,12 +159,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
-            "publishedDate": "14/12/2026 17:32",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
+            "title": "Verschillende activiteiten voor pati\u00ebnten tijdens kerst in Ziekenhuis Gelderse Vallei - Ede Stad",
+            "link": "https://www.edestad.nl/lokaal/activiteiten/1335996/verschillende-activiteiten-voor-patienten-tijdens-kerst-in-zi",
+            "publishedDate": "14/12/2026 17:30",
+            "source": "edestad.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -172,18 +184,22 @@
             "title": "Frankie Valli (92) deelt gezondheidsupdate na ziekenhuisopname | De Telegraaf",
             "link": "https://www.telegraaf.nl/entertainment/sterren/frankie-valli-92-deelt-gezondheidsupdate-na-ziekenhuisopname/166096032.html",
             "publishedDate": "14/12/2026 17:09",
-            "source": "nu.nl, telegraaf.nl",
+            "source": "telegraaf.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Four Seasons-zanger Frankie Valli maakt het beter na ziekenhuisopname | Achterklap - NU",
-                    "source": "nu.nl",
-                    "link": "https://www.nu.nl/achterklap/6419799/four-seasons-zanger-frankie-valli-maakt-het-beter-na-ziekenhuisopname.html",
-                    "publishedDate": "14/12/2026 15:12"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Huisartsenpraktijk Lioen in Landsmeer sluit na deze week: 'Een beslissing die ons allemaal raakt'",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/huisartsenpraktijk-lioen-in-landsmeer-sluit-na-deze-week-een-beslissing-die-ons-allemaal-raakt/166120969.html",
+            "publishedDate": "14/12/2026 17:08",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -214,6 +230,17 @@
             "publishedDate": "14/12/2026 16:48",
             "source": "noordhollandsdagblad.nl",
             "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Enzo Knol deelt update vanuit ziekenhuis na zware operatie: 'Eindelijk goed nieuws'",
+            "link": "https://www.shownieuws.nl/entertainment/bners/artikelen/enzo-knol-deelt-update-vanuit-ziekenhuis-na-zware-operatie-goed-nieuws",
+            "publishedDate": "14/12/2026 16:45",
+            "source": "shownieuws.nl",
+            "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
@@ -252,28 +279,16 @@
             "title": "Vrienden zijn goud waard, maar over de vriendschap van meneer Talsma heeft ... - De Gelderlander",
             "link": "https://www.gelderlander.nl/gezond/vrienden-zijn-goud-waard-maar-over-de-vriendschap-van-meneer-talsma-heeft-dokter-rutger-zo-zijn-twijfels~aacc6b30/",
             "publishedDate": "14/12/2026 16:37",
-            "source": "ad.nl, bndestem.nl, gelderlander.nl, tubantia.nl",
+            "source": "ad.nl, gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Vrienden zijn goud waard, maar over de vriendschap van meneer Talsma heeft dokter ... - AD",
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/gezond/vrienden-zijn-goud-waard-maar-over-de-vriendschap-van-meneer-talsma-heeft-dokter-rutger-zo-zijn-twijfels~aacc6b30/",
                     "publishedDate": "14/12/2026 15:06"
-                },
-                {
-                    "title": "Vrienden zijn goud waard, maar over de vriendschap van meneer Talsma heeft dokter ...",
-                    "source": "bndestem.nl",
-                    "link": "https://www.bndestem.nl/gezond/dokter-rutger-krijgt-telefonisch-advies-van-de-vriend-meneer-talsma-hij-moet-naar-het-ziekenhuis~aacc6b30/",
-                    "publishedDate": "14/12/2026 11:45"
-                },
-                {
-                    "title": "Vrienden zijn goud waard, maar over de vriendschap van meneer Talsma heeft dokter ... - Tubantia",
-                    "source": "tubantia.nl",
-                    "link": "https://www.tubantia.nl/gezond/vrienden-zijn-goud-waard-maar-over-de-vriendschap-van-meneer-talsma-heeft-dokter-rutger-zo-zijn-twijfels~aacc6b30/",
-                    "publishedDate": "14/12/2026 10:38"
                 }
             ],
             "belangrijkheid": 0
@@ -309,6 +324,24 @@
             "feed_label": "Alert apotheker",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Personeel van het Elisabeth-TweeSteden Ziekenhuis is altijd zo liefdevol dat pati\u00ebnt Ellen ...",
+            "link": "https://www.bd.nl/tilburg/personeel-van-het-elisabeth-tweesteden-ziekenhuis-is-altijd-zo-liefdevol-dat-patient-ellen-73-er-een-prijs-aan-geeft~ac50768e/",
+            "publishedDate": "14/12/2026 16:29",
+            "source": "bd.nl, gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Personeel van het Elisabeth-TweeSteden Ziekenhuis is altijd zo liefdevol dat pati\u00ebnt Ellen ...",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/brabant/personeel-van-het-elisabeth-tweesteden-ziekenhuis-is-altijd-zo-liefdevol-dat-patient-ellen-73-er-een-prijs-aan-geeft~ac50768e/",
+                    "publishedDate": "14/12/2026 16:03"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -427,17 +460,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Personeel van het Elisabeth-TweeSteden Ziekenhuis is altijd zo liefdevol dat pati\u00ebnt Ellen ...",
-            "link": "https://www.gelderlander.nl/brabant/personeel-van-het-elisabeth-tweesteden-ziekenhuis-is-altijd-zo-liefdevol-dat-patient-ellen-73-er-een-prijs-aan-geeft~ac50768e/",
-            "publishedDate": "14/12/2026 16:03",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Opvang van asielzoekers, jeugdhulp en gemeentelijke belastingen op agenda gemeenteraad De Bilt",
             "link": "https://www.debilt.nl/nieuwsoverzicht/opvang-van-asielzoekers-jeugdhulp-en-gemeentelijke-belastingen-op-agenda-gemeenteraad-de-bilt",
             "publishedDate": "14/12/2026 15:59",
@@ -515,6 +537,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Leeuwarder psychologenpraktijk vraagt faillissement aan na conflict met zorgverzekeraar",
+            "link": "https://nl.headtopics.com/news/leeuwarder-psychologenpraktijk-vraagt-faillissement-aan-na-90731689",
+            "publishedDate": "14/12/2026 15:43",
+            "source": "nl.headtopics.com",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Ziek tijdens kerst in Duitsland of Belgi\u00eb? Dit nummer bel je en zo zit het met de rekening",
             "link": "https://www.welingelichtekringen.nl/samenleving/dokter-van-wacht-duitsland-belgie-116117-1733-kerst",
             "publishedDate": "14/12/2026 15:43",
@@ -548,23 +581,23 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Man met meerdere steekwonden naar ziekenhuis na ruzie, twee mannen aangehouden",
+            "link": "https://www.studioalphen.nl/nieuws/man-met-meerdere-steekwonden-naar-ziekenhuis-na-ruzie-twee-mannen-aangehouden/",
+            "publishedDate": "14/12/2026 15:23",
+            "source": "studioalphen.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Dodelijke steekpartij Da Vinci College Dordrecht: twee jeugdige verdachten aangehouden",
             "link": "https://nl.headtopics.com/news/dodelijke-steekpartij-op-da-vinci-college-dordrecht-twee-90730931",
             "publishedDate": "14/12/2026 15:18",
             "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Man met meerdere steekwonden naar ziekenhuis na ruzie, twee mannen aangehouden",
-            "link": "https://www.omroepwest.nl/112/5182035/man-met-meerdere-steekwonden-naar-ziekenhuis-na-ruzie-twee-mannen-aangehouden",
-            "publishedDate": "14/12/2026 15:18",
-            "source": "omroepwest.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -588,17 +621,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Onnodig onderzoek voorkomen door effectiever screenen op prostaatkanker - Zorgkrant",
-            "link": "https://www.zorgkrant.nl/ziekenhuis/21779-onnodig-onderzoek-voorkomen-door-effectiever-screenen-op-prostaatkanker",
-            "publishedDate": "14/12/2026 15:07",
-            "source": "zorgkrant.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Artsen geven hun woonsituatie gemiddeld een 8,3 | medischcontact",
             "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/artsen-geven-hun-woonsituatie-gemiddeld-een-83",
             "publishedDate": "14/12/2026 15:06",
@@ -606,17 +628,6 @@
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 3,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Alle passagiers naar ziekenhuis na rook in Noors vliegtuig - Reformatorisch Dagblad",
-            "link": "https://www.rd.nl/artikel/alle-passagiers-naar-ziekenhuis-na-rook-in-noors-vliegtuig",
-            "publishedDate": "14/12/2026 15:03",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -734,16 +745,22 @@
             "title": "Meisje (14) loopt 25 keer weg in \u00e9\u00e9n jaar en belandt in handen van criminelen, jeugdzorg blundert",
             "link": "https://www.ad.nl/binnenland/meisje-14-loopt-25-keer-weg-in-een-jaar-en-belandt-in-handen-van-criminelen-jeugdzorg-blundert~a84d1ede/",
             "publishedDate": "14/12/2026 14:11",
-            "source": "ad.nl, nl.headtopics.com",
+            "source": "ad.nl, nl.headtopics.com, youtube.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Meisje (14) onder toezicht van Jeugdbescherming Noord loopt 25 keer weg en belandt met ...",
                     "source": "nl.headtopics.com",
                     "link": "https://nl.headtopics.com/news/meisje-14-onder-toezicht-van-jeugdbescherming-noord-loopt-90727444",
                     "publishedDate": "14/12/2026 14:03"
+                },
+                {
+                    "title": "Jeugdbescherming Noord stelt rechter teleur. #jeugdzorg - YouTube",
+                    "source": "youtube.com",
+                    "link": "https://www.youtube.com/watch?v=RKP5lgeg0Z4",
+                    "publishedDate": "14/12/2026 13:25"
                 },
                 {
                     "title": "Ongeloof bij rechter over illegale behandeling van meisje (14) door jeugdzorg - AD",
@@ -878,17 +895,6 @@
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Jeugdbescherming Noord stelt rechter teleur. #jeugdzorg - YouTube",
-            "link": "https://www.youtube.com/watch?v=RKP5lgeg0Z4",
-            "publishedDate": "14/12/2026 13:25",
-            "source": "youtube.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1042,22 +1048,16 @@
             "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' | Het Parool",
             "link": "https://www.parool.nl/nederland/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~b5202397/",
             "publishedDate": "14/12/2026 12:14",
-            "source": "ad.nl, bndestem.nl, destentor.nl, gelderlander.nl, parool.nl, salaris-informatie.nl",
+            "source": "bndestem.nl, destentor.nl, gelderlander.nl, parool.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 8,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' - BN DeStem",
                     "source": "bndestem.nl",
                     "link": "https://www.bndestem.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
                     "publishedDate": "14/12/2026 11:49"
-                },
-                {
-                    "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' | Gezond | AD.nl",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
-                    "publishedDate": "14/12/2026 11:25"
                 },
                 {
                     "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' | De Gelderlander.nl",
@@ -1070,18 +1070,6 @@
                     "source": "destentor.nl",
                     "link": "https://www.destentor.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
                     "publishedDate": "14/12/2026 05:06"
-                },
-                {
-                    "title": "Samenvatting CAO VVT 2026 - 2028 met salaristabel - salaris-informatie.nl",
-                    "source": "salaris-informatie.nl",
-                    "link": "https://www.salaris-informatie.nl/verpleeg-en-verzorgingshuizen-en-thuiszorg-vvt/samenvatting-cao-verpleeg-verzorgingshuizen-thuiszorg-en-jeugdgezondheidszorg-vvt-2026-2028",
-                    "publishedDate": "14/12/2026 09:36"
-                },
-                {
-                    "title": "CAO-tekst en samenvatting CAO VVT 2026 - 2028 - salaris-informatie.nl",
-                    "source": "salaris-informatie.nl",
-                    "link": "https://www.salaris-informatie.nl/vvt-verpleeg-verzorgingshuizen-en-thuiszorg/cao-tekst-en-samenvatting-cao-vvt-2026-2028-beschikbaar",
-                    "publishedDate": "14/12/2026 09:33"
                 }
             ],
             "belangrijkheid": 0
@@ -1252,6 +1240,24 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 1
+        },
+        {
+            "title": "Samenvatting CAO VVT 2026 - 2028 met salaristabel - salaris-informatie.nl",
+            "link": "https://www.salaris-informatie.nl/verpleeg-en-verzorgingshuizen-en-thuiszorg-vvt/samenvatting-cao-verpleeg-verzorgingshuizen-thuiszorg-en-jeugdgezondheidszorg-vvt-2026-2028",
+            "publishedDate": "14/12/2026 09:36",
+            "source": "salaris-informatie.nl",
+            "category": "Overig",
+            "feed_label": "Alert Vvt",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "CAO-tekst en samenvatting CAO VVT 2026 - 2028 - salaris-informatie.nl",
+                    "source": "salaris-informatie.nl",
+                    "link": "https://www.salaris-informatie.nl/vvt-verpleeg-verzorgingshuizen-en-thuiszorg/cao-tekst-en-samenvatting-cao-vvt-2026-2028-beschikbaar",
+                    "publishedDate": "14/12/2026 09:33"
+                }
+            ],
+            "belangrijkheid": 0
         },
         {
             "title": "Overstappen naar een goedkopere zorgverzekering? Hier moet je rekening mee houden",
@@ -1477,10 +1483,10 @@
             "title": "Ex-collega mishandelt verpleegkundige, zorgpersoneel en rechter vrezen voor herhaling | Breda",
             "link": "https://drimble.nl/regio/noord-brabant/breda/108892982/ex-collega-mishandelt-verpleegkundige-zorgpersoneel-en-rechter-vrezen-voor-herhaling.html",
             "publishedDate": "13/12/2026 19:05",
-            "source": "bndestem.nl, drimble.nl",
+            "source": "bd.nl, bndestem.nl, drimble.nl, gelderlander.nl",
             "category": "Overig",
             "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 3,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Ex-collega mishandelt verpleegkundige, zorgpersoneel en rechter vrezen voor herhaling | Breda",
@@ -1493,30 +1499,13 @@
                     "source": "bndestem.nl",
                     "link": "https://www.bndestem.nl/breda/ex-collega-mishandelt-verpleegkundige-zorgpersoneel-en-rechter-vrezen-voor-herhaling~ae9e4632/",
                     "publishedDate": "13/12/2026 06:58"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Lezing over de erfenis van epidemie\u00ebn - Leiderdorps Weekblad",
-            "link": "https://www.leiderdorpsweekblad.nl/nieuws/algemeen/111603/lezing-over-de-erfenis-van-epidemieen",
-            "publishedDate": "13/12/2026 19:01",
-            "source": "leiderdorpsweekblad.nl",
-            "category": "Overig",
-            "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Verpleegkundige vertelt hoe ze niet meer naar haar werk durft na aanval door oud-collega",
-            "link": "https://www.bndestem.nl/breda/verpleegkundige-vertelt-hoe-ze-niet-meer-naar-haar-werk-durft-na-aanval-door-oud-collega~ae9e4632/",
-            "publishedDate": "13/12/2026 18:20",
-            "source": "bd.nl, bndestem.nl, gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorgpersoneel",
-            "duplicate_count": 3,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Verpleegkundige vertelt hoe ze niet meer naar haar werk durft na aanval door oud-collega",
+                    "source": "bndestem.nl",
+                    "link": "https://www.bndestem.nl/breda/verpleegkundige-vertelt-hoe-ze-niet-meer-naar-haar-werk-durft-na-aanval-door-oud-collega~ae9e4632/",
+                    "publishedDate": "13/12/2026 18:20"
+                },
                 {
                     "title": "Verpleegkundige vertelt hoe ze niet meer naar haar werk durft na aanval door oud-collega",
                     "source": "bd.nl",
@@ -1530,6 +1519,17 @@
                     "publishedDate": "13/12/2026 08:30"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Lezing over de erfenis van epidemie\u00ebn - Leiderdorps Weekblad",
+            "link": "https://www.leiderdorpsweekblad.nl/nieuws/algemeen/111603/lezing-over-de-erfenis-van-epidemieen",
+            "publishedDate": "13/12/2026 19:01",
+            "source": "leiderdorpsweekblad.nl",
+            "category": "Overig",
+            "feed_label": "Alert Universitair medisch centra",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
