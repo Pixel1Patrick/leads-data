@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "14-12-2026 16:37",
+  "bijgewerkt_op": "14-12-2026 17:25",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 3,
-  "aantal_kleine_punten": 1,
+  "aantal_actie_nodig": 2,
+  "aantal_kleine_punten": 0,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/drie-van-de-tien-ggz-instellingen-waar-gestaakt-werd-betalen-loon-niet-door/",
+      "title": "Drie van de tien ggz-aanbieders waar gestaakt werd, betalen loon niet door",
+      "author": "Wouter van den Elsen",
+      "pub_datum": "14-12-2026 16:41",
+      "pub_ts": 1797262914,
+      "woorden": 237,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T16:25:36.241543+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/hermans-eerst-visie-op-digitale-zorg-dan-pas-andere-bekostiging/",
       "title": "Hermans: eerst visie op digitale zorg, dan pas andere bekostiging",
@@ -118,27 +131,12 @@
       "author": "Wilbert Zuil",
       "pub_datum": "14-12-2026 11:41",
       "pub_ts": 1797244897,
-      "woorden": 167,
-      "oordeel": "Kleine punten",
-      "samenvatting": "Het artikel is inhoudelijk sterk en helder geschreven, maar bevat een kleine stijlonvolkomenheid in de intro en een lichte inhoudelijke inconsistentie in de tijdsaanduidingen ten opzichte van de publicatiedatum.",
-      "bevindingen": [
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "Gemeenten stemden in grote meerderheid voor een resolutie met die strekking tijdens een ledenvergadering.",
-          "uitleg": "Het woord 'gemeenten' staat twee achtereenvolgende zinnen in de intro ('Gemeenten dreigen...', 'Gemeenten stemden...'), wat wat stroef leest.",
-          "suggestie": "Zij stemden in grote meerderheid voor een resolutie met die strekking tijdens een ledenvergadering."
-        },
-        {
-          "type": "Inhoud",
-          "ernst": "Laag",
-          "citaat": "Eind januari volgend jaar komt een nieuw advies van de commissie.",
-          "uitleg": "Gezien de publicatiedatum van december 2026 is 'volgend jaar' verwarrend (dat suggereert januari 2026, wat al voorbij is, of januari 2027 terwijl de publicatie al in december 2026 is). Beter is om direct de maand en het jaar te noemen.",
-          "suggestie": "Eind januari 2027 komt een nieuw advies van de commissie."
-        }
-      ],
+      "woorden": 166,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, foutloos en journalistiek sterk geschreven volgens de Skipr-stijl. Er zijn geen taalfouten, stijlonvolkomenheden of feitelijke tegenstrijdigheden aangetroffen.",
+      "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T10:57:15.086052+00:00"
+      "gecheckt_op": "2026-12-14T16:25:36.241543+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/beterdichtbij-koppelt-met-digizorg-app/",
@@ -165,41 +163,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-14T15:36:45.929941+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/vws-oudere-vrouw-moet-alerter-zijn-op-botontkalking/",
-      "title": "VWS: oudere vrouw moet alerter zijn op botontkalking",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "12-12-2026 09:20",
-      "pub_ts": 1797063600,
-      "woorden": 140,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een grammaticale fout met een losstaande bijzin en een onnauwkeurige kop waarin vrouwen van 40 tot 60 jaar 'oudere vrouw' worden genoemd. Ook kan de stijl op een enkel punt worden aangescherpt.",
-      "bevindingen": [
-        {
-          "type": "Kop & intro",
-          "ernst": "Middel",
-          "citaat": "VWS: oudere vrouw moet alerter zijn op botontkalking",
-          "uitleg": "Het artikel gaat over vrouwen tussen 40 en 60 jaar (40-plussers). De aanduiding 'oudere vrouw' is onnauwkeurig en staat bovendien in het enkelvoud, terwijl de rest van het artikel de meervoudsvorm hanteert.",
-          "suggestie": "VWS: 40-plusser moet alerter zijn op botontkalking"
-        },
-        {
-          "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "Terwijl botontkalking in die overgangsjaren sneller gaat dan daarvoor.",
-          "uitleg": "Dit is een onvolledige, losstaande bijzin die begint met het voegwoord 'terwijl'. Deze hoort vast te zitten aan de voorafgaande zin.",
-          "suggestie": "De meeste vrouwen tussen 40 en 60 jaar zijn nog niet bewust bezig met hun botgezondheid, terwijl botontkalking in die overgangsjaren sneller gaat dan daarvoor."
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "Maar een op de vijf vrouwen weet veel over botontkalking en de factoren die hierop van invloed zijn.",
-          "uitleg": "Het woord 'Maar' aan het begin van de zin als synoniem voor 'slechts' is stilistisch minder fraai en kan verwarring wekken met een tegenstellend voegwoord.",
-          "suggestie": "Slechts één op de vijf vrouwen weet veel over botontkalking en de factoren die hierop van invloed zijn."
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash",
-      "gecheckt_op": "2026-12-12T08:23:18.067902+00:00"
     }
   ]
 }
