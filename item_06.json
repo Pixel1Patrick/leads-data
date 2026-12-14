@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "14-12-2026 14:32",
+  "bijgewerkt_op": "14-12-2026 14:48",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 4,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/directeur-de-bey-vertrekt-bij-santeon/",
+      "title": "Directeur De Bey vertrekt bij Santeon",
+      "author": "Sytse Wilman",
+      "pub_datum": "14-12-2026 14:34",
+      "pub_ts": 1797255259,
+      "woorden": 86,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T13:48:29.460628+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/collectieve-arbeidsongeschiktheid-ggz-medewerkers-gaat-naar-loyalis/",
       "title": "Collectieve arbeidsongeschiktheid ggz-medewerkers gaat naar Loyalis",
@@ -209,19 +222,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash",
       "gecheckt_op": "2026-12-13T13:38:22.617440+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/amsterdam-umc-concentreert-patientenzorg-definitief-op-locatie-amc/",
-      "title": "Amsterdam UMC concentreert patiëntenzorg definitief op locatie AMC",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 13:47",
-      "pub_ts": 1796993258,
-      "woorden": 143,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig correct en goed opgebouwd volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T15:13:40.671353+00:00"
     }
   ]
 }
