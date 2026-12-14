@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[Langdurige zorg] Generiek Kompas in beweging: wat leren we van de kwaliteitsbeelden?",
+            "link": "https://www.zn.nl/actueel/generiek-kompas-in-beweging-wat-leren-we-van-de-kwaliteitsbeelden/",
+            "publishedDate": "14/12/2026 12:37",
+            "source": "zn.nl",
+            "category": "Overig",
+            "feed_label": "ZN",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Artsen geven hun woonsituatie gemiddeld een 8,3",
             "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/artsen-geven-hun-woonsituatie-gemiddeld-een-83",
             "publishedDate": "14/12/2026 12:00",
@@ -1133,11 +1144,23 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "denederlandseggz.nl, lad.nl",
+            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+                    "publishedDate": "11/12/2026 12:54"
+                },
+                {
+                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+                    "publishedDate": "09/12/2026 14:52"
+                },
                 {
                     "title": "[GGZ] Acties in ggz-instellingen rondom cao",
                     "source": "denederlandseggz.nl",
@@ -1157,24 +1180,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-            "publishedDate": "11/12/2026 12:54",
-            "source": "cnv.nl, fnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
-                    "publishedDate": "09/12/2026 14:52"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Nog geen akkoord over nieuwe Cao Human Total Care",
