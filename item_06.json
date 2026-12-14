@@ -1,9 +1,44 @@
 {
-  "bijgewerkt_op": "13-12-2026 14:38",
+  "bijgewerkt_op": "14-12-2026 11:26",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 3,
+  "aantal_actie_nodig": 4,
   "aantal_kleine_punten": 0,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/partnernieuws/zorg-op-afstand-kan-juist-persoonlijker-zijn/",
+      "title": "“Zorg op afstand kan juist persoonlijker zijn”",
+      "author": "Ministerie van VWS",
+      "pub_datum": "14-12-2026 11:14",
+      "pub_ts": 1797243274,
+      "woorden": 1309,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel is inhoudelijk sterk en helder geschreven, maar bevat een harde stijlfout in de interpunctie (een dubbele komma bij een opsomming) en een ernstige grammaticale/typografische fout rondom een afgebroken citaat.",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "bijvoorbeeld hun bloeddruk, gewicht,of zuurstofsaturatie meten.",
+          "uitleg": "Er ontbreekt een spatie na de komma tussen 'gewicht' en 'of'.",
+          "suggestie": "bijvoorbeeld hun bloeddruk, gewicht of zuurstofsaturatie meten."
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Hoog",
+          "citaat": "De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is. zegt Grutters.",
+          "uitleg": "De zin wordt abrupt afgesloten met een punt in plaats van een komma, gevolgd door een losstaande mededeling met een kleine letter ('zegt Grutters'). Dit is een grammaticale fout.",
+          "suggestie": "“De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is,” zegt Grutters."
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "De monitoringsverpleegkundigen krijgen veel meer context mee. ”",
+          "uitleg": "Er staat een overbodige spatie voor het sluitteken van de aanhalingstekens.",
+          "suggestie": "De monitoringsverpleegkundigen krijgen veel meer context mee.”"
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T10:26:33.606256+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/vws-oudere-vrouw-moet-alerter-zijn-op-botontkalking/",
       "title": "VWS: oudere vrouw moet alerter zijn op botontkalking",
@@ -172,19 +207,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T14:26:04.469664+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/amsterdamse-wethouders-overleven-motie-van-afkeuring-over-fraude-met-zorggeld/",
-      "title": "Amsterdamse wethouders overleven motie van afkeuring over fraude met zorggeld",
-      "author": "Skipr Redactie",
-      "pub_datum": "11-12-2026 09:42",
-      "pub_ts": 1796978531,
-      "woorden": 243,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T10:45:16.682748+00:00"
     }
   ]
 }
