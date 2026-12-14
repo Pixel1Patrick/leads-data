@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Sanna (16) verrast oudere pati\u00ebnten in het ziekenhuis met bloemen en lieve briefjes",
+            "link": "https://www.gelderlander.nl/ede/sanna-16-verrast-oudere-patienten-in-het-ziekenhuis-met-bloemen-en-lieve-briefjes-er-is-toch-iemand-die-aan-je-denkt~a2762269/",
+            "publishedDate": "14/12/2026 22:43",
+            "source": "gelderlander.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Bedrijf uit Waalwijk helpt politie bij grote actie tegen hackers - Omroep Brabant",
             "link": "https://www.omroepbrabant.nl/nieuws/6038839/bedrijf-uit-waalwijk-helpt-politie-bij-grote-actie-tegen-hackers",
             "publishedDate": "14/12/2026 22:31",
@@ -248,12 +259,25 @@
             "title": "Gemeenten worstelen met jeugdzorgkosten: 'Ik ga dwars door de muur heen om dit ... - RTV Utrecht",
             "link": "https://www.rtvutrecht.nl/nieuws/4132270/gemeenten-worstelen-met-jeugdzorgkosten-ik-ga-dwars-door-de-muur-heen-om-dit-voor-elkaar-te-krijgen",
             "publishedDate": "14/12/2026 18:14",
-            "source": "rtvutrecht.nl",
+            "source": "duic.nl, ggznieuws.nl, rtvutrecht.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
+                    "source": "ggznieuws.nl",
+                    "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
+                    "publishedDate": "14/12/2026 17:47"
+                },
+                {
+                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
+                    "publishedDate": "14/12/2026 09:55"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Valse Infomedics-mail over openstaande betaling van \u20ac285 met dossiernummer 'DDSHM1380489'",
@@ -329,24 +353,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
-            "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
-            "publishedDate": "14/12/2026 17:47",
-            "source": "duic.nl, ggznieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
-                    "source": "duic.nl",
-                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
-                    "publishedDate": "14/12/2026 09:55"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Cloudflare en Cisco halen hun populaire DNS-resolver uit Belgi\u00eb na dwangsommen van ...",
@@ -638,17 +644,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Ferm Noorderwijk schenkt 27 gehaakte knuffels aan zieke kinderen - GVA",
-            "link": "https://www.gva.be/regio/antwerpen/kempen/herentals/ferm-schenkt-tiental-knuffels-aan-zieken-kinderen/166139703.html",
-            "publishedDate": "14/12/2026 16:59",
-            "source": "gva.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Nieuwe Europese farmaceutische wetgeving gepubliceerd - CBG-MEB",
             "link": "https://www.cbg-meb.nl/actueel/nieuws/2026/12/14/nieuwe-europese-farmaceutische-wetgeving-gepubliceerd",
             "publishedDate": "14/12/2026 16:50",
@@ -658,17 +653,6 @@
             "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Schietpartij in Den Helder: slachtoffer naar ziekenhuis, twee verdachten aangehouden [update]",
-            "link": "https://www.noordhollandsdagblad.nl/regio/noordkop/noordkop-denhelder/schietpartij-in-den-helder-slachtoffer-naar-ziekenhuis-twee-verdachten-aangehouden-update/166090832.html",
-            "publishedDate": "14/12/2026 16:48",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "Van inkoper naar begeleider in de gehandicaptenzorg: 'Geen dag is hetzelfde' - Het Kontakt",
@@ -1029,11 +1013,18 @@
             "title": "Meisje (14) loopt 25 keer weg in \u00e9\u00e9n jaar en belandt in handen van criminelen, jeugdzorg blundert",
             "link": "https://www.ad.nl/binnenland/meisje-14-loopt-25-keer-weg-in-een-jaar-en-belandt-in-handen-van-criminelen-jeugdzorg-blundert~a84d1ede/",
             "publishedDate": "14/12/2026 14:11",
-            "source": "ad.nl",
+            "source": "ad.nl, nl.headtopics.com",
             "category": "Landelijke Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Meisje (14) onder toezicht van Jeugdbescherming Noord loopt 25 keer weg en belandt met ...",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/meisje-14-onder-toezicht-van-jeugdbescherming-noord-loopt-90727444",
+                    "publishedDate": "14/12/2026 14:03"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -1043,17 +1034,6 @@
             "source": "hagaziekenhuis.nl",
             "category": "Overig",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Meisje (14) onder toezicht van Jeugdbescherming Noord loopt 25 keer weg en belandt met ...",
-            "link": "https://nl.headtopics.com/news/meisje-14-onder-toezicht-van-jeugdbescherming-noord-loopt-90727444",
-            "publishedDate": "14/12/2026 14:03",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
