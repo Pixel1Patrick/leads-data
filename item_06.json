@@ -1,9 +1,50 @@
 {
-  "bijgewerkt_op": "14-12-2026 11:26",
+  "bijgewerkt_op": "14-12-2026 11:57",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 4,
-  "aantal_kleine_punten": 0,
+  "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/gemeenten-dreigen-met-rechtszaak-om-rekening-jeugdzorg/",
+      "title": "Gemeenten dreigen met rechtszaak om rekening jeugdzorg",
+      "author": "Wilbert Zuil",
+      "pub_datum": "14-12-2026 11:41",
+      "pub_ts": 1797244897,
+      "woorden": 167,
+      "oordeel": "Kleine punten",
+      "samenvatting": "Het artikel is inhoudelijk sterk en helder geschreven, maar bevat een kleine stijlonvolkomenheid in de intro en een lichte inhoudelijke inconsistentie in de tijdsaanduidingen ten opzichte van de publicatiedatum.",
+      "bevindingen": [
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Gemeenten stemden in grote meerderheid voor een resolutie met die strekking tijdens een ledenvergadering.",
+          "uitleg": "Het woord 'gemeenten' staat twee achtereenvolgende zinnen in de intro ('Gemeenten dreigen...', 'Gemeenten stemden...'), wat wat stroef leest.",
+          "suggestie": "Zij stemden in grote meerderheid voor een resolutie met die strekking tijdens een ledenvergadering."
+        },
+        {
+          "type": "Inhoud",
+          "ernst": "Laag",
+          "citaat": "Eind januari volgend jaar komt een nieuw advies van de commissie.",
+          "uitleg": "Gezien de publicatiedatum van december 2026 is 'volgend jaar' verwarrend (dat suggereert januari 2026, wat al voorbij is, of januari 2027 terwijl de publicatie al in december 2026 is). Beter is om direct de maand en het jaar te noemen.",
+          "suggestie": "Eind januari 2027 komt een nieuw advies van de commissie."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T10:57:15.086052+00:00"
+    },
+    {
+      "link": "https://www.skipr.nl/nieuws/beterdichtbij-koppelt-met-digizorg-app/",
+      "title": "BeterDichtbij koppelt met Digizorg App",
+      "author": "Sytse Wilman",
+      "pub_datum": "14-12-2026 11:39",
+      "pub_ts": 1797244742,
+      "woorden": 287,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig sterk en goed opgebouwd volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T10:57:15.086052+00:00"
+    },
     {
       "link": "https://www.skipr.nl/partnernieuws/zorg-op-afstand-kan-juist-persoonlijker-zijn/",
       "title": "“Zorg op afstand kan juist persoonlijker zijn”",
@@ -181,32 +222,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T14:42:29.294512+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/minister-sluit-ingrijpen-bij-bernhoven-niet-uit/",
-      "title": "Minister sluit ingrijpen bij Bernhoven niet uit",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 11:29",
-      "pub_ts": 1796984987,
-      "woorden": 180,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig correct en feitelijk consistent geschreven volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T14:42:29.294512+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/nza-past-mondzorgtarieven-2027-aan-na-bezwaren-uit-het-veld/",
-      "title": "NZa past mondzorgtarieven 2027 aan na bezwaren uit het veld",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 10:20",
-      "pub_ts": 1796980816,
-      "woorden": 185,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, foutloos en kent een sterke redactionele opbouw die naadloos aansluit bij de redactionele stijl van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T14:26:04.469664+00:00"
     }
   ]
 }
