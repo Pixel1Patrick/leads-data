@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "14-12-2026 17:41",
+  "bijgewerkt_op": "14-12-2026 17:57",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
   "aantal_kleine_punten": 0,
@@ -36,27 +36,41 @@
       "author": "Sterre ten Houte de Lange",
       "pub_datum": "14-12-2026 15:07",
       "pub_ts": 1797257269,
-      "woorden": 290,
+      "woorden": 287,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een storende taalfout ('per maandag 14 december' in combinatie met de publicatiedatum) en een ongrammaticale zin in de afsluiting ('verloopt de eerste dag van het nieuwe goed').",
+      "samenvatting": "Het artikel bevat een evidente tegenstrijdigheid in de datumvoering en een aantal stilistische en grammaticale onvolkomenheden die gecorrigeerd moeten worden.",
       "bevindingen": [
         {
-          "type": "Taal & spelling",
+          "type": "Inhoud",
           "ernst": "Hoog",
           "citaat": "Spoedbepalingen gaan daar per maandag 14 december heen.",
-          "uitleg": "'Per' wordt hier dubbelop of verwarrend gebruikt in combinatie met de dag- en datumsaanduiding, en 'per maandag' is geen correct Nederlands voor 'vanaf maandag'.",
-          "suggestie": "Spoedbepalingen gaan daar vanaf maandag 14 december heen."
+          "uitleg": "De datum van publicatie is 14-12-2026 (een maandag), maar de intro stelt 'Per vandaag neemt het LUMC... over'. Het gebruik van 'per maandag 14 december' suggereert dat dit nog moet komen of verwarrend is geformuleerd gezien de publicatiedatum.",
+          "suggestie": "Spoedbepalingen gaan daar vandaag naartoe."
         },
         {
           "type": "Taal & spelling",
-          "ernst": "Hoog",
-          "citaat": "Volgens een woordvoerder van het Alrijne verloopt de eerste dag van het nieuwe goed.",
-          "uitleg": "Er ontbreken woorden achter 'nieuwe', waardoor de zin grammaticaal niet kloppend en betekenisloos is.",
-          "suggestie": "Volgens een woordvoerder van het Alrijne verloopt de eerste dag van het nieuwe lab goed."
+          "ernst": "Middel",
+          "citaat": "In 2023 verlengden zij het contract met AtalMedia niet en kozen zij voor Clinical Diagnostics.",
+          "uitleg": "Alrijne is een enkelvoudige entiteit (organisatie), dus het voornaamwoord moet 'zij' (enkelvoud/het ziekenhuis) of 'koos' zijn, hoewel 'zij' als verwijzing naar het bestuur kan. Echter, 'Alrijne heeft... met haar laboratoria. In 2023 verlengden zij...' is inconsistent in getal en verwijzing.",
+          "suggestie": "In 2023 werd het contract met AtalMedia niet verlengd en koos de organisatie voor Clinical Diagnostics."
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "De voorzitter van de Nederlandse Vereniging van Klinisch Chemici schat dat in het algemeen ook als te haastig in.",
+          "uitleg": "De formulering 'schat dat... in als te haastig' is wat krom en dubbelop door 'als' en 'in'.",
+          "suggestie": "De voorzitter van de Nederlandse Vereniging van Klinisch Chemici noemt tien maanden in het algemeen ook te haastig."
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Volgens een woordvoerder van het Alrijne verloopt de eerste dag",
+          "uitleg": "Het lidwoord 'de' voor Alrijne is ongebruikelijk; het is 'van Alrijne' of 'van de Alrijne Zorggroep'.",
+          "suggestie": "Volgens een woordvoerder van Alrijne verloopt de eerste dag"
         }
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T14:19:10.270377+00:00"
+      "gecheckt_op": "2026-12-14T16:57:38.252183+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/directeur-de-bey-vertrekt-bij-santeon/",
