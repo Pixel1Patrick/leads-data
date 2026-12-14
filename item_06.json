@@ -1,21 +1,29 @@
 {
-  "bijgewerkt_op": "14-12-2026 18:28",
+  "bijgewerkt_op": "14-12-2026 21:55",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
-  "aantal_kleine_punten": 0,
+  "aantal_kleine_punten": 1,
   "artikelen": [
     {
       "link": "https://www.skipr.nl/nieuws/drie-van-de-tien-ggz-instellingen-waar-gestaakt-werd-betalen-loon-niet-door/",
-      "title": "Drie van de tien ggz-aanbieders waar werd gestaakt, betalen loon niet door",
+      "title": "Drie van de tien ggz-aanbieders waar is gestaakt, betalen loon niet door",
       "author": "Wouter van den Elsen",
       "pub_datum": "14-12-2026 16:41",
       "pub_ts": 1797262914,
       "woorden": 240,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig sterk geschreven volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T17:28:36.023610+00:00"
+      "oordeel": "Kleine punten",
+      "samenvatting": "Het artikel is inhoudelijk helder en taalkundig correct opgesteld. Er is echter sprake van een storende dubbeling van dezelfde zin direct na het intro.",
+      "bevindingen": [
+        {
+          "type": "Stijl",
+          "ernst": "Middel",
+          "citaat": "Dat bevestigen FBZ en FNV.",
+          "uitleg": "Deze zin staat vrijwel letterlijk ook al aan het einde van de introductie ('Dat bevestigen de vakbonden FBZ en FNV.'). Dit is een overbodige herhaling.",
+          "suggestie": "Schrap 'Dat bevestigen FBZ en FNV.' aan het einde van de eerste alinea in de broodtekst."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash",
+      "gecheckt_op": "2026-12-14T20:55:04.441470+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/hermans-eerst-visie-op-digitale-zorg-dan-pas-andere-bekostiging/",
@@ -23,12 +31,12 @@
       "author": "Sytse Wilman",
       "pub_datum": "14-12-2026 16:09",
       "pub_ts": 1797260962,
-      "woorden": 679,
+      "woorden": 684,
       "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk correct en taalkundig sterk geschreven met een passende toon voor Skipr.",
+      "samenvatting": "Het artikel is helder geschreven, grammaticaal correct, goed gestructureerd en sluit inhoudelijk nauw aan bij de actualiteit en de Kamerbrief van minister Hermans.",
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T17:13:03.434106+00:00"
+      "gecheckt_op": "2026-12-14T20:55:04.441470+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/lumc-is-nu-verantwoordelijk-voor-laboratorium-alrijne/",
