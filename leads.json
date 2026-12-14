@@ -92,17 +92,11 @@
             "title": "Bloedafname bij Alrijne Alphen is vanaf vandaag veranderd: dit moet je weten - Alphens.nl",
             "link": "https://www.alphens.nl/nieuws/bloedafname-bij-alrijne-alphen-is-vanaf-vandaag-veranderd-dit-moet-je-weten.html",
             "publishedDate": "14/12/2026 14:11",
-            "source": "alphens.nl, lumc.nl, nl.headtopics.com, omroepwest.nl",
+            "source": "alphens.nl, nl.headtopics.com, omroepwest.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
-                {
-                    "title": "LUMC en Alrijne breiden samenwerking uit met laboratoriumdiagnostiek",
-                    "source": "lumc.nl",
-                    "link": "https://www.lumc.nl/actueel/2026/lumc-en-alrijne-breiden-samenwerking-uit-met-laboratoriumdiagnostiek/",
-                    "publishedDate": "14/12/2026 12:14"
-                },
                 {
                     "title": "LUMC neemt laboratoriumwerk Alrijne over, ruim twee jaar na grote chaos - Omroep West",
                     "source": "omroepwest.nl",
@@ -194,12 +188,43 @@
             "title": "Raadsfracties willen voorkomen dat ouders moeten betalen voor jeugdzorg | OOG Groningen",
             "link": "https://www.oogtv.nl/2026/12/raadsfracties-willen-voorkomen-dat-ouders-moeten-betalen-voor-jeugdzorg/",
             "publishedDate": "14/12/2026 13:48",
-            "source": "oogtv.nl",
+            "source": "drimble.nl, duic.nl, fd.nl, mojaniderlandia.pl, nporadio1.nl, oogtv.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 8,
+            "extra_bronnen": [
+                {
+                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
+                    "publishedDate": "14/12/2026 09:55"
+                },
+                {
+                    "title": "Stand.nl: 'Er moet meer geld naar gemeenten voor jeugdzorg' | NPO Radio 1",
+                    "source": "nporadio1.nl",
+                    "link": "https://www.nporadio1.nl/nieuws/stand-nl/0004c6e4-d2cb-482c-a869-920f11fdd91d/stand-nl-er-moet-meer-geld-naar-gemeenten-voor-jeugdzorg",
+                    "publishedDate": "14/12/2026 08:40"
+                },
+                {
+                    "title": "Gemeenten eisen 4 miljard euro voor jeugdzorg en dreigen met rechtszaak - MijnNederland",
+                    "source": "mojaniderlandia.pl",
+                    "link": "https://www.mojaniderlandia.pl/nl/report/gemeenten-eisen-4-miljard-euro-voor-jeugdzorg-en-dreigen-met-rechtszaak-11064",
+                    "publishedDate": "14/12/2026 00:28"
+                },
+                {
+                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/binnenlands-nieuws/108899084/gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg.html",
+                    "publishedDate": "13/12/2026 23:40"
+                },
+                {
+                    "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
+                    "publishedDate": "13/12/2026 21:34"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Wanneer moet AI een chirurg waarschuwen? TU Delft gaat het onderzoeken - AI Wereld",
@@ -260,11 +285,18 @@
             "title": "Sporen van epidemie\u00ebn in stamboom - Al het nieuws uit Oegstgeest - Oegstgeester Courant",
             "link": "https://www.oegstgeestercourant.nl/nieuws/algemeen/111538/sporen-van-epidemieen-in-stamboom",
             "publishedDate": "14/12/2026 13:00",
-            "source": "oegstgeestercourant.nl",
+            "source": "leiderdorpsweekblad.nl, oegstgeestercourant.nl",
             "category": "Overig",
             "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Lezing over de erfenis van epidemie\u00ebn - Leiderdorps Weekblad",
+                    "source": "leiderdorpsweekblad.nl",
+                    "link": "https://www.leiderdorpsweekblad.nl/nieuws/algemeen/111603/lezing-over-de-erfenis-van-epidemieen",
+                    "publishedDate": "13/12/2026 19:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -376,6 +408,17 @@
                     "publishedDate": "14/12/2026 05:06"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "LUMC en Alrijne breiden samenwerking uit met laboratoriumdiagnostiek",
+            "link": "https://www.lumc.nl/actueel/2026/lumc-en-alrijne-breiden-samenwerking-uit-met-laboratoriumdiagnostiek/",
+            "publishedDate": "14/12/2026 12:14",
+            "source": "lumc.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -612,42 +655,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
-            "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
-            "publishedDate": "14/12/2026 09:55",
-            "source": "drimble.nl, duic.nl, fd.nl, leidschdagblad.nl, mojaniderlandia.pl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Provincie valt Kaag en Braassem bij over hoge kosten jeugdzorg - Leidsch Dagblad",
-                    "source": "leidschdagblad.nl",
-                    "link": "https://www.leidschdagblad.nl/regio/leiden/provincie-valt-kaag-en-braassem-bij-over-hoge-kosten-jeugdzorg-rijksoverheid-moet-met-een-financieel-vangnet-komen/165951061.html",
-                    "publishedDate": "14/12/2026 08:04"
-                },
-                {
-                    "title": "Gemeenten eisen 4 miljard euro voor jeugdzorg en dreigen met rechtszaak - MijnNederland",
-                    "source": "mojaniderlandia.pl",
-                    "link": "https://www.mojaniderlandia.pl/nl/report/gemeenten-eisen-4-miljard-euro-voor-jeugdzorg-en-dreigen-met-rechtszaak-11064",
-                    "publishedDate": "14/12/2026 00:28"
-                },
-                {
-                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/binnenlands-nieuws/108899084/gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg.html",
-                    "publishedDate": "13/12/2026 23:40"
-                },
-                {
-                    "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
-                    "publishedDate": "13/12/2026 21:34"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "'1 jaar na Wennink: stappen gezet, meer voortvarendheid en samenhang kabinetsbeleid nodig'",
             "link": "https://persportaal.anp.nl/artikel/cdeeb03b-1d11-4cba-a8b9-fd8537690eea/1-jaar-na-wennink-stappen-gezet-meer-voortvarendheid-en-samenhang-kabinetsbeleid-nodig",
             "publishedDate": "14/12/2026 09:44",
@@ -710,23 +717,23 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Stand.nl: 'Er moet meer geld naar gemeenten voor jeugdzorg' | NPO Radio 1",
-            "link": "https://www.nporadio1.nl/nieuws/stand-nl/0004c6e4-d2cb-482c-a869-920f11fdd91d/stand-nl-er-moet-meer-geld-naar-gemeenten-voor-jeugdzorg",
-            "publishedDate": "14/12/2026 08:40",
-            "source": "nporadio1.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Medische sector: nog veel onduidelijk over impact PFAS-verbod op medische producten",
             "link": "https://www.rivm.nl/nieuws/medische-sector-nog-veel-onduidelijk-over-impact-pfas-verbod-op-medische-producten",
             "publishedDate": "14/12/2026 08:09",
             "source": "rivm.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "RIVM Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Provincie valt Kaag en Braassem bij over hoge kosten jeugdzorg - Leidsch Dagblad",
+            "link": "https://www.leidschdagblad.nl/regio/leiden/provincie-valt-kaag-en-braassem-bij-over-hoge-kosten-jeugdzorg-rijksoverheid-moet-met-een-financieel-vangnet-komen/165951061.html",
+            "publishedDate": "14/12/2026 08:04",
+            "source": "leidschdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -823,6 +830,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "PW vakblad voor apothekers - LinkedIn",
+            "link": "https://nl.linkedin.com/showcase/pw-vakblad-voor-apothekers/",
+            "publishedDate": "14/12/2026 01:15",
+            "source": "nl.linkedin.com",
+            "category": "Overig",
+            "feed_label": "Alert apotheker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Keukenbrand in Wolfsdonk: \u00e9\u00e9n persoon naar ziekenhuis - Hageland Actueel",
             "link": "https://www.hagelandactueel.be/aarschot/brandweer/58367/keukenbrand-in-wolfsdonk-een-persoon-naar-ziekenhuis",
             "publishedDate": "14/12/2026 01:10",
@@ -859,11 +877,18 @@
             "title": "Pati\u00ebntenraad en zorgverzekeraar Menzis steunen de sluiting van huisartsenspoedpost in Hengelo",
             "link": "https://huisartsvandaag.nl/patientenraad-en-zorgverzekeraar-menzis-steunen-de-sluiting-van-huisartsenspoedpost-in-hengelo/",
             "publishedDate": "14/12/2026 00:16",
-            "source": "huisartsvandaag.nl",
+            "source": "destentor.nl, huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert Huisartsenpost",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Huisartsenpost verdwijnt: een mooie kans voor Hengelo om zich een echt grote stad te tonen | Regio",
+                    "source": "destentor.nl",
+                    "link": "https://www.destentor.nl/hengelo/huisartsenpost-verdwijnt-een-mooie-kans-voor-hengelo-om-zich-een-echt-grote-stad-te-tonen~a65ababd/",
+                    "publishedDate": "13/12/2026 22:14"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -902,17 +927,6 @@
             "source": "trouw.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Huisartsenpost verdwijnt: een mooie kans voor Hengelo om zich een echt grote stad te tonen | Regio",
-            "link": "https://www.destentor.nl/hengelo/huisartsenpost-verdwijnt-een-mooie-kans-voor-hengelo-om-zich-een-echt-grote-stad-te-tonen~a65ababd/",
-            "publishedDate": "13/12/2026 22:14",
-            "source": "destentor.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Huisartsenpost",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1034,17 +1048,6 @@
                     "publishedDate": "13/12/2026 08:30"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Lezing over de erfenis van epidemie\u00ebn - Leiderdorps Weekblad",
-            "link": "https://www.leiderdorpsweekblad.nl/nieuws/algemeen/111603/lezing-over-de-erfenis-van-epidemieen",
-            "publishedDate": "13/12/2026 19:01",
-            "source": "leiderdorpsweekblad.nl",
-            "category": "Overig",
-            "feed_label": "Alert Universitair medisch centra",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
