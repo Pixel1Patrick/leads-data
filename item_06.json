@@ -1,9 +1,37 @@
 {
-  "bijgewerkt_op": "14-12-2026 14:48",
+  "bijgewerkt_op": "14-12-2026 15:19",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 4,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/lumc-is-nu-verantwoordelijk-voor-laboratorium-alrijne/",
+      "title": "LUMC is nu verantwoordelijk voor laboratorium Alrijne",
+      "author": "Sterre ten Houte de Lange",
+      "pub_datum": "14-12-2026 15:07",
+      "pub_ts": 1797257269,
+      "woorden": 290,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat een storende taalfout ('per maandag 14 december' in combinatie met de publicatiedatum) en een ongrammaticale zin in de afsluiting ('verloopt de eerste dag van het nieuwe goed').",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "Spoedbepalingen gaan daar per maandag 14 december heen.",
+          "uitleg": "'Per' wordt hier dubbelop of verwarrend gebruikt in combinatie met de dag- en datumsaanduiding, en 'per maandag' is geen correct Nederlands voor 'vanaf maandag'.",
+          "suggestie": "Spoedbepalingen gaan daar vanaf maandag 14 december heen."
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "Volgens een woordvoerder van het Alrijne verloopt de eerste dag van het nieuwe goed.",
+          "uitleg": "Er ontbreken woorden achter 'nieuwe', waardoor de zin grammaticaal niet kloppend en betekenisloos is.",
+          "suggestie": "Volgens een woordvoerder van het Alrijne verloopt de eerste dag van het nieuwe lab goed."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T14:19:10.270377+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/directeur-de-bey-vertrekt-bij-santeon/",
       "title": "Directeur De Bey vertrekt bij Santeon",
@@ -194,34 +222,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T15:46:07.630583+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/bij-ten-minste-tien-specialismes-worden-treeknormen-niet-gehaald/",
-      "title": "Bij ten minste tien specialismen wordt de treeknorm niet gehaald",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 15:36",
-      "pub_ts": 1796999812,
-      "woorden": 243,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel is inhoudelijk goed opgebouwd, maar bevat een grammaticafout (onderwerp-persoonsvorm/verwijzing) in de introductie en een kleine inconsistentie in het aantal genoemde onderzoeksbureaus.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Hoog",
-          "citaat": "Voor drie andere specialismen worden die vaak maar net gehaald",
-          "uitleg": "Foutieve meervoudsvorm ('worden die') bij het verwijzen naar het enkelvoudige zelfstandig naamwoord 'de treeknorm' uit de vorige zin.",
-          "suggestie": "Voor drie andere specialismen wordt deze vaak maar net gehaald"
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "Het bureau onderzocht de wachttijden voor dertien specialismen en zes operaties.",
-          "uitleg": "In de introductie worden twee instanties genoemd (Kompas in Zorg en BS Health Consultancy). 'Het bureau' in het enkelvoud is daardoor niet nauwkeurig.",
-          "suggestie": "De adviesbureaus onderzochten de wachttijden voor dertien specialismen en zes operaties."
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash",
-      "gecheckt_op": "2026-12-13T13:38:22.617440+00:00"
     }
   ]
 }
