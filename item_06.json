@@ -1,7 +1,7 @@
 {
-  "bijgewerkt_op": "14-12-2026 16:21",
+  "bijgewerkt_op": "14-12-2026 16:37",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 4,
+  "aantal_actie_nodig": 3,
   "aantal_kleine_punten": 1,
   "artikelen": [
     {
@@ -160,19 +160,11 @@
       "pub_datum": "14-12-2026 11:14",
       "pub_ts": 1797243274,
       "woorden": 1310,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel is over het algemeen helder en vlot geschreven, maar bevat één storende typefout in een citaatconstructie (een punt in plaats van een komma voor het aanhalingsteken) waardoor de zin abrupt eindigt.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is. zegt Grutters.",
-          "uitleg": "Na een direct of indirect citaat dat wordt gevolgd door de spreker hoort een komma te staan in plaats van een punt, omdat de zin doorloopt.",
-          "suggestie": "De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is, zegt Grutters."
-        }
-      ],
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, sterk geschreven en past uitstekend bij de toon van Skipr. Er zijn geen taalfouten, stijlblunders of feitelijke tegenstrijdigheden aangetroffen.",
+      "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T15:21:31.034764+00:00"
+      "gecheckt_op": "2026-12-14T15:36:45.929941+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/vws-oudere-vrouw-moet-alerter-zijn-op-botontkalking/",
