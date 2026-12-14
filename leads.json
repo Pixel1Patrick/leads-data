@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Nederlandse zorgsector start proef met digitale ID-wallet - Security.NL",
+            "link": "https://www.security.nl/posting/965684/Nederlandse+zorgsector+start+proef+met+digitale+ID-wallet",
+            "publishedDate": "14/12/2026 23:08",
+            "source": "security.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgmedewerker",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Sanna (16) verrast oudere pati\u00ebnten in het ziekenhuis met bloemen en lieve briefjes",
             "link": "https://www.gelderlander.nl/ede/sanna-16-verrast-oudere-patienten-in-het-ziekenhuis-met-bloemen-en-lieve-briefjes-er-is-toch-iemand-die-aan-je-denkt~a2762269/",
             "publishedDate": "14/12/2026 22:43",
@@ -259,25 +270,12 @@
             "title": "Gemeenten worstelen met jeugdzorgkosten: 'Ik ga dwars door de muur heen om dit ... - RTV Utrecht",
             "link": "https://www.rtvutrecht.nl/nieuws/4132270/gemeenten-worstelen-met-jeugdzorgkosten-ik-ga-dwars-door-de-muur-heen-om-dit-voor-elkaar-te-krijgen",
             "publishedDate": "14/12/2026 18:14",
-            "source": "duic.nl, ggznieuws.nl, rtvutrecht.nl",
+            "source": "rtvutrecht.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
-                    "source": "ggznieuws.nl",
-                    "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
-                    "publishedDate": "14/12/2026 17:47"
-                },
-                {
-                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
-                    "source": "duic.nl",
-                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
-                    "publishedDate": "14/12/2026 09:55"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Valse Infomedics-mail over openstaande betaling van \u20ac285 met dossiernummer 'DDSHM1380489'",
@@ -355,6 +353,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
+            "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
+            "publishedDate": "14/12/2026 17:47",
+            "source": "duic.nl, ggznieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Jeugdzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
+                    "publishedDate": "14/12/2026 09:55"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Cloudflare en Cisco halen hun populaire DNS-resolver uit Belgi\u00eb na dwangsommen van ...",
             "link": "https://trends.knack.be/ai-en-tech/cloudflare-en-cisco-halen-hun-populaire-dns-resolver-uit-belgie-na-dwangsommen-van-brusselse-rechtbank-wat-is-er-aan-de-hand/",
             "publishedDate": "14/12/2026 17:40",
@@ -423,8 +439,27 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
+                    "publishedDate": "14/12/2026 17:32"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -461,17 +496,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Concrete acties van kabinet nodig voor aanpak onbegrepen gedrag - GGZ",
             "link": "https://ggz.nl/actualiteiten/2026/concrete-acties-aanpak-onbegrepen-gedrag/",
             "publishedDate": "14/12/2026 17:33",
@@ -490,36 +514,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "LOINC implementatie advies",
             "link": "https://open.overheid.nl/details/0bb14631-7420-4431-b248-1dd81ac18531",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoek naar implementati van LOINC in Nederland",
-            "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Onderzoek naar implementati van LOINC in Nederland",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
+                    "publishedDate": "14/12/2026 17:33"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -536,17 +545,6 @@
         {
             "title": "Kunstmatige oplossingen de ethiek van ai voor gezondheid en zorg",
             "link": "https://open.overheid.nl/details/1d4a257a-3e69-4ec7-8a83-0a4bc2ecbf47",
-            "publishedDate": "14/12/2026 17:32",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
             "publishedDate": "14/12/2026 17:32",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -1594,28 +1592,6 @@
             "category": "Overig",
             "feed_label": "Alert Huisartsenpost",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Aantal eboladoden loopt snel op door geweld in Oost-Congo - NOS",
-            "link": "https://nos.nl/artikel/2643412-aantal-eboladoden-loopt-snel-op-door-geweld-in-oost-congo",
-            "publishedDate": "12/12/2026 06:25",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert zorgmedewerker",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Hogere straf voor uiten van doodsbedreigingen aan adres van Hoornse burgemeester ...",
-            "link": "https://www.noordhollandsdagblad.nl/regio/west-friesland/hogere-straf-voor-uiten-van-doodsbedreigingen-aan-adres-van-hoornse-burgemeester.-fouten-in-huwelijksprocedure-blijken-oorzaak-van-woede-uitbarsting/165993281.html",
-            "publishedDate": "12/12/2026 01:04",
-            "source": "noordhollandsdagblad.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert zorgmedewerker",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
