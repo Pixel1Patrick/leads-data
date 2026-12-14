@@ -55,6 +55,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Ouderenzorg moet ook misstanden durven zien | Home | BD.nl",
+            "link": "https://www.bd.nl/home/ouderenzorg-moet-ook-misstanden-durven-zien~a48ef131/",
+            "publishedDate": "14/12/2026 04:38",
+            "source": "bd.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Kunstmatige intelligentie breed ingezet in Nederlandse ziekenhuizen - AI Dagblad",
             "link": "https://aidagblad.nl/nieuws/kunstmatige-intelligentie-breed-ingezet-in-nederlandse-ziekenhuizen",
             "publishedDate": "14/12/2026 03:19",
@@ -124,10 +135,10 @@
             "title": "Gemeenten eisen 4 miljard euro voor jeugdzorg en dreigen met rechtszaak - MijnNederland",
             "link": "https://www.mojaniderlandia.pl/nl/report/gemeenten-eisen-4-miljard-euro-voor-jeugdzorg-en-dreigen-met-rechtszaak-11064",
             "publishedDate": "14/12/2026 00:28",
-            "source": "drimble.nl, mojaniderlandia.pl, nl.headtopics.com, nos.nl",
+            "source": "drimble.nl, fd.nl, mojaniderlandia.pl, nl.headtopics.com, nos.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - Drimble",
@@ -140,6 +151,12 @@
                     "source": "nos.nl",
                     "link": "https://nos.nl/artikel/2643654-gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg",
                     "publishedDate": "13/12/2026 16:11"
+                },
+                {
+                    "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
+                    "publishedDate": "13/12/2026 21:34"
                 },
                 {
                     "title": "Gemeenten eisen 4 miljard extra voor jeugdzorg of stappen naar rechter - Head Topics",
@@ -272,17 +289,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
-            "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
-            "publishedDate": "13/12/2026 21:34",
-            "source": "fd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "Bewoner naar ziekenhuis na brand in appartementen complex in Gytsjerk - RBNieuws.nl",
@@ -980,11 +986,23 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "denederlandseggz.nl, lad.nl",
+            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
+                    "source": "cnv.nl",
+                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+                    "publishedDate": "11/12/2026 12:54"
+                },
+                {
+                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+                    "publishedDate": "09/12/2026 14:52"
+                },
                 {
                     "title": "[GGZ] Acties in ggz-instellingen rondom cao",
                     "source": "denederlandseggz.nl",
@@ -1004,24 +1022,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
-            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-            "publishedDate": "11/12/2026 12:54",
-            "source": "cnv.nl, fnv.nl",
-            "category": "Vakbonden",
-            "feed_label": "CNV zorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
-                    "publishedDate": "09/12/2026 14:52"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Nog geen akkoord over nieuwe Cao Human Total Care",
