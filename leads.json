@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Positief advies voor nieuw griepvaccin",
+            "link": "https://www.cbg-meb.nl/actueel/nieuws/2026/12/14/positief-advies-voor-nieuw-griepvaccin",
+            "publishedDate": "14/12/2026 10:00",
+            "source": "cbg-meb.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "College ter Beoordeling van Geneesmiddelen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Overstappen naar een goedkopere zorgverzekering? Hier moet je rekening mee houden",
             "link": "https://www.bnnvara.nl/kassa/artikelen/overstappen-naar-een-goedkopere-zorgverzekering-hier-moet-je-rekening-mee-houden",
             "publishedDate": "14/12/2026 09:31",
@@ -15,10 +26,10 @@
             "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' - Tubantia",
             "link": "https://www.tubantia.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
             "publishedDate": "14/12/2026 09:28",
-            "source": "bndestem.nl, destentor.nl, gelderlander.nl, tubantia.nl",
+            "source": "bndestem.nl, destentor.nl, gelderlander.nl, huisartsvandaag.nl, tubantia.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 5,
+            "duplicate_count": 7,
             "extra_bronnen": [
                 {
                     "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' | De Gelderlander.nl",
@@ -37,6 +48,18 @@
                     "source": "bndestem.nl",
                     "link": "https://www.bndestem.nl/gezond/griep-corona-en-verkoudheidsvirussen-waren-rond-piek-moet-nog-komen~a5202397/",
                     "publishedDate": "13/12/2026 20:13"
+                },
+                {
+                    "title": "Griepgolf neemt snel toe: huisartsenzorg ziet meer pati\u00ebnten met luchtweginfecties",
+                    "source": "huisartsvandaag.nl",
+                    "link": "https://huisartsvandaag.nl/griepgolf-neemt-snel-toe-huisartsenzorg-ziet-meer-patienten-met-luchtweginfecties/",
+                    "publishedDate": "14/12/2026 00:16"
+                },
+                {
+                    "title": "Corona of 'gewoon' een verkoudheid? Zes vragen over rondwarende virussen | De Gelderlander.nl",
+                    "source": "gelderlander.nl",
+                    "link": "https://www.gelderlander.nl/gezond/corona-of-gewoon-een-verkoudheid-zes-vragen-over-rondwarende-virussen~a5202397/",
+                    "publishedDate": "13/12/2026 19:19"
                 }
             ],
             "belangrijkheid": 0
@@ -67,12 +90,43 @@
             "title": "Stand.nl: 'Er moet meer geld naar gemeenten voor jeugdzorg' | NPO Radio 1",
             "link": "https://www.nporadio1.nl/nieuws/stand-nl/0004c6e4-d2cb-482c-a869-920f11fdd91d/stand-nl-er-moet-meer-geld-naar-gemeenten-voor-jeugdzorg",
             "publishedDate": "14/12/2026 08:40",
-            "source": "nporadio1.nl",
+            "source": "drimble.nl, fd.nl, mojaniderlandia.pl, nl.headtopics.com, nos.nl, nporadio1.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 7,
+            "extra_bronnen": [
+                {
+                    "title": "Gemeenten eisen 4 miljard euro voor jeugdzorg en dreigen met rechtszaak - MijnNederland",
+                    "source": "mojaniderlandia.pl",
+                    "link": "https://www.mojaniderlandia.pl/nl/report/gemeenten-eisen-4-miljard-euro-voor-jeugdzorg-en-dreigen-met-rechtszaak-11064",
+                    "publishedDate": "14/12/2026 00:28"
+                },
+                {
+                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/binnenlands-nieuws/108899084/gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg.html",
+                    "publishedDate": "13/12/2026 23:40"
+                },
+                {
+                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - NOS",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/artikel/2643654-gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg",
+                    "publishedDate": "13/12/2026 16:11"
+                },
+                {
+                    "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
+                    "publishedDate": "13/12/2026 21:34"
+                },
+                {
+                    "title": "Gemeenten eisen 4 miljard extra voor jeugdzorg of stappen naar rechter - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/gemeenten-eisen-4-miljard-extra-voor-jeugdzorg-of-stappen-90705228",
+                    "publishedDate": "13/12/2026 16:13"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Steeds vaker schrijven huisartsen medicatie tegen obesitas voor - Zorgkrant",
@@ -81,6 +135,17 @@
             "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Medische sector: nog veel onduidelijk over impact PFAS-verbod op medische producten",
+            "link": "https://www.rivm.nl/nieuws/medische-sector-nog-veel-onduidelijk-over-impact-pfas-verbod-op-medische-producten",
+            "publishedDate": "14/12/2026 08:09",
+            "source": "rivm.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "RIVM Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -254,42 +319,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Gemeenten eisen 4 miljard euro voor jeugdzorg en dreigen met rechtszaak - MijnNederland",
-            "link": "https://www.mojaniderlandia.pl/nl/report/gemeenten-eisen-4-miljard-euro-voor-jeugdzorg-en-dreigen-met-rechtszaak-11064",
-            "publishedDate": "14/12/2026 00:28",
-            "source": "drimble.nl, fd.nl, mojaniderlandia.pl, nl.headtopics.com, nos.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/binnenlands-nieuws/108899084/gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg.html",
-                    "publishedDate": "13/12/2026 23:40"
-                },
-                {
-                    "title": "Gemeenten waarschuwen: straks tekort van 4 miljard per jaar voor jeugdzorg - NOS",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/artikel/2643654-gemeenten-waarschuwen-straks-tekort-van-4-miljard-per-jaar-voor-jeugdzorg",
-                    "publishedDate": "13/12/2026 16:11"
-                },
-                {
-                    "title": "Gemeenten dreigen opnieuw met rechtsgang om dure jeugdzorg - Het Financieele Dagblad",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/politiek/1622383/gemeenten-dreigen-opnieuw-met-rechtsgang-om-dure-jeugdzorg",
-                    "publishedDate": "13/12/2026 21:34"
-                },
-                {
-                    "title": "Gemeenten eisen 4 miljard extra voor jeugdzorg of stappen naar rechter - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/gemeenten-eisen-4-miljard-extra-voor-jeugdzorg-of-stappen-90705228",
-                    "publishedDate": "13/12/2026 16:13"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Huisartsen slaan alarm over wachttijden en personeelsbezetting huisartsenposten Rijnmond",
             "link": "https://huisartsvandaag.nl/huisartsen-slaan-alarm-over-wachttijden-en-personeelsbezetting-huisartsenposten-rijnmond/",
             "publishedDate": "14/12/2026 00:26",
@@ -304,17 +333,6 @@
             "title": "Huisarts Arjen G\u00f6bel: 'Huisartsen weten echt wel wat ze doen als het om de overgang gaat'",
             "link": "https://huisartsvandaag.nl/huisarts-arjen-gobel-huisartsen-weten-echt-wel-wat-ze-doen-als-het-om-de-overgang-gaat/",
             "publishedDate": "14/12/2026 00:21",
-            "source": "huisartsvandaag.nl",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Griepgolf neemt snel toe: huisartsenzorg ziet meer pati\u00ebnten met luchtweginfecties",
-            "link": "https://huisartsvandaag.nl/griepgolf-neemt-snel-toe-huisartsenzorg-ziet-meer-patienten-met-luchtweginfecties/",
-            "publishedDate": "14/12/2026 00:16",
             "source": "huisartsvandaag.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
@@ -356,18 +374,11 @@
             "title": "Bewoner naar ziekenhuis na woningbrand in Gytsjerk - Waldnet",
             "link": "https://www.waldnet.nl/wn/nieuws/86011/Bewoner_naar_ziekenhuis_na_woningbrand_in_Gytsjerk.html",
             "publishedDate": "13/12/2026 22:56",
-            "source": "rbnieuws.nl, waldnet.nl",
+            "source": "waldnet.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Bewoner naar ziekenhuis na brand in appartementen complex in Gytsjerk - RBNieuws.nl",
-                    "source": "rbnieuws.nl",
-                    "link": "https://rbnieuws.nl/bewoner-naar-ziekenhuis-na-brand-in-appartementen-complex-in-gytsjerk/",
-                    "publishedDate": "13/12/2026 21:12"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -428,6 +439,17 @@
             "source": "drimble.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Bewoner naar ziekenhuis na brand in appartementen complex in Gytsjerk - RBNieuws.nl",
+            "link": "https://rbnieuws.nl/bewoner-naar-ziekenhuis-na-brand-in-appartementen-complex-in-gytsjerk/",
+            "publishedDate": "13/12/2026 21:12",
+            "source": "rbnieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -565,17 +587,6 @@
                     "publishedDate": "13/12/2026 19:19"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Corona of 'gewoon' een verkoudheid? Zes vragen over rondwarende virussen | De Gelderlander.nl",
-            "link": "https://www.gelderlander.nl/gezond/corona-of-gewoon-een-verkoudheid-zes-vragen-over-rondwarende-virussen~a5202397/",
-            "publishedDate": "13/12/2026 19:19",
-            "source": "gelderlander.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -989,23 +1000,11 @@
             "title": "Zeer geslaagde actiedag voor betere Cao GGZ",
             "link": "https://www.lad.nl/geslaagde-actiedag-cao-ggz/",
             "publishedDate": "11/12/2026 13:59",
-            "source": "cnv.nl, denederlandseggz.nl, fnv.nl, lad.nl",
+            "source": "denederlandseggz.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
-                    "source": "cnv.nl",
-                    "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
-                    "publishedDate": "11/12/2026 12:54"
-                },
-                {
-                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
-                    "source": "fnv.nl",
-                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
-                    "publishedDate": "09/12/2026 14:52"
-                },
                 {
                     "title": "[GGZ] Acties in ggz-instellingen rondom cao",
                     "source": "denederlandseggz.nl",
@@ -1025,6 +1024,24 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "[CNV] Duizenden ggz-werknemers in actie voor betere cao",
+            "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-ggz/nieuws/duizenden-ggz-werknemers-in-actie-voor-betere-cao/",
+            "publishedDate": "11/12/2026 12:54",
+            "source": "cnv.nl, fnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "CNV zorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[FNV] Duizenden ggz-werknemers komen landelijk in actie voor betere cao",
+                    "source": "fnv.nl",
+                    "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/duizenden-ggz-werknemers-komen-landelijk-in-actie",
+                    "publishedDate": "09/12/2026 14:52"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Nog geen akkoord over nieuwe Cao Human Total Care",
