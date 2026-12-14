@@ -1,15 +1,80 @@
 {
     "artikelen": [
         {
+            "title": "Veel Nederlanders hebben te hoge PFAS-waardes in hun bloed, maar test (199 euro) wordt ...",
+            "link": "https://www.metronieuws.nl/lifestyle/fit-gezond/2026/12/pfas-bloedtest-geen-enkele-zorgverzekeraar-vergoed-veel-mensen-hoge-waardes/",
+            "publishedDate": "14/12/2026 14:22",
+            "source": "metronieuws.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Bloedafname bij Alrijne Alphen is vanaf vandaag veranderd: dit moet je weten - Alphens.nl",
+            "link": "https://www.alphens.nl/nieuws/bloedafname-bij-alrijne-alphen-is-vanaf-vandaag-veranderd-dit-moet-je-weten.html",
+            "publishedDate": "14/12/2026 14:11",
+            "source": "alphens.nl, lumc.nl, nl.headtopics.com, omroepwest.nl",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "LUMC en Alrijne breiden samenwerking uit met laboratoriumdiagnostiek",
+                    "source": "lumc.nl",
+                    "link": "https://www.lumc.nl/actueel/2026/lumc-en-alrijne-breiden-samenwerking-uit-met-laboratoriumdiagnostiek/",
+                    "publishedDate": "14/12/2026 12:14"
+                },
+                {
+                    "title": "LUMC neemt laboratoriumwerk Alrijne over, ruim twee jaar na grote chaos - Omroep West",
+                    "source": "omroepwest.nl",
+                    "link": "https://www.omroepwest.nl/zorg/5181711/lumc-neemt-laboratoriumwerk-alrijne-over-ruim-twee-jaar-na-grote-chaos",
+                    "publishedDate": "14/12/2026 07:11"
+                },
+                {
+                    "title": "LUMC neemt laboratoriumwerk Alrijne over vanaf 14 december - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/lumc-neemt-laboratoriumwerk-alrijne-over-anderhalf-jaar-na-90705889",
+                    "publishedDate": "13/12/2026 22:53"
+                },
+                {
+                    "title": "Alrijne huurt ander ziekenhuis in om bloed te kunnen onderzoeken - Head Topics",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/alrijne-huurt-ander-ziekenhuis-in-om-bloed-te-kunnen-90698927",
+                    "publishedDate": "13/12/2026 10:42"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Cao Jeugdzorg 2026-2027 algemeen verbindend verklaard",
             "link": "https://www.lad.nl/cao-jeugdzorg-2026-2027-algemeen-verbindend-verklaard/",
             "publishedDate": "14/12/2026 13:58",
-            "source": "lad.nl",
+            "source": "agf.nl, lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Cao Beroepsgoederenvervoer 2027 akkoord met 4 procent loonsverhoging - Agf.nl",
+                    "source": "agf.nl",
+                    "link": "https://www.agf.nl/article/9902335/cao-beroepsgoederenvervoer-2027-akkoord-met-4-procent-loonsverhoging/",
+                    "publishedDate": "14/12/2026 12:17"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Lonen binnen cao Beroepsgoederenvervoer met 4 procent omhoog - AfvalOnline",
+            "link": "https://afvalonline.nl/nieuws/46724/lonen-binnen-cao-beroepsgoederenvervoer-met-4-procent",
+            "publishedDate": "14/12/2026 13:53",
+            "source": "afvalonline.nl",
+            "category": "Overig",
+            "feed_label": "Alert Vvt",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 1
+            "belangrijkheid": 0
         },
         {
             "title": "Wanneer moet AI een chirurg waarschuwen? TU Delft gaat het onderzoeken - AI Wereld",
@@ -18,6 +83,17 @@
             "source": "aiwereld.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Jef Simon (92) gekroond tot erelid van Confr\u00e9rie Tungrorum - Nieuwsblad",
+            "link": "https://www.nieuwsblad.be/regio/limburg/tongeren-borgloon/huisarts-en-ex-burgemeester-jef-simon-tot-erelid-van-confrerie-tungrorum-gekroond/166113060.html",
+            "publishedDate": "14/12/2026 13:15",
+            "source": "nieuwsblad.be",
+            "category": "Overig",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -102,7 +178,7 @@
             "source": "ad.nl, bndestem.nl, destentor.nl, gelderlander.nl, parool.nl, tubantia.nl",
             "category": "Regionale Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 8,
+            "duplicate_count": 7,
             "extra_bronnen": [
                 {
                     "title": "Griep, corona en verkoudheidsvirussen waren rond: 'Piek moet nog komen' - BN DeStem",
@@ -136,36 +212,6 @@
                 }
             ],
             "belangrijkheid": 0
-        },
-        {
-            "title": "LUMC en Alrijne breiden samenwerking uit met laboratoriumdiagnostiek",
-            "link": "https://www.lumc.nl/actueel/2026/lumc-en-alrijne-breiden-samenwerking-uit-met-laboratoriumdiagnostiek/",
-            "publishedDate": "14/12/2026 12:14",
-            "source": "lumc.nl, nl.headtopics.com, omroepwest.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "LUMC neemt laboratoriumwerk Alrijne over, ruim twee jaar na grote chaos - Omroep West",
-                    "source": "omroepwest.nl",
-                    "link": "https://www.omroepwest.nl/zorg/5181711/lumc-neemt-laboratoriumwerk-alrijne-over-ruim-twee-jaar-na-grote-chaos",
-                    "publishedDate": "14/12/2026 07:11"
-                },
-                {
-                    "title": "LUMC neemt laboratoriumwerk Alrijne over vanaf 14 december - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/lumc-neemt-laboratoriumwerk-alrijne-over-anderhalf-jaar-na-90705889",
-                    "publishedDate": "13/12/2026 22:53"
-                },
-                {
-                    "title": "Alrijne huurt ander ziekenhuis in om bloed te kunnen onderzoeken - Head Topics",
-                    "source": "nl.headtopics.com",
-                    "link": "https://nl.headtopics.com/news/alrijne-huurt-ander-ziekenhuis-in-om-bloed-te-kunnen-90698927",
-                    "publishedDate": "13/12/2026 10:42"
-                }
-            ],
-            "belangrijkheid": 1
         },
         {
             "title": "Zijn voorgesneden groenten net zo gezond als verse? - Plusonline - Plus Magazine",
@@ -324,6 +370,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Vrienden zijn goud waard, maar over de vriendschap van meneer Talsma heeft dokter ... - Tubantia",
+            "link": "https://www.tubantia.nl/gezond/vrienden-zijn-goud-waard-maar-over-de-vriendschap-van-meneer-talsma-heeft-dokter-rutger-zo-zijn-twijfels~aacc6b30/",
+            "publishedDate": "14/12/2026 10:38",
+            "source": "tubantia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Denk mee en doe mee: bouw mee aan de toekomst van de medische psychologie - NIP",
             "link": "https://nip.nl/nieuws/denk-mee-en-doe-mee-bouw-mee-aan-de-toekomst-van-de-medische-psychologie/",
             "publishedDate": "14/12/2026 10:37",
@@ -426,6 +483,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Samenvatting CAO VVT 2026 - 2028 met salaristabel - salaris-informatie.nl",
+            "link": "https://www.salaris-informatie.nl/verpleeg-en-verzorgingshuizen-en-thuiszorg-vvt/samenvatting-cao-verpleeg-verzorgingshuizen-thuiszorg-en-jeugdgezondheidszorg-vvt-2026-2028",
+            "publishedDate": "14/12/2026 09:36",
+            "source": "salaris-informatie.nl",
+            "category": "Overig",
+            "feed_label": "Alert Vvt",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "CAO-tekst en samenvatting CAO VVT 2026 - 2028 - salaris-informatie.nl",
+                    "source": "salaris-informatie.nl",
+                    "link": "https://www.salaris-informatie.nl/vvt-verpleeg-verzorgingshuizen-en-thuiszorg/cao-tekst-en-samenvatting-cao-vvt-2026-2028-beschikbaar",
+                    "publishedDate": "14/12/2026 09:33"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Overstappen naar een goedkopere zorgverzekering? Hier moet je rekening mee houden",
             "link": "https://www.bnnvara.nl/kassa/artikelen/overstappen-naar-een-goedkopere-zorgverzekering-hier-moet-je-rekening-mee-houden",
             "publishedDate": "14/12/2026 09:31",
@@ -477,17 +552,6 @@
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Steeds vaker schrijven huisartsen medicatie tegen obesitas voor - Zorgkrant",
-            "link": "https://www.zorgkrant.nl/anders/21778-steeds-vaker-schrijven-huisartsen-medicatie-tegen-obesitas-voor",
-            "publishedDate": "14/12/2026 08:10",
-            "source": "zorgkrant.nl",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1015,17 +1079,6 @@
             "source": "noordhollandsdagblad.nl",
             "category": "Regionale Media",
             "feed_label": "Alert zorgmedewerker",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Cao-partijen bereiken onderhandelingsresultaat over cao\u2026 - TLN",
-            "link": "https://www.tln.nl/actueel/cao-partijen-bereiken-onderhandelingsresultaat-over-cao-beroepsgoederenvervoer-2027-en-soob-cao",
-            "publishedDate": "11/12/2026 19:22",
-            "source": "tln.nl",
-            "category": "Overig",
-            "feed_label": "Alert Vvt",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
