@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "14-12-2026 11:57",
+  "bijgewerkt_op": "14-12-2026 13:46",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 4,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/ciz-stelt-nieuwe-bestuursvoorzitter-aan/",
+      "title": "CIZ stelt nieuwe bestuursvoorzitter aan",
+      "author": "Laura van Elst",
+      "pub_datum": "14-12-2026 13:39",
+      "pub_ts": 1797251967,
+      "woorden": 123,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig correct en kent geen inhoudelijke tegenstrijdigheden of spelfouten.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T12:46:35.997183+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/gemeenten-dreigen-met-rechtszaak-om-rekening-jeugdzorg/",
       "title": "Gemeenten dreigen met rechtszaak om rekening jeugdzorg",
@@ -209,19 +222,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T12:50:04.252533+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/lidstaten-akkoord-met-accijns-op-vapes-in-hele-eu/",
-      "title": "Lidstaten akkoord met accijns op vapes in hele EU",
-      "author": "Skipr Redactie",
-      "pub_datum": "11-12-2026 11:42",
-      "pub_ts": 1796985778,
-      "woorden": 134,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig correct en zakelijk geschreven volgens de journalistieke standaard van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T14:42:29.294512+00:00"
     }
   ]
 }
