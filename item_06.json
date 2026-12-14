@@ -1,9 +1,37 @@
 {
-  "bijgewerkt_op": "14-12-2026 13:46",
+  "bijgewerkt_op": "14-12-2026 14:02",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 4,
+  "aantal_actie_nodig": 5,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/lelie-zorggroep-gegevens-van-medewerkers-gelekt-bij-hack/",
+      "title": "Lelie zorggroep: gegevens van medewerkers gelekt bij hack",
+      "author": "Sytse Wilman",
+      "pub_datum": "14-12-2026 13:55",
+      "pub_ts": 1797252925,
+      "woorden": 215,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat een evidente dt-fout en een onjuiste formulering die de geloofwaardigheid ondermijnen.",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "niet buit gemaakt",
+          "uitleg": "Dit moet aan elkaar worden geschreven als 'buitgemaakt' (verleden deelwoord van buitmaken).",
+          "suggestie": "niet buitgemaakt"
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Middel",
+          "citaat": "Lelie zorggroep houdt daarbij een slag om de arm door te melden dat de hackers “naar alle waarschijnlijkheid, geen toegang hebben tot gegevens van cliënten”.",
+          "uitleg": "De komma na 'waarschijnlijkheid' is onjuist en onderbreekt de zin onnodig.",
+          "suggestie": "Lelie zorggroep houdt daarbij een slag om de arm door te melden dat de hackers “naar alle waarschijnlijkheid geen toegang hebben tot gegevens van cliënten”."
+        }
+      ],
+      "model": "Gemini/gemini-3.1-flash-lite",
+      "gecheckt_op": "2026-12-14T13:01:49.815373+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/ciz-stelt-nieuwe-bestuursvoorzitter-aan/",
       "title": "CIZ stelt nieuwe bestuursvoorzitter aan",
@@ -209,19 +237,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-11T12:18:30.083911+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/drie-zorgpensioenfondsen-kiezen-nieuwe-pensioenuitvoerder/",
-      "title": "Drie zorgpensioenfondsen kiezen nieuwe pensioenuitvoerder",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 13:03",
-      "pub_ts": 1796990580,
-      "woorden": 126,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, foutloos en journalistiek correct geschreven met een passende kop en intro. Er zijn geen correcties nodig.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T12:50:04.252533+00:00"
     }
   ]
 }
