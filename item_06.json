@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "14-12-2026 15:19",
+  "bijgewerkt_op": "14-12-2026 16:21",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 4,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/hermans-eerst-visie-op-digitale-zorg-dan-pas-andere-bekostiging/",
+      "title": "Hermans: eerst visie op digitale zorg, dan pas andere bekostiging",
+      "author": "Sytse Wilman",
+      "pub_datum": "14-12-2026 16:09",
+      "pub_ts": 1797260962,
+      "woorden": 678,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, journalistiek sterk en foutloos geschreven. Er zijn geen taalkundige, stijlkundige of inhoudelijke gebreken aangetroffen.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-14T15:21:31.034764+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/lumc-is-nu-verantwoordelijk-voor-laboratorium-alrijne/",
       "title": "LUMC is nu verantwoordelijk voor laboratorium Alrijne",
@@ -146,34 +159,20 @@
       "author": "Ministerie van VWS",
       "pub_datum": "14-12-2026 11:14",
       "pub_ts": 1797243274,
-      "woorden": 1309,
+      "woorden": 1310,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel is inhoudelijk sterk en helder geschreven, maar bevat een harde stijlfout in de interpunctie (een dubbele komma bij een opsomming) en een ernstige grammaticale/typografische fout rondom een afgebroken citaat.",
+      "samenvatting": "Het artikel is over het algemeen helder en vlot geschreven, maar bevat één storende typefout in een citaatconstructie (een punt in plaats van een komma voor het aanhalingsteken) waardoor de zin abrupt eindigt.",
       "bevindingen": [
         {
           "type": "Taal & spelling",
           "ernst": "Middel",
-          "citaat": "bijvoorbeeld hun bloeddruk, gewicht,of zuurstofsaturatie meten.",
-          "uitleg": "Er ontbreekt een spatie na de komma tussen 'gewicht' en 'of'.",
-          "suggestie": "bijvoorbeeld hun bloeddruk, gewicht of zuurstofsaturatie meten."
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Hoog",
           "citaat": "De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is. zegt Grutters.",
-          "uitleg": "De zin wordt abrupt afgesloten met een punt in plaats van een komma, gevolgd door een losstaande mededeling met een kleine letter ('zegt Grutters'). Dit is een grammaticale fout.",
-          "suggestie": "“De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is,” zegt Grutters."
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "De monitoringsverpleegkundigen krijgen veel meer context mee. ”",
-          "uitleg": "Er staat een overbodige spatie voor het sluitteken van de aanhalingstekens.",
-          "suggestie": "De monitoringsverpleegkundigen krijgen veel meer context mee.”"
+          "uitleg": "Na een direct of indirect citaat dat wordt gevolgd door de spreker hoort een komma te staan in plaats van een punt, omdat de zin doorloopt.",
+          "suggestie": "De ambitie is juist om niet opnieuw iets te ontwikkelen dat alleen binnen één organisatie bruikbaar is, zegt Grutters."
         }
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-14T10:26:33.606256+00:00"
+      "gecheckt_op": "2026-12-14T15:21:31.034764+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/vws-oudere-vrouw-moet-alerter-zijn-op-botontkalking/",
@@ -209,19 +208,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash",
       "gecheckt_op": "2026-12-12T08:23:18.067902+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/dit-is-het-meest-gewaardeerde-ziekenhuis-van-nederland/",
-      "title": "Dit is het meest gewaardeerde ziekenhuis van Nederland",
-      "author": "Wilbert Zuil",
-      "pub_datum": "11-12-2026 16:04",
-      "pub_ts": 1797001487,
-      "woorden": 138,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig correct en goed opgebouwd volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-11T15:46:07.630583+00:00"
     }
   ]
 }
