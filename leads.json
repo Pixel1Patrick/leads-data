@@ -1,32 +1,67 @@
 {
     "artikelen": [
         {
+            "title": "Huisartsen schrijven steeds vaker medicijnen voor tegen obesitas - assistentensite.nl",
+            "link": "https://assistentensite.nl/huisartsen-schrijven-steeds-vaker-medicijnen-voor-tegen-obesitas/",
+            "publishedDate": "14/12/2026 20:45",
+            "source": "assistentensite.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "LUMC neemt laboratoriumwerk Alrijne over, ruim twee jaar na grote chaos - Studio Alphen",
             "link": "https://www.studioalphen.nl/nieuws/lumc-neemt-laboratoriumwerk-alrijne-over-ruim-twee-jaar-na-grote-chaos/",
             "publishedDate": "14/12/2026 20:09",
-            "source": "nieuwsinalphen.nl, studioalphen.nl",
+            "source": "alphens.nl, nieuwsinalphen.nl, studioalphen.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Van ziekenhuischaos naar nieuwe samenwerking: LUMC neemt laboratorium Alrijne over",
                     "source": "nieuwsinalphen.nl",
                     "link": "https://www.nieuwsinalphen.nl/regio-nieuws/params/post/5364801/van-ziekenhuischaos-naar-nieuwe-samenwerking-lumc-neemt-laboratorium-alrijn",
                     "publishedDate": "14/12/2026 14:22"
+                },
+                {
+                    "title": "Bloedafname bij Alrijne Alphen is vanaf vandaag veranderd: dit moet je weten - Alphens.nl",
+                    "source": "alphens.nl",
+                    "link": "https://www.alphens.nl/nieuws/bloedafname-bij-alrijne-alphen-is-vanaf-vandaag-veranderd-dit-moet-je-weten.html",
+                    "publishedDate": "14/12/2026 14:11"
                 }
             ],
             "belangrijkheid": 0
         },
         {
+            "title": "Zorgpremie mogelijk n\u00f3g hoger door klikfraude: Nederlander dreigt de rekening te krijgen",
+            "link": "https://www.telegraaf.nl/lifestyle/tech/zorgpremie-mogelijk-nog-hoger-door-klikfraude-nederlanders-dreigen-extra-kosten-te-moeten-ophoesten/163842911.html",
+            "publishedDate": "14/12/2026 19:49",
+            "source": "telegraaf.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Bravis Ziekenhuis breidt project Samen Zorgen uit naar alle verpleegafdelingen | Health",
             "link": "https://nl.headtopics.com/news/bravis-ziekenhuis-breidt-project-samen-zorgen-uit-naar-alle-90737490",
             "publishedDate": "14/12/2026 19:40",
-            "source": "nl.headtopics.com",
+            "source": "nl.headtopics.com, omroepbrabant.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Louis (52) is bijna de hele dag bij zijn vrouw, Bravis laat bezoekuren los - Omroep Brabant",
+                    "source": "omroepbrabant.nl",
+                    "link": "https://www.omroepbrabant.nl/nieuws/6038793/louis-52-is-bijna-de-hele-dag-bij-zijn-vrouw-bravis-laat-bezoekuren-los",
+                    "publishedDate": "14/12/2026 19:10"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -47,17 +82,6 @@
             "source": "historiek.net",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Louis (52) is bijna de hele dag bij zijn vrouw, Bravis laat bezoekuren los - Omroep Brabant",
-            "link": "https://www.omroepbrabant.nl/nieuws/6038793/louis-52-is-bijna-de-hele-dag-bij-zijn-vrouw-bravis-laat-bezoekuren-los",
-            "publishedDate": "14/12/2026 19:10",
-            "source": "omroepbrabant.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -99,16 +123,22 @@
             "title": "Gemeenten worstelen met jeugdzorgkosten: 'Ik ga dwars door de muur heen om dit ... - RTV Utrecht",
             "link": "https://www.rtvutrecht.nl/nieuws/4132270/gemeenten-worstelen-met-jeugdzorgkosten-ik-ga-dwars-door-de-muur-heen-om-dit-voor-elkaar-te-krijgen",
             "publishedDate": "14/12/2026 18:14",
-            "source": "duic.nl, ggznieuws.nl, rtvutrecht.nl",
+            "source": "duic.nl, ggznieuws.nl, oogtv.nl, rtvutrecht.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
                     "source": "ggznieuws.nl",
                     "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
                     "publishedDate": "14/12/2026 17:47"
+                },
+                {
+                    "title": "Raadsfracties willen voorkomen dat ouders moeten betalen voor jeugdzorg | OOG Groningen",
+                    "source": "oogtv.nl",
+                    "link": "https://www.oogtv.nl/2026/12/raadsfracties-willen-voorkomen-dat-ouders-moeten-betalen-voor-jeugdzorg/",
+                    "publishedDate": "14/12/2026 13:48"
                 },
                 {
                     "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
@@ -179,6 +209,17 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Cloudflare en Cisco halen hun populaire DNS-resolver uit Belgi\u00eb na dwangsommen van ...",
+            "link": "https://trends.knack.be/ai-en-tech/cloudflare-en-cisco-halen-hun-populaire-dns-resolver-uit-belgie-na-dwangsommen-van-brusselse-rechtbank-wat-is-er-aan-de-hand/",
+            "publishedDate": "14/12/2026 17:40",
+            "source": "trends.knack.be",
+            "category": "Overig",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -428,6 +469,17 @@
             "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert zorgaanbieder",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Zeeland verliest vijf noteringen in de Top 2000, maar Emma Heesters maakt haar rentree",
+            "link": "https://www.bndestem.nl/terneuzen/minder-zeeuwse-hits-in-top-2000-maar-emma-heesters-staat-nu-ook-in-de-lijst~a5399865/",
+            "publishedDate": "14/12/2026 17:00",
+            "source": "bndestem.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -816,7 +868,7 @@
             "source": "aiwereld.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 2,
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -876,17 +928,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Bloedafname bij Alrijne Alphen is vanaf vandaag veranderd: dit moet je weten - Alphens.nl",
-            "link": "https://www.alphens.nl/nieuws/bloedafname-bij-alrijne-alphen-is-vanaf-vandaag-veranderd-dit-moet-je-weten.html",
-            "publishedDate": "14/12/2026 14:11",
-            "source": "alphens.nl",
-            "category": "Overig",
-            "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Meisje (14) loopt 25 keer weg in \u00e9\u00e9n jaar en belandt in handen van criminelen, jeugdzorg blundert",
             "link": "https://www.ad.nl/binnenland/meisje-14-loopt-25-keer-weg-in-een-jaar-en-belandt-in-handen-van-criminelen-jeugdzorg-blundert~a84d1ede/",
             "publishedDate": "14/12/2026 14:11",
@@ -912,17 +953,6 @@
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Stroomtekort dreigt soevereine overheidscloud in de weg te zitten - iBestuur",
-            "link": "https://ibestuur.nl/digitale-weerbaarheid/digitale-veiligheid/stroomtekort-dreigt-overheidscloud-in-de-weg-te-zitten",
-            "publishedDate": "14/12/2026 14:03",
-            "source": "ibestuur.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1007,28 +1037,6 @@
                     "publishedDate": "14/12/2026 12:17"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Dode bij brand in wooncomplex voor mensen met verstandelijke handicap in Henegouwen",
-            "link": "https://www.nieuwsblad.be/nieuws/dode-bij-brand-in-wooncomplex-voor-mensen-met-verstandelijke-handicap-in-henegouwen-onderzoek-naar-brandstichting/166114087.html",
-            "publishedDate": "14/12/2026 13:52",
-            "source": "nieuwsblad.be",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Raadsfracties willen voorkomen dat ouders moeten betalen voor jeugdzorg | OOG Groningen",
-            "link": "https://www.oogtv.nl/2026/12/raadsfracties-willen-voorkomen-dat-ouders-moeten-betalen-voor-jeugdzorg/",
-            "publishedDate": "14/12/2026 13:48",
-            "source": "oogtv.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
