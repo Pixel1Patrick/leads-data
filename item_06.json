@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "15-12-2026 11:46",
+  "bijgewerkt_op": "15-12-2026 12:17",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
-  "aantal_kleine_punten": 2,
+  "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/zorgpensioenfonds-pfzw-investeert-in-drinkwatervoorziening/",
+      "title": "Zorgpensioenfonds PFZW investeert in drinkwatervoorziening",
+      "author": "Wouter van den Elsen",
+      "pub_datum": "15-12-2026 12:09",
+      "pub_ts": 1797332964,
+      "woorden": 208,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig correct en goed opgebouwd volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-15T11:17:13.162075+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/weer-minder-financiele-ruimte-voor-digitale-vernieuwing-bij-ziekenhuizen/",
       "title": "Weer minder financiële ruimte voor digitale vernieuwing bij ziekenhuizen",
@@ -179,27 +192,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-14T21:11:17.873120+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/drie-van-de-tien-ggz-instellingen-waar-gestaakt-werd-betalen-loon-niet-door/",
-      "title": "Drie van de tien ggz-aanbieders waar is gestaakt, betalen loon niet door",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "14-12-2026 16:41",
-      "pub_ts": 1797262914,
-      "woorden": 240,
-      "oordeel": "Kleine punten",
-      "samenvatting": "Het artikel is inhoudelijk helder en taalkundig correct opgesteld. Er is echter sprake van een storende dubbeling van dezelfde zin direct na het intro.",
-      "bevindingen": [
-        {
-          "type": "Stijl",
-          "ernst": "Middel",
-          "citaat": "Dat bevestigen FBZ en FNV.",
-          "uitleg": "Deze zin staat vrijwel letterlijk ook al aan het einde van de introductie ('Dat bevestigen de vakbonden FBZ en FNV.'). Dit is een overbodige herhaling.",
-          "suggestie": "Schrap 'Dat bevestigen FBZ en FNV.' aan het einde van de eerste alinea in de broodtekst."
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash",
-      "gecheckt_op": "2026-12-14T20:55:04.441470+00:00"
     }
   ]
 }
