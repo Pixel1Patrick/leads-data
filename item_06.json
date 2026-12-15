@@ -1,9 +1,58 @@
 {
-  "bijgewerkt_op": "15-12-2026 15:42",
+  "bijgewerkt_op": "15-12-2026 15:58",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 2,
+  "aantal_actie_nodig": 3,
   "aantal_kleine_punten": 2,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/partnernieuws/kansen-voor-toegankelijke-zorg-zo-kan-een-digitale-zorgpolis-bijdragen/",
+      "title": "Kansen voor toegankelijke zorg: zo kan een digitale zorgpolis bijdragen",
+      "author": "FBTO",
+      "pub_datum": "15-12-2026 15:50",
+      "pub_ts": 1797346247,
+      "woorden": 589,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel is inhoudelijk helder, maar bevat diverse storende taalfouten en slordigheden in de zinsbouw die gecorrigeerd moeten worden.",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "soms ervan uitgegaan",
+          "uitleg": "Deze zinsconstructie is onjuist en onnodig omslachtig.",
+          "suggestie": "soms wordt ervan uitgegaan"
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "alles zelf uit moeten zoeken",
+          "uitleg": "De zinsbouw loopt hier niet lekker; het betreft een onjuiste woordvolgorde.",
+          "suggestie": "alles zelf moeten uitzoeken"
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "live chat of en soms ook nog via",
+          "uitleg": "Dubbele voegwoordfout ('of en').",
+          "suggestie": "live chat of soms ook nog via"
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Je teams zijn daar dagelijks tijd aan kwijt.",
+          "uitleg": "Stijlfout: het gebruik van 'je' is in een professionele context op Skipr minder gebruikelijk dan de zakelijke vorm.",
+          "suggestie": "Zorgteams zijn daar dagelijks tijd aan kwijt."
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "Voordat er een digitale zorgpolis was, werd er op verschillende manieren naar een lokale zorgaanbieder gezocht.",
+          "uitleg": "De vergelijking is onlogisch; de digitale polis heeft de zoekmethode niet noodzakelijkerwijs vervangen, maar veranderd.",
+          "suggestie": "Naast de traditionele manieren om naar een zorgaanbieder te zoeken, biedt een digitale zorgpolis nu een alternatief."
+        }
+      ],
+      "model": "Gemini/gemini-3.1-flash-lite",
+      "gecheckt_op": "2026-12-15T14:58:07.629863+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/nza-minder-duidelijkheid-over-vergoeding-bij-ziekenhuizen-en-wijkverpleging/",
       "title": "NZa: minder duidelijkheid over vergoeding bij ziekenhuizen en wijkverpleging",
@@ -208,19 +257,6 @@
       ],
       "model": "Gemini/gemini-3.1-flash-lite",
       "gecheckt_op": "2026-12-15T13:40:52.708279+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/partnernieuws/eerst-samen-naar-een-zes-dan-verder-voor-een-tien/",
-      "title": "‘Eerst samen naar een zes, dan verder voor een tien’",
-      "author": "Ministerie van VWS",
-      "pub_datum": "15-12-2026 09:55",
-      "pub_ts": 1797324905,
-      "woorden": 1285,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, sterk geschreven en past uitstekend binnen de redactionele stijl van Skipr. Er zijn geen taalkundige fouten of inhoudelijke inconsistenties aangetroffen.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T13:08:31.268144+00:00"
     }
   ]
 }
