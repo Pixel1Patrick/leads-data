@@ -1,8 +1,8 @@
 {
-  "bijgewerkt_op": "15-12-2026 17:03",
+  "bijgewerkt_op": "15-12-2026 17:19",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 4,
-  "aantal_kleine_punten": 0,
+  "aantal_actie_nodig": 3,
+  "aantal_kleine_punten": 1,
   "artikelen": [
     {
       "link": "https://www.skipr.nl/nieuws/medische-gegevens-van-tienduizenden-epilepsiepatienten-gestolen-bij-hack/",
@@ -136,34 +136,27 @@
       "author": "Wouter van den Elsen",
       "pub_datum": "15-12-2026 14:59",
       "pub_ts": 1797343179,
-      "woorden": 220,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat enkele taalkundige slordigheden, met name een dubbel 'verschil' in een zin en een onjuist gebruik van interpunctie (komma voor een bijzin).",
+      "woorden": 222,
+      "oordeel": "Kleine punten",
+      "samenvatting": "Het artikel is inhoudelijk helder en feitelijk consistent, maar bevat enkele interpunctiefouten en lichte stilistische verbeterpunten.",
       "bevindingen": [
         {
           "type": "Taal & spelling",
-          "ernst": "Middel",
-          "citaat": "naar 54,10 euro in 2027 verschil op maandbasis.",
-          "uitleg": "Hier staat het woord 'verschil' dubbel, wat de zin ongrammaticaal maakt.",
-          "suggestie": "naar 54,10 euro in 2027 op maandbasis."
+          "ernst": "Laag",
+          "citaat": "Het achterblijven van de ‘vergoedingsstatus’ bij algemene ziekenhuizen en wijkverpleging, blijkt uit de Informatiekaart Zorgverzekeringen 2027",
+          "uitleg": "Er staat een overbodige komma voor het werkwoord 'blijkt', die de zin onnodig onderbreekt.",
+          "suggestie": "Het achterblijven van de ‘vergoedingsstatus’ bij algemene ziekenhuizen en wijkverpleging blijkt uit de Informatiekaart Zorgverzekeringen 2027"
         },
         {
-          "type": "Taal & spelling",
+          "type": "Stijl",
           "ernst": "Laag",
-          "citaat": "bijna 15 euro per maand in 2027, deze stijging is in lijn met",
-          "uitleg": "Er staat hier een komma waar een punt of puntkomma moet staan, omdat de zinnen anders aan elkaar worden geplakt (comma splice).",
-          "suggestie": "bijna 15 euro per maand in 2027. Deze stijging is in lijn met"
-        },
-        {
-          "type": "Stijl & leesbaarheid",
-          "ernst": "Laag",
-          "citaat": "van 42,10 euro in 2026 naar 54,10 euro in 2027 verschil op maandbasis.",
-          "uitleg": "De zinsopbouw is hier wat stroef door de herhaling van 'verschil'.",
-          "suggestie": "Het verschil tussen de goedkoopste en duurste basisverzekering is in 2027 toegenomen van 42,10 euro in 2026 naar 54,10 euro in 2027."
+          "citaat": "De belangrijkste conclusies uit de Informatiekaart voor 2027 zijn dat de zorgpremie gemiddeld met bijna 15 euro per maand in 2027 stijgt",
+          "uitleg": "De zinsbouw is wat rommelig door de dubbele vermelding van '2027'.",
+          "suggestie": "De belangrijkste conclusies uit de Informatiekaart voor 2027 zijn dat de zorgpremie dit jaar gemiddeld met bijna 15 euro per maand stijgt"
         }
       ],
       "model": "Gemini/gemini-3.1-flash-lite",
-      "gecheckt_op": "2026-12-15T14:11:33.811121+00:00"
+      "gecheckt_op": "2026-12-15T16:18:56.914891+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/igj-gaat-selectiever-meldingen-onderzoeken/",
