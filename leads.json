@@ -59,8 +59,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "15/12/2026 10:41"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -89,17 +96,6 @@
             "title": "Samenwerken met informele zorg",
             "link": "https://open.overheid.nl/details/373f0e12-b706-4ebd-ab0c-73108e006b0c",
             "publishedDate": "15/12/2026 10:49",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "15/12/2026 10:41",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
@@ -161,26 +157,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over aanbieding PGT jaarverslag 2025",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/be25e7f6-90a0-4307-9bd1-7683c97118ce",
                     "publishedDate": "15/12/2026 10:16"
+                },
+                {
+                    "title": "30 jaar PGT in Nederland",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/969e3636-acd5-4bb3-9c9e-ade894260ec6",
+                    "publishedDate": "15/12/2026 10:16"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "30 jaar PGT in Nederland",
-            "link": "https://open.overheid.nl/details/969e3636-acd5-4bb3-9c9e-ade894260ec6",
-            "publishedDate": "15/12/2026 10:16",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -293,6 +284,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Duurzaam eten kan goed zijn voor hart en bloedvaten",
+            "link": "https://www.duurzaam-ondernemen.nl/duurzaam-eten-kan-goed-zijn-voor-hart-en-bloedvaten/",
+            "publishedDate": "15/12/2026 09:15",
+            "source": "duurzaam-ondernemen.nl, umcutrecht.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Duurzaam eten kan goed zijn voor hart en bloedvaten - UMC Utrecht",
+                    "source": "umcutrecht.nl",
+                    "link": "https://www.umcutrecht.nl/nieuws/duurzaam-eten-kan-goed-zijn-voor-hart-en-bloedvaten",
+                    "publishedDate": "14/12/2026 15:56"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[Beslisnota] Beslisnota bij Kamervragen over een tekort aan spoedplekken GGZ door uitgeprocedeerde asielzoekers",
             "link": "https://open.overheid.nl/details/54a63475-41c0-4d01-acb5-23f55610d70e",
             "publishedDate": "15/12/2026 08:54",
@@ -343,16 +352,22 @@
             "title": "Ggz-praktijk Maarsingh &amp; van Steijn vraagt faillissement aan - Faillissementsdossier",
             "link": "https://www.faillissementsdossier.nl/nieuws/35434/ggz-praktijk-maarsingh-van-steijn-vraagt-faillissement-aan",
             "publishedDate": "15/12/2026 08:27",
-            "source": "faillissementsdossier.nl, lc.nl",
+            "source": "faillissementsdossier.nl, lc.nl, nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Verzekeraar blijft weigeren: faillissement van ggz-praktijk Maarsingh en Van Steijn onvermijdelijk",
                     "source": "lc.nl",
                     "link": "https://www.lc.nl/economie/verzekeraar-blijft-weigeren-faillissement-van-ggz-praktijk-maarsingh-en-van-steijn-onvermijdelijk/166126676.html",
                     "publishedDate": "14/12/2026 17:39"
+                },
+                {
+                    "title": "Leeuwarder psychologenpraktijk vraagt faillissement aan na conflict met zorgverzekeraar",
+                    "source": "nl.headtopics.com",
+                    "link": "https://nl.headtopics.com/news/leeuwarder-psychologenpraktijk-vraagt-faillissement-aan-na-90731689",
+                    "publishedDate": "14/12/2026 15:43"
                 }
             ],
             "belangrijkheid": 1
@@ -569,6 +584,17 @@
             "source": "plusonline.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
+            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
+            "publishedDate": "15/12/2026 06:00",
+            "source": "rijksoverheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1197,8 +1223,14 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
+                {
+                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+                    "publishedDate": "14/12/2026 17:33"
+                },
                 {
                     "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
                     "source": "open.overheid.nl",
@@ -1239,17 +1271,6 @@
         {
             "title": "RIVM Pilot Implementatie Informatiestandaarden Onderzoek en resultaten",
             "link": "https://open.overheid.nl/details/0445bb5c-193b-4802-9a78-acc60eda42f1",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -1478,17 +1499,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Duurzaam eten kan goed zijn voor hart en bloedvaten - UMC Utrecht",
-            "link": "https://www.umcutrecht.nl/nieuws/duurzaam-eten-kan-goed-zijn-voor-hart-en-bloedvaten",
-            "publishedDate": "14/12/2026 15:56",
-            "source": "umcutrecht.nl",
-            "category": "Zorgaanbieders",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "AstraZeneca aast op miljardenovername in snelgroeiende obesitasmarkt - Newsbit",
             "link": "https://newsbit.nl/astrazeneca-aast-op-miljardenovername-in-lucratieve-obesitasmarkt/",
             "publishedDate": "14/12/2026 15:56",
@@ -1528,17 +1538,6 @@
             "source": "ggdhvb.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Leeuwarder psychologenpraktijk vraagt faillissement aan na conflict met zorgverzekeraar",
-            "link": "https://nl.headtopics.com/news/leeuwarder-psychologenpraktijk-vraagt-faillissement-aan-na-90731689",
-            "publishedDate": "14/12/2026 15:43",
-            "source": "nl.headtopics.com",
-            "category": "Overig",
-            "feed_label": "Alert zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
