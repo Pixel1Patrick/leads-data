@@ -48,42 +48,11 @@
             "title": "Jeugdhulp in Drimmelen krijgt vanaf januari \u00e9\u00e9n vast aanspreekpunt - Omroep Brabant",
             "link": "https://www.omroepbrabant.nl/nieuws/6039052/jeugdhulp-in-drimmelen-krijgt-vanaf-januari-een-vast-aanspreekpunt",
             "publishedDate": "15/12/2026 18:41",
-            "source": "ad.nl, bndestem.nl, drimble.nl, omroepbrabant.nl, oosterhout.nl",
+            "source": "omroepbrabant.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 6,
-            "extra_bronnen": [
-                {
-                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Regio | BN DeStem.nl",
-                    "source": "bndestem.nl",
-                    "link": "https://www.bndestem.nl/oosterhout/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs~aede0011/",
-                    "publishedDate": "15/12/2026 16:59"
-                },
-                {
-                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915654/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
-                    "publishedDate": "15/12/2026 14:08"
-                },
-                {
-                    "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
-                    "publishedDate": "15/12/2026 15:28"
-                },
-                {
-                    "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915473/jeugdhulp-bij-wijs-oosterhout.html",
-                    "publishedDate": "15/12/2026 13:44"
-                },
-                {
-                    "title": "Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout",
-                    "source": "oosterhout.nl",
-                    "link": "https://www.oosterhout.nl/nieuws/nieuwsberichten/nieuwsbericht/vanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout",
-                    "publishedDate": "15/12/2026 11:53"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -112,11 +81,18 @@
             "title": "Hartfalen voorspellen tijdens de zwangerschap - UMC Utrecht",
             "link": "https://www.umcutrecht.nl/nieuws/hartfalen-voorspellen-tijdens-de-zwangerschap",
             "publishedDate": "15/12/2026 18:07",
-            "source": "umcutrecht.nl",
+            "source": "duic.nl, umcutrecht.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Onderzoek UMC Utrecht: 'duurzaam eten' verkleint risico op hart- en vaatziekten - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/nieuws/wetenschap/61787/onderzoek-umc-utrecht-duurzaam-eten-verkleint-risico-op-hart-en-vaatziekten",
+                    "publishedDate": "15/12/2026 13:49"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -292,6 +268,36 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Regio | BN DeStem.nl",
+            "link": "https://www.bndestem.nl/oosterhout/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs~aede0011/",
+            "publishedDate": "15/12/2026 16:59",
+            "source": "bndestem.nl, drimble.nl, oosterhout.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915654/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
+                    "publishedDate": "15/12/2026 14:08"
+                },
+                {
+                    "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915473/jeugdhulp-bij-wijs-oosterhout.html",
+                    "publishedDate": "15/12/2026 13:44"
+                },
+                {
+                    "title": "Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout",
+                    "source": "oosterhout.nl",
+                    "link": "https://www.oosterhout.nl/nieuws/nieuwsberichten/nieuwsbericht/vanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout",
+                    "publishedDate": "15/12/2026 11:53"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "'Niemand mocht onze verzorgingshuizen meer in en uit. Er waren bewoners die opnieuw ...",
             "link": "https://www.noordhollandsdagblad.nl/regio/noordkop/noordkop-schagen/niemand-mocht-onze-verzorgingshuizen-meer-in-en-uit.-er-waren-bewoners-die-opnieuw-het-gevoel-van-oorlog-ervaarden.-caroline-beentjes-blikt-terug-op-tien-jaar-bij-zorgorganisatie-samen/165484195.html",
             "publishedDate": "15/12/2026 16:58",
@@ -433,32 +439,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief over Hospices 2031",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a6e8ba09-6363-407e-a4bb-5c573af3c491",
-                    "publishedDate": "15/12/2026 12:18"
-                },
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Hospices 2031",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a14f561c-a1aa-4d0b-888b-5e81969b1d0b",
-                    "publishedDate": "15/12/2026 12:18"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "WIJS!Breda biedt vanaf januari hulp aan gezinnen in heel Breda - Omroep Brabant",
             "link": "https://www.omroepbrabant.nl/nieuws/6039016/wijsbreda-biedt-vanaf-januari-hulp-aan-gezinnen-in-heel-breda",
             "publishedDate": "15/12/2026 16:20",
-            "source": "omroepbrabant.nl",
+            "source": "breda.nl, omroepbrabant.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
+                    "source": "breda.nl",
+                    "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
+                    "publishedDate": "15/12/2026 13:28"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -542,30 +542,11 @@
             "title": "Steeds minder jongeren gebruiken condoom; ministerie start campagne 'Condoom Gewoon'",
             "link": "https://www.nationalezorggids.nl/ziekenhuizen/steeds-minder-jongeren-gebruiken-condoom-ministerie-start-campagne-condoom-gewoon/",
             "publishedDate": "15/12/2026 15:59",
-            "source": "nationalezorggids.nl, open.overheid.nl, parool.nl, rijksoverheid.nl",
+            "source": "nationalezorggids.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Opinie: 'Als we willen dat jongeren vaker condooms gebruiken, moeten we ze niet leren dat ...",
-                    "source": "parool.nl",
-                    "link": "https://www.parool.nl/columns-opinie/opinie-als-we-willen-dat-jongeren-vaker-condooms-gebruiken-moeten-we-ze-niet-leren-dat-seks-gevaarlijk-is~b471db38/",
-                    "publishedDate": "15/12/2026 12:06"
-                },
-                {
-                    "title": "Condoomgebruik onder jongeren ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
-                    "publishedDate": "15/12/2026 10:28"
-                },
-                {
-                    "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
-                    "publishedDate": "15/12/2026 06:00"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -693,6 +674,17 @@
             "category": "Overig",
             "feed_label": "Alert medicijnen",
             "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
+            "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
+            "publishedDate": "15/12/2026 15:28",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -944,28 +936,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Onderzoek UMC Utrecht: 'duurzaam eten' verkleint risico op hart- en vaatziekten - DUIC",
-            "link": "https://www.duic.nl/nieuws/wetenschap/61787/onderzoek-umc-utrecht-duurzaam-eten-verkleint-risico-op-hart-en-vaatziekten",
-            "publishedDate": "15/12/2026 13:49",
-            "source": "duic.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
-            "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
-            "publishedDate": "15/12/2026 13:28",
-            "source": "breda.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Veegbrief 2026",
             "link": "https://open.overheid.nl/details/0c6fbc9a-025e-4b3f-91b5-7ff738023440",
             "publishedDate": "15/12/2026 13:24",
@@ -1195,6 +1165,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Kamerbrief over Hospices 2031",
+            "link": "https://open.overheid.nl/details/a6e8ba09-6363-407e-a4bb-5c573af3c491",
+            "publishedDate": "15/12/2026 12:18",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over Hospices 2031",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a14f561c-a1aa-4d0b-888b-5e81969b1d0b",
+                    "publishedDate": "15/12/2026 12:18"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Technische bijlage bij eindrapport kaderwetevaluatie Zorginstituut Nederland 2020-2025",
             "link": "https://open.overheid.nl/details/fd5b679e-4915-429c-a572-1668d07494dd",
             "publishedDate": "15/12/2026 12:15",
@@ -1212,21 +1200,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/200fc5e3-b254-4e6b-8ec4-340a3c9cf237",
                     "publishedDate": "15/12/2026 12:15"
-                },
-                {
-                    "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
-                    "publishedDate": "15/12/2026 12:15"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+            "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
+            "publishedDate": "15/12/2026 12:15",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1248,6 +1241,17 @@
             "category": "Overig",
             "feed_label": "Alert huisarts",
             "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Opinie: 'Als we willen dat jongeren vaker condooms gebruiken, moeten we ze niet leren dat ...",
+            "link": "https://www.parool.nl/columns-opinie/opinie-als-we-willen-dat-jongeren-vaker-condooms-gebruiken-moeten-we-ze-niet-leren-dat-seks-gevaarlijk-is~b471db38/",
+            "publishedDate": "15/12/2026 12:06",
+            "source": "parool.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1355,20 +1359,26 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief reactie op advies over niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "15/12/2026 10:58"
-                },
-                {
-                    "title": "Niet-geanonimiseerd contact na stamceldonatie",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
-                    "publishedDate": "15/12/2026 10:58"
-                },
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Niet-geanonimiseerd contact na stamceldonatie",
+            "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
+            "publishedDate": "15/12/2026 10:58",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
                 {
                     "title": "Niet-geanonimiseerd contact na stamceldonatie - Samenvatting",
                     "source": "open.overheid.nl",
@@ -1440,6 +1450,17 @@
             "source": "upday.com",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Condoomgebruik onder jongeren ",
+            "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
+            "publishedDate": "15/12/2026 10:28",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1859,6 +1880,17 @@
             "source": "plusonline.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
+            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
+            "publishedDate": "15/12/2026 06:00",
+            "source": "rijksoverheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Nieuws",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
