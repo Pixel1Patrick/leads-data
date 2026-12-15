@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "15-12-2026 13:36",
+  "bijgewerkt_op": "15-12-2026 14:09",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 1,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/igj-gaat-selectiever-meldingen-onderzoeken/",
+      "title": "IGJ gaat selectiever meldingen onderzoeken",
+      "author": "Wouter van den Elsen",
+      "pub_datum": "15-12-2026 14:04",
+      "pub_ts": 1797339860,
+      "woorden": 329,
+      "oordeel": "Goed",
+      "samenvatting": "Dit Skipr-artikel is helder, feitelijk consistent en taalkundig sterk geschreven met een passende kop en intro.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-15T13:08:31.268144+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/ook-menzis-meldt-eindelijk-contract-over-2026-met-bernhoven/",
       "title": "Ook Menzis meldt eindelijk contract over 2026 met Bernhoven",
@@ -162,10 +175,10 @@
       "pub_ts": 1797324905,
       "woorden": 1285,
       "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder geschreven, grammaticaal correct en redactioneel uitstekend verzorgd. Er zijn geen taalfouten, inhoudelijke onjuistheden of storende stijlproblemen gevonden.",
+      "samenvatting": "Het artikel is helder, sterk geschreven en past uitstekend binnen de redactionele stijl van Skipr. Er zijn geen taalkundige fouten of inhoudelijke inconsistenties aangetroffen.",
       "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash",
-      "gecheckt_op": "2026-12-15T09:28:14.756678+00:00"
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-15T13:08:31.268144+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/psychologenpraktijk-maarsingh-van-steijn-in-leeuwarden-failliet/",
@@ -176,19 +189,6 @@
       "woorden": 245,
       "oordeel": "Goed",
       "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig sterk geschreven in de juiste journalistieke stijl voor Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T12:36:00.718872+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/nieuwe-nza-beleidsregel-voor-ai-en-medische-technologie/",
-      "title": "Nieuwe NZa-beleidsregel voor AI en medische technologie",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "15-12-2026 08:27",
-      "pub_ts": 1797319667,
-      "woorden": 218,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk correct en taalkundig foutloos geschreven. Er zijn geen redactionele ingrepen of correcties nodig.",
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-15T12:36:00.718872+00:00"
