@@ -1,7 +1,7 @@
 {
-  "bijgewerkt_op": "15-12-2026 15:27",
+  "bijgewerkt_op": "15-12-2026 15:42",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 3,
+  "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 2,
   "artikelen": [
     {
@@ -108,16 +108,16 @@
     },
     {
       "link": "https://www.skipr.nl/nieuws/rivm-veel-onduidelijk-over-impact-pfas-verbod-op-medische-producten/",
-      "title": "RIVM: veel onduidelijk over impact PFAS-verbod op medische producten",
+      "title": "RIVM: veel onduidelijk over impact pfas-verbod op medische producten",
       "author": "Wouter van den Elsen",
       "pub_datum": "15-12-2026 11:08",
       "pub_ts": 1797329287,
-      "woorden": 329,
+      "woorden": 331,
       "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk en taalkundig sterk geschreven volgens de journalistieke standaarden van Skipr.",
+      "samenvatting": "Het artikel is helder, taalkundig sterk en goed opgebouwd volgens de Skipr-journalistieke standaarden. Er zijn geen harde fouten of storende stijlfouten aangetroffen.",
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T10:15:47.681904+00:00"
+      "gecheckt_op": "2026-12-15T14:42:08.153983+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/meer-leegstand-in-de-gesloten-jeugdhulp/",
@@ -125,27 +125,12 @@
       "author": "Wouter van den Elsen",
       "pub_datum": "15-12-2026 10:52",
       "pub_ts": 1797328354,
-      "woorden": 163,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een dt-fout in de introductie en een ontbrekende spatie achter een haakje.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Hoog",
-          "citaat": "Dat blijk uit de nieuwste Monitor",
-          "uitleg": "Het werkwoord 'blijken' mist een 't' in de derde persoon enkelvoud verleden tijd of tegenwoordige tijd (hier is het tegenwoordige tijd: blijkt).",
-          "suggestie": "Dat blijkt uit de nieuwste Monitor"
-        },
-        {
-          "type": "Taal & spelling",
-          "ernst": "Laag",
-          "citaat": "Nederlandse Zorgautoriteit(NZa)",
-          "uitleg": "Er ontbreekt een spatie na het sluiten van het woord voor het haakje.",
-          "suggestie": "Nederlandse Zorgautoriteit (NZa)"
-        }
-      ],
+      "woorden": 167,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig correct en feitelijk consistent geschreven vanuit een professionele redactiestijl die past bij Skipr. Er zijn geen fouten of verbeterpunten aangetroffen.",
+      "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T14:26:50.940294+00:00"
+      "gecheckt_op": "2026-12-15T14:42:08.153983+00:00"
     },
     {
       "link": "https://www.skipr.nl/nieuws/informatie-medicijnstudies-steeds-vaker-zwartgelakt-door-farmaceuten/",
