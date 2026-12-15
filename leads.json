@@ -1,6 +1,64 @@
 {
     "artikelen": [
         {
+            "title": "[Beslisnota] Beslisnota bij Kamervragen over een tekort aan spoedplekken GGZ door uitgeprocedeerde asielzoekers",
+            "link": "https://open.overheid.nl/details/54a63475-41c0-4d01-acb5-23f55610d70e",
+            "publishedDate": "15/12/2026 08:54",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "[Kamer-antwoorden] Antwoorden op Kamervragen over een tekort aan spoedplekken GGZ door uitgeprocedeerde asielzoekers",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/95eb2e14-e805-4eb3-b087-578fabeee2ee",
+                    "publishedDate": "15/12/2026 08:54"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "'Consument verdient duidelijkheid over zorgcontracten' - ANP Persportaal",
+            "link": "https://persportaal.anp.nl/artikel/d5865a99-d363-496e-aaa6-3e2cd2071ee6/consument-verdient-duidelijkheid-over-zorgcontracten",
+            "publishedDate": "15/12/2026 08:29",
+            "source": "persportaal.anp.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Ggz-praktijk Maarsingh &amp; van Steijn vraagt faillissement aan - Faillissementsdossier",
+            "link": "https://www.faillissementsdossier.nl/nieuws/35434/ggz-praktijk-maarsingh-van-steijn-vraagt-faillissement-aan",
+            "publishedDate": "15/12/2026 08:27",
+            "source": "faillissementsdossier.nl, lc.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Verzekeraar blijft weigeren: faillissement van ggz-praktijk Maarsingh en Van Steijn onvermijdelijk",
+                    "source": "lc.nl",
+                    "link": "https://www.lc.nl/economie/verzekeraar-blijft-weigeren-faillissement-van-ggz-praktijk-maarsingh-en-van-steijn-onvermijdelijk/166126676.html",
+                    "publishedDate": "14/12/2026 17:39"
+                }
+            ],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Goede zorg begint dichtbij: waarom persoonlijke aandacht het verschil maakt",
+            "link": "https://www.nieuwsbladschaapskooi.nl/nieuws/zakelijk-nieuws-lokaal/382031/goede-zorg-begint-dichtbij-waarom-persoonlijke-aandacht-het-verschil-maakt-qvd75a",
+            "publishedDate": "15/12/2026 08:05",
+            "source": "nieuwsbladschaapskooi.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Bij dakloze zorg\u00admijders gaat het vaak om vertrouwen winnen",
             "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/bij-dakloze-zorgmijders-gaat-het-vaak-om-vertrouwen-winnen",
             "publishedDate": "15/12/2026 08:00",
@@ -444,11 +502,18 @@
             "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk: Plaatselijk Belang dringt aan ...",
             "link": "https://www.grootheerenveen.nl/nieuws/algemeen/150867/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk-plaatselijk-belang-dringt-aan-op-handhaving",
             "publishedDate": "14/12/2026 22:43",
-            "source": "grootheerenveen.nl",
+            "source": "grootheerenveen.nl, rbnieuws.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk - RBNieuws.nl",
+                    "source": "rbnieuws.nl",
+                    "link": "https://rbnieuws.nl/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk/",
+                    "publishedDate": "14/12/2026 21:51"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -492,17 +557,6 @@
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
             "duplicate_count": 2,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk - RBNieuws.nl",
-            "link": "https://rbnieuws.nl/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk/",
-            "publishedDate": "14/12/2026 21:51",
-            "source": "rbnieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -781,22 +835,18 @@
             "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
             "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
             "publishedDate": "14/12/2026 17:47",
-            "source": "ggznieuws.nl",
+            "source": "duic.nl, ggznieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "Verzekeraar blijft weigeren: faillissement van ggz-praktijk Maarsingh en Van Steijn onvermijdelijk",
-            "link": "https://www.lc.nl/economie/verzekeraar-blijft-weigeren-faillissement-van-ggz-praktijk-maarsingh-en-van-steijn-onvermijdelijk/166126676.html",
-            "publishedDate": "14/12/2026 17:39",
-            "source": "lc.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
+                    "publishedDate": "14/12/2026 09:55"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -1639,32 +1689,25 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
-            "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
-            "publishedDate": "14/12/2026 09:55",
-            "source": "duic.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Samenvatting CAO VVT 2026 - 2028 met salaristabel - salaris-informatie.nl",
             "link": "https://www.salaris-informatie.nl/verpleeg-en-verzorgingshuizen-en-thuiszorg-vvt/samenvatting-cao-verpleeg-verzorgingshuizen-thuiszorg-en-jeugdgezondheidszorg-vvt-2026-2028",
             "publishedDate": "14/12/2026 09:36",
             "source": "salaris-informatie.nl",
             "category": "Overig",
             "feed_label": "Alert Vvt",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "CAO-tekst en samenvatting CAO VVT 2026 - 2028 - salaris-informatie.nl",
-                    "source": "salaris-informatie.nl",
-                    "link": "https://www.salaris-informatie.nl/vvt-verpleeg-verzorgingshuizen-en-thuiszorg/cao-tekst-en-samenvatting-cao-vvt-2026-2028-beschikbaar",
-                    "publishedDate": "14/12/2026 09:33"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "CAO-tekst en samenvatting CAO VVT 2026 - 2028 - salaris-informatie.nl",
+            "link": "https://www.salaris-informatie.nl/vvt-verpleeg-verzorgingshuizen-en-thuiszorg/cao-tekst-en-samenvatting-cao-vvt-2026-2028-beschikbaar",
+            "publishedDate": "14/12/2026 09:33",
+            "source": "salaris-informatie.nl",
+            "category": "Overig",
+            "feed_label": "Alert Vvt",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -3552,17 +3595,6 @@
             "title": "[WOO] Uitstelbrief antwoorden op Kamervragen over problemen bij diagnostische laboratoria",
             "link": "https://open.overheid.nl/details/2be1420a-cb6a-412a-844e-991125e53923",
             "publishedDate": "01/12/2026 17:31",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[WOO] Uitstelbrief antwoorden Kamervragen over bericht \u2018Van winstdeal naar strop: het laboratoriumdrama van Gelre ziekenhuizen\u2019",
-            "link": "https://open.overheid.nl/details/71623609-591b-4ac2-a3d4-180daffafbc2",
-            "publishedDate": "01/12/2026 17:24",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
