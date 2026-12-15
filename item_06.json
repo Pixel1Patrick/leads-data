@@ -1,5 +1,5 @@
 {
-  "bijgewerkt_op": "15-12-2026 17:19",
+  "bijgewerkt_op": "15-12-2026 17:35",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 3,
   "aantal_kleine_punten": 1,
@@ -52,34 +52,48 @@
       "author": "Wouter van den Elsen",
       "pub_datum": "15-12-2026 16:06",
       "pub_ts": 1797347165,
-      "woorden": 157,
+      "woorden": 193,
       "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat enkele spelfouten (zoals 'licocaïne') en juridische onnauwkeurigheden rondom de wetgeving en terminologie die gecorrigeerd moeten worden.",
+      "samenvatting": "Het artikel bevat taalfouten, inconsequente schrijfwijzen en een storende herhaling in de inleiding.",
       "bevindingen": [
         {
           "type": "Taal & spelling",
           "ernst": "Hoog",
-          "citaat": "Naast verboden reclame maken voor licocaïne",
-          "uitleg": "Het woord 'lidocaïne' is hier verkeerd gespeld als 'licocaïne'.",
-          "suggestie": "Naast verboden reclame maken voor lidocaïne"
+          "citaat": "geneesmiddelenwet",
+          "uitleg": "Wetten worden met hoofdletters geschreven.",
+          "suggestie": "Geneesmiddelenwet"
         },
         {
           "type": "Taal & spelling",
           "ernst": "Middel",
-          "citaat": "geneesmiddelenwet",
-          "uitleg": "De Geneesmiddelenwet is een wet in de vorm van een eigen titel en wordt met een hoofdletter geschreven.",
-          "suggestie": "Geneesmiddelenwet"
+          "citaat": "email",
+          "uitleg": "In correct Nederlands schrijven we e-mail (met koppelteken).",
+          "suggestie": "e-mail"
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "lidocaïne spuiten",
+          "uitleg": "Samenstellingen schrijven we in het Nederlands aan elkaar.",
+          "suggestie": "lidocaïnespuiten"
         },
         {
           "type": "Stijl",
           "ernst": "Middel",
-          "citaat": "kan het nominale boetebedrag worden verhoogd met factor 3.",
-          "uitleg": "De formulering 'met factor 3' is wat krom en ambtelijk, 'met een factor 3' of 'verdrievoudigd' leest beter.",
-          "suggestie": "kan het nominale boetebedrag worden verhoogd met een factor 3."
+          "citaat": "Op een website van Excellent Care Clinics, in een persbericht en in een email is aan alle patiënten die op de wachtlijst stonden voor lidocaïne spuiten, publieksreclame gemaakt voor het geneesmiddel lidocaïne.",
+          "uitleg": "Deze zin staat identiek in de intro én als eerste zin van de hoofdtekst. Dat is dubbelop en onnodig.",
+          "suggestie": "Verwijder de eerste zin uit de broodtekst."
+        },
+        {
+          "type": "Inhoud",
+          "ernst": "Laag",
+          "citaat": "factor 3",
+          "uitleg": "Stijlfout; beter is om dit uit te schrijven of de termen consistent te houden.",
+          "suggestie": "een factor drie"
         }
       ],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T15:15:09.243722+00:00"
+      "model": "Gemini/gemini-3.1-flash-lite",
+      "gecheckt_op": "2026-12-15T16:35:23.248455+00:00"
     },
     {
       "link": "https://www.skipr.nl/partnernieuws/kansen-voor-toegankelijke-zorg-zo-kan-een-digitale-zorgpolis-bijdragen/",
