@@ -4,34 +4,16 @@
             "title": "[Beslisnota] Beslisnota bij Kamerbrief met kabinetsreactie over kinderbrillen",
             "link": "https://open.overheid.nl/details/ed9652ce-4885-42fd-bfc4-baa50f0ae9e8",
             "publishedDate": "15/12/2026 14:19",
-            "source": "open.overheid.nl, parool.nl, rijksoverheid.nl",
+            "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
+            "duplicate_count": 2,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief met kabinetsreactie over kinderbrillen",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/92fdf36a-b879-46ad-a351-2940a17e4e3e",
                     "publishedDate": "15/12/2026 14:19"
-                },
-                {
-                    "title": "Opinie: 'Als we willen dat jongeren vaker condooms gebruiken, moeten we ze niet leren dat ...",
-                    "source": "parool.nl",
-                    "link": "https://www.parool.nl/columns-opinie/opinie-als-we-willen-dat-jongeren-vaker-condooms-gebruiken-moeten-we-ze-niet-leren-dat-seks-gevaarlijk-is~b471db38/",
-                    "publishedDate": "15/12/2026 12:06"
-                },
-                {
-                    "title": "Condoomgebruik onder jongeren ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
-                    "publishedDate": "15/12/2026 10:28"
-                },
-                {
-                    "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
-                    "source": "rijksoverheid.nl",
-                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
-                    "publishedDate": "15/12/2026 06:00"
                 }
             ],
             "belangrijkheid": 0
@@ -75,11 +57,18 @@
             "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
             "link": "https://drimble.nl/regio/noord-brabant/breda/108915473/jeugdhulp-bij-wijs-oosterhout.html",
             "publishedDate": "15/12/2026 13:44",
-            "source": "drimble.nl",
+            "source": "breda.nl, drimble.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
+                    "source": "breda.nl",
+                    "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
+                    "publishedDate": "15/12/2026 13:28"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -89,17 +78,6 @@
             "source": "antoniusziekenhuis.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
-            "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
-            "publishedDate": "15/12/2026 13:28",
-            "source": "breda.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -148,12 +126,19 @@
             "title": "Onderzoek naar functioneren jeugdhulp in Scherpenzeel - Scherpenzeelse Krant",
             "link": "https://www.scherpenzeelsekrant.nl/lokaal/maatschappelijk/1336280/onderzoek-naar-functioneren-jeugdhulp-in-scherpenzeel",
             "publishedDate": "15/12/2026 13:16",
-            "source": "scherpenzeelsekrant.nl",
+            "source": "hetkontakt.nl, scherpenzeelsekrant.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Jeugdhulp vanaf 2027 dichter bij huis: 'Niet meer van het kastje naar de muur' - Het Kontakt",
+                    "source": "hetkontakt.nl",
+                    "link": "https://www.hetkontakt.nl/altena/nieuws/489281/jeugdhulp-vanaf-2027-dichter-bij-huis-niet-meer-van-het-kastje-naar-de-muur",
+                    "publishedDate": "15/12/2026 12:27"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Huisartsen die de verloskunde nog beoefenen, zijn zeldzaam geworden",
@@ -162,8 +147,15 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Wie wordt de laatste der Mohikanen onder de verloskundig actieve huisartsen?",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden",
+                    "publishedDate": "15/12/2026 12:19"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -252,17 +244,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Jeugdhulp vanaf 2027 dichter bij huis: 'Niet meer van het kastje naar de muur' - Het Kontakt",
-            "link": "https://www.hetkontakt.nl/altena/nieuws/489281/jeugdhulp-vanaf-2027-dichter-bij-huis-niet-meer-van-het-kastje-naar-de-muur",
-            "publishedDate": "15/12/2026 12:27",
-            "source": "hetkontakt.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "CD&amp;V dringt bij Gennez aan op publicatie huisartsenbevraging - Knack",
             "link": "https://www.knack.be/nieuws/belgie/cdv-dringt-bij-gennez-aan-op-publicatie-huisartsenbevraging/",
             "publishedDate": "15/12/2026 12:23",
@@ -311,17 +292,6 @@
             "source": "geertruidenberg.nieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Wie wordt de laatste der Mohikanen onder de verloskundig actieve huisartsen?",
-            "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden",
-            "publishedDate": "15/12/2026 12:19",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -414,6 +384,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Opinie: 'Als we willen dat jongeren vaker condooms gebruiken, moeten we ze niet leren dat ...",
+            "link": "https://www.parool.nl/columns-opinie/opinie-als-we-willen-dat-jongeren-vaker-condooms-gebruiken-moeten-we-ze-niet-leren-dat-seks-gevaarlijk-is~b471db38/",
+            "publishedDate": "15/12/2026 12:06",
+            "source": "parool.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Meerjarenbeleidsplan IGJ 2027-2030 & jaarplan 2027",
             "link": "https://open.overheid.nl/details/91793506-ff4e-4032-86d9-08396066873f",
             "publishedDate": "15/12/2026 12:05",
@@ -441,11 +422,18 @@
             "title": "Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout",
             "link": "https://www.oosterhout.nl/nieuws/nieuwsberichten/nieuwsbericht/vanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout",
             "publishedDate": "15/12/2026 11:53",
-            "source": "oosterhout.nl",
+            "source": "digitaalburg.com, oosterhout.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders voor jeugdhulp terecht bij WIJS! Altena",
+                    "source": "digitaalburg.com",
+                    "link": "https://www.digitaalburg.com/rn02/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-voor-jeugdhulp-terecht-bij-wijs-altena/",
+                    "publishedDate": "15/12/2026 11:33"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -477,17 +465,6 @@
             "source": "nieuws.umcg.nl",
             "category": "Zorgaanbieders",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders voor jeugdhulp terecht bij WIJS! Altena",
-            "link": "https://www.digitaalburg.com/rn02/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-voor-jeugdhulp-terecht-bij-wijs-altena/",
-            "publishedDate": "15/12/2026 11:33",
-            "source": "digitaalburg.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -550,26 +527,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief reactie op advies over niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "15/12/2026 10:58"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Niet-geanonimiseerd contact na stamceldonatie",
-            "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
-            "publishedDate": "15/12/2026 10:58",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Niet-geanonimiseerd contact na stamceldonatie",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
+                    "publishedDate": "15/12/2026 10:58"
+                },
                 {
                     "title": "Niet-geanonimiseerd contact na stamceldonatie - Samenvatting",
                     "source": "open.overheid.nl",
@@ -597,8 +568,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "15/12/2026 10:41"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -635,14 +613,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "15/12/2026 10:41",
-            "source": "open.overheid.nl",
+            "title": "Condoomgebruik onder jongeren ",
+            "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
+            "publishedDate": "15/12/2026 10:28",
+            "source": "open.overheid.nl, rijksoverheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
+                    "source": "rijksoverheid.nl",
+                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
+                    "publishedDate": "15/12/2026 06:00"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -871,11 +856,18 @@
             "title": "Dinsdag in 'Durf te Vragen': zeven moedige jongeren getuigen over jeugdhulp - TVvisie",
             "link": "https://tvvisie.be/nieuws/belgie/dinsdag-in-durf-te-vragen-zeven-moedige-jongeren-getuigen-over-jeugdhulp_143965/",
             "publishedDate": "15/12/2026 08:44",
-            "source": "tvvisie.be",
+            "source": "tagmag.news, tvvisie.be",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zeven jongeren vertellen over hun leven in de jeugdhulp - TAGMAG",
+                    "source": "tagmag.news",
+                    "link": "https://tagmag.news/feed/1077526-zeven-jongeren-vertellen-over-hun-leven-in-de-jeugdhulp/",
+                    "publishedDate": "14/12/2026 12:16"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -893,16 +885,22 @@
             "title": "Prijs kan omlaag gaan als ziekenhuis zelf medicijn maakt, maar expert vreest voor misbruik ... - AD",
             "link": "https://www.ad.nl/zwolle/prijs-kan-omlaag-gaan-als-ziekenhuis-zelf-medicijn-maakt-maar-expert-vreest-voor-misbruik-door-artsen~a3ad92b6/",
             "publishedDate": "15/12/2026 08:33",
-            "source": "ad.nl, destentor.nl",
+            "source": "ad.nl, almelo1.nl, destentor.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Prijs kan omlaag gaan als ziekenhuis zelf medicijn maakt, maar expert vreest voor misbruik ...",
                     "source": "destentor.nl",
                     "link": "https://www.destentor.nl/zwolle/prijs-kan-omlaag-gaan-als-ziekenhuis-zelf-medicijn-maakt-maar-expert-vreest-voor-misbruik-door-artsen~a3ad92b6/",
                     "publishedDate": "15/12/2026 08:32"
+                },
+                {
+                    "title": "Almelo\u00ebrs zijn gemiddeld binnen vijf minuten bij ziekenhuis - Almelo1",
+                    "source": "almelo1.nl",
+                    "link": "https://almelo1.nl/almeloers-zijn-gemiddeld-binnen-vijf-minuten-bij-ziekenhuis/",
+                    "publishedDate": "15/12/2026 08:28"
                 }
             ],
             "belangrijkheid": 0
@@ -914,17 +912,6 @@
             "source": "persportaal.anp.nl",
             "category": "Overig",
             "feed_label": "Alert zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Almelo\u00ebrs zijn gemiddeld binnen vijf minuten bij ziekenhuis - Almelo1",
-            "link": "https://almelo1.nl/almeloers-zijn-gemiddeld-binnen-vijf-minuten-bij-ziekenhuis/",
-            "publishedDate": "15/12/2026 08:28",
-            "source": "almelo1.nl",
-            "category": "Overig",
-            "feed_label": "Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1069,6 +1056,28 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Eindelijk thuis",
+            "link": "https://www.medischcontact.nl/opinie/lezersverhalen-1/lezersverhaal/eindelijk-thuis",
+            "publishedDate": "15/12/2026 08:00",
+            "source": "medischcontact.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Medisch Contact",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Duizeligheid",
+            "link": "https://www.medischcontact.nl/opinie/lezersverhalen-1/lezersverhaal/duizeligheid",
+            "publishedDate": "15/12/2026 08:00",
+            "source": "medischcontact.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Medisch Contact",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "'In mijn werk zoek ik plekken waar ik echt iets voor mensen kan betekenen' | MedNet",
             "link": "https://www.mednet.nl/nieuws/in-mijn-werk-zoek-ik-plekken-waar-ik-echt-iets-voor-mensen-kan-betekenen/",
             "publishedDate": "15/12/2026 07:49",
@@ -1076,17 +1085,6 @@
             "category": "Overig",
             "feed_label": "Alert huisarts",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Thuistrends 2027",
-            "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/thuistrends-2027",
-            "publishedDate": "15/12/2026 07:45",
-            "source": "medischcontact.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Medisch Contact",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -1452,11 +1450,18 @@
             "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk: Plaatselijk Belang dringt aan ...",
             "link": "https://www.grootheerenveen.nl/nieuws/algemeen/150867/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk-plaatselijk-belang-dringt-aan-op-handhaving",
             "publishedDate": "14/12/2026 22:43",
-            "source": "grootheerenveen.nl",
+            "source": "grootheerenveen.nl, rbnieuws.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk - RBNieuws.nl",
+                    "source": "rbnieuws.nl",
+                    "link": "https://rbnieuws.nl/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk/",
+                    "publishedDate": "14/12/2026 21:51"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1488,17 +1493,6 @@
             "source": "menshealth.nl",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgen over veiligheid rondom zorginstelling Thorp in Katlijk - RBNieuws.nl",
-            "link": "https://rbnieuws.nl/zorgen-over-veiligheid-rondom-zorginstelling-thorp-in-katlijk/",
-            "publishedDate": "14/12/2026 21:51",
-            "source": "rbnieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1551,19 +1545,31 @@
             "title": "Jeugdzorg drukt op gemeentekas: zelfstandigheid Lopik onder druk, Utrecht put uit reserves",
             "link": "https://nl.headtopics.com/news/jeugdzorg-drukt-op-gemeentekas-zelfstandigheid-lopik-onder-90738153",
             "publishedDate": "14/12/2026 19:53",
-            "source": "nl.headtopics.com, rtvutrecht.nl",
+            "source": "duic.nl, nl.headtopics.com, rtvutrecht.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Jeugdzorg drukt op gemeentekas: zelfstandigheid Lopik onder druk, Utrecht put uit reserves",
                     "source": "rtvutrecht.nl",
                     "link": "https://www.rtvutrecht.nl/nieuws/4132270/jeugdzorg-drukt-op-gemeentekas-zelfstandigheid-lopik-onder-druk-utrecht-put-uit-reserves",
                     "publishedDate": "14/12/2026 19:49"
+                },
+                {
+                    "title": "Gemeenten worstelen met jeugdzorgkosten: 'Ik ga dwars door de muur heen om dit ... - RTV Utrecht",
+                    "source": "rtvutrecht.nl",
+                    "link": "https://www.rtvutrecht.nl/nieuws/4132270/gemeenten-worstelen-met-jeugdzorgkosten-ik-ga-dwars-door-de-muur-heen-om-dit-voor-elkaar-te-krijgen",
+                    "publishedDate": "14/12/2026 18:14"
+                },
+                {
+                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
+                    "source": "duic.nl",
+                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
+                    "publishedDate": "14/12/2026 09:55"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Zorgpremie mogelijk n\u00f3g hoger door klikfraude: Nederlander dreigt de rekening te krijgen",
@@ -1621,17 +1627,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Gemeenten worstelen met jeugdzorgkosten: 'Ik ga dwars door de muur heen om dit ... - RTV Utrecht",
-            "link": "https://www.rtvutrecht.nl/nieuws/4132270/gemeenten-worstelen-met-jeugdzorgkosten-ik-ga-dwars-door-de-muur-heen-om-dit-voor-elkaar-te-krijgen",
-            "publishedDate": "14/12/2026 18:14",
-            "source": "rtvutrecht.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Valse Infomedics-mail over openstaande betaling van \u20ac285 met dossiernummer 'DDSHM1380489'",
             "link": "https://opgelicht.avrotros.nl/alerts/valse-infomedics-mail-over-openstaande-betaling-van-285-met-dossiernummer-ddshm1380489-20700",
             "publishedDate": "14/12/2026 18:12",
@@ -1675,18 +1670,11 @@
             "title": "Gemeenten dreigen met rechtszaak om miljarden tekort jeugdzorg - - GGZ Nieuws",
             "link": "https://www.ggznieuws.nl/gemeenten-dreigen-met-rechtszaak-om-miljarden-tekort-jeugdzorg/",
             "publishedDate": "14/12/2026 17:47",
-            "source": "duic.nl, ggznieuws.nl",
+            "source": "ggznieuws.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Dijksma vreest namens gemeenten voor miljardentekort jeugdzorg en dreigt met juridische ... - DUIC",
-                    "source": "duic.nl",
-                    "link": "https://www.duic.nl/algemeen/algemeen/61766/dijksma-vreest-namens-gemeenten-voor-miljarden-tekort-jeugdzorg-en-dreigt-met-juridische-stappen-tegen-rijk",
-                    "publishedDate": "14/12/2026 09:55"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -2146,18 +2134,11 @@
             "title": "Lonen binnen cao Beroepsgoederenvervoer met 4 procent omhoog - AfvalOnline",
             "link": "https://afvalonline.nl/nieuws/46724/lonen-binnen-cao-beroepsgoederenvervoer-met-4-procent",
             "publishedDate": "14/12/2026 13:53",
-            "source": "afvalonline.nl, agf.nl",
+            "source": "afvalonline.nl",
             "category": "Overig",
             "feed_label": "Alert Vvt",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Cao Beroepsgoederenvervoer 2027 akkoord met 4 procent loonsverhoging - Agf.nl",
-                    "source": "agf.nl",
-                    "link": "https://www.agf.nl/article/9902335/cao-beroepsgoederenvervoer-2027-akkoord-met-4-procent-loonsverhoging/",
-                    "publishedDate": "14/12/2026 12:17"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2201,24 +2182,13 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Zeven jongeren vertellen over hun leven in de jeugdhulp - TAGMAG",
-            "link": "https://tagmag.news/feed/1077526-zeven-jongeren-vertellen-over-hun-leven-in-de-jeugdhulp/",
-            "publishedDate": "14/12/2026 12:16",
-            "source": "tagmag.news",
+            "title": "Cao Beroepsgoederenvervoer 2027 akkoord met 4 procent loonsverhoging - Agf.nl",
+            "link": "https://www.agf.nl/article/9902335/cao-beroepsgoederenvervoer-2027-akkoord-met-4-procent-loonsverhoging/",
+            "publishedDate": "14/12/2026 12:17",
+            "source": "agf.nl",
             "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
+            "feed_label": "Alert Vvt",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Artsen geven hun woonsituatie gemiddeld een 8,3",
-            "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/artsen-geven-hun-woonsituatie-gemiddeld-een-83",
-            "publishedDate": "14/12/2026 12:00",
-            "source": "medischcontact.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Medisch Contact",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -4030,24 +4000,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/011cc6cc-f885-48bc-ae3d-c5024e3b191f",
                     "publishedDate": "01/12/2026 15:47"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op brief over klacht werkwijze Valys",
-            "link": "https://open.overheid.nl/details/43e0597e-c2f2-4422-8133-0f94d76f54a0",
-            "publishedDate": "01/12/2026 15:17",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief met reactie op brief over klacht werkwijze Valys",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/c771eb7f-91fe-466c-9419-72143870f45d",
-                    "publishedDate": "01/12/2026 15:17"
                 }
             ],
             "belangrijkheid": 0
