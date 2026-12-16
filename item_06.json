@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "16-12-2026 12:39",
+  "bijgewerkt_op": "16-12-2026 13:26",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 5,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/partnernieuws/van-gegevensuitwisseling-naar-betere-zorg/",
+      "title": "Van gegevensuitwisseling naar betere zorg",
+      "author": "KPN Health",
+      "pub_datum": "16-12-2026 13:11",
+      "pub_ts": 1797423094,
+      "woorden": 708,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, taalkundig sterk en goed gestructureerd geschreven, zonder dat er sprake is van storende spelfouten of inhoudelijke onvolkomenheden.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T12:25:58.066858+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/canoy-verlaat-acm/",
       "title": "Canoy verlaat ACM",
@@ -260,19 +273,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-15T17:05:42.495213+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/ook-menzis-meldt-eindelijk-contract-over-2026-met-bernhoven/",
-      "title": "Ook Menzis meldt eindelijk contract over 2026 met Bernhoven",
-      "author": "Wilbert Zuil",
-      "pub_datum": "15-12-2026 13:26",
-      "pub_ts": 1797337576,
-      "woorden": 124,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven zonder dat er ingrijpende correcties nodig zijn.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T16:02:56.872475+00:00"
     }
   ]
 }
