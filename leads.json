@@ -40,7 +40,7 @@
             "source": "amsterdamumc.org",
             "category": "Overig",
             "feed_label": "Google Alert Zorgverzekeraar",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [],
             "belangrijkheid": 1
         },
@@ -187,6 +187,30 @@
             "feed_label": "Algemeen Dagblad",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kennisnotitie Gezondheidsklachten van vrouwen met een siliconen Borstimplantaat - Resultaten van een Nederlands onderzoeksprogramma",
+            "link": "https://open.overheid.nl/details/c979582d-70fa-434b-a6dc-3f7906d8a9e1",
+            "publishedDate": "16/12/2026 18:40",
+            "source": "blikopnieuws.nl, open.overheid.nl, rivm.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Blijvende onzekerheden over mogelijke risico's van siliconen borstimplantaten",
+                    "source": "blikopnieuws.nl",
+                    "link": "https://www.blikopnieuws.nl/gezondheid/311856/blijvende-onzekerheden-over-mogelijke-risicos-van-siliconen-borstimplantaten.html",
+                    "publishedDate": "16/12/2026 18:40"
+                },
+                {
+                    "title": "Blijvende onzekerheden over mogelijke risico\u2019s van siliconen borstimplantaten",
+                    "source": "rivm.nl",
+                    "link": "https://www.rivm.nl/nieuws/blijvende-onzekerheden-over-mogelijke-risicos-van-siliconen-borstimplantaten",
+                    "publishedDate": "14/12/2026 15:19"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1330,24 +1354,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/d7c49ece-32ff-40c9-93e4-ab5721454ac7",
                     "publishedDate": "16/12/2026 12:18"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kennisnotitie Gezondheidsklachten van vrouwen met een siliconen Borstimplantaat - Resultaten van een Nederlands onderzoeksprogramma",
-            "link": "https://open.overheid.nl/details/c979582d-70fa-434b-a6dc-3f7906d8a9e1",
-            "publishedDate": "16/12/2026 12:18",
-            "source": "open.overheid.nl, rivm.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Blijvende onzekerheden over mogelijke risico\u2019s van siliconen borstimplantaten",
-                    "source": "rivm.nl",
-                    "link": "https://www.rivm.nl/nieuws/blijvende-onzekerheden-over-mogelijke-risicos-van-siliconen-borstimplantaten",
-                    "publishedDate": "14/12/2026 15:19"
                 }
             ],
             "belangrijkheid": 0
