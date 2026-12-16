@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "16-12-2026 14:00",
+  "bijgewerkt_op": "16-12-2026 14:15",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 2,
-  "aantal_kleine_punten": 5,
+  "aantal_kleine_punten": 4,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/miljoenen-nederlanders-kennen-het-verschil-niet-tussen-eigen-risico-en-eigen-bijdrage/",
+      "title": "Miljoenen Nederlanders kennen het verschil niet tussen eigen risico en eigen bijdrage",
+      "author": "Suzanne Bremmers",
+      "pub_datum": "16-12-2026 13:43",
+      "pub_ts": 1797425001,
+      "woorden": 159,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, foutloos geschreven en sluit goed aan bij de redactionele stijl van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T13:15:45.359591+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/fusie-ledenverenigingen-zorghulp-en-thebe-extra/",
       "title": "Fusie ledenverenigingen Zorghulp en Thebe Extra",
@@ -245,34 +258,6 @@
       ],
       "model": "Gemini/gemini-3.1-flash-lite",
       "gecheckt_op": "2026-12-15T14:58:07.629863+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/nza-minder-duidelijkheid-over-vergoeding-bij-ziekenhuizen-en-wijkverpleging/",
-      "title": "NZa: minder duidelijkheid over vergoeding bij ziekenhuizen en wijkverpleging",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "15-12-2026 14:59",
-      "pub_ts": 1797343179,
-      "woorden": 222,
-      "oordeel": "Kleine punten",
-      "samenvatting": "Het artikel is inhoudelijk helder en feitelijk consistent, maar bevat enkele interpunctiefouten en lichte stilistische verbeterpunten.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Laag",
-          "citaat": "Het achterblijven van de ‘vergoedingsstatus’ bij algemene ziekenhuizen en wijkverpleging, blijkt uit de Informatiekaart Zorgverzekeringen 2027",
-          "uitleg": "Er staat een overbodige komma voor het werkwoord 'blijkt', die de zin onnodig onderbreekt.",
-          "suggestie": "Het achterblijven van de ‘vergoedingsstatus’ bij algemene ziekenhuizen en wijkverpleging blijkt uit de Informatiekaart Zorgverzekeringen 2027"
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "De belangrijkste conclusies uit de Informatiekaart voor 2027 zijn dat de zorgpremie gemiddeld met bijna 15 euro per maand in 2027 stijgt",
-          "uitleg": "De zinsbouw is wat rommelig door de dubbele vermelding van '2027'.",
-          "suggestie": "De belangrijkste conclusies uit de Informatiekaart voor 2027 zijn dat de zorgpremie dit jaar gemiddeld met bijna 15 euro per maand stijgt"
-        }
-      ],
-      "model": "Gemini/gemini-3.1-flash-lite",
-      "gecheckt_op": "2026-12-15T16:18:56.914891+00:00"
     }
   ]
 }
