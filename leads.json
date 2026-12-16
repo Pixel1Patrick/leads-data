@@ -434,14 +434,8 @@
             "source": "icthealth.nl, medischcontact.nl, nvz-ziekenhuizen.nl, nyenrode.nl, umcg.nl, utwente.nl",
             "category": "Brancheverenigingen",
             "feed_label": "NVZ Nieuws",
-            "duplicate_count": 14,
+            "duplicate_count": 12,
             "extra_bronnen": [
-                {
-                    "title": "Een compleet huisje als piketkamer",
-                    "source": "medischcontact.nl",
-                    "link": "https://www.medischcontact.nl/actueel/laatste-nieuws/artikel/een-compleet-huisje-als-piketkamer",
-                    "publishedDate": "16/12/2026 13:00"
-                },
                 {
                     "title": "Ziekenhuizen kunnen meer halen uit bestaande IT - Nyenrode Business Universiteit",
                     "source": "nyenrode.nl",
@@ -2873,6 +2867,17 @@
         {
             "title": "Buiten\u00adgebied",
             "link": "https://www.medischcontact.nl/opinie/lezersverhalen-1/lezersverhaal/buitengebied",
+            "publishedDate": "15/12/2026 08:00",
+            "source": "medischcontact.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Medisch Contact",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Tent\u00adbevalling",
+            "link": "https://www.medischcontact.nl/opinie/lezersverhalen-1/lezersverhaal/tentbevalling",
             "publishedDate": "15/12/2026 08:00",
             "source": "medischcontact.nl",
             "category": "Landelijke Media",
