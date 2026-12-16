@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Bereid je voor op 2027 met een goed scholingsplan",
+            "link": "https://www.lhv.nl/nieuws/bereid-je-voor-op-2027-met-een-goed-scholingsplan/",
+            "publishedDate": "16/12/2026 13:49",
+            "source": "lhv.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "LHV Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Praat mee: Zou jij meer uren gaan werken als de kinderopvang praktisch gratis wordt?",
             "link": "https://www.telegraaf.nl/vrouw/praat-mee-zou-jij-meer-uren-gaan-werken-als-de-kinderopvang-praktisch-gratis-wordt/166233762.html",
             "publishedDate": "16/12/2026 12:45",
@@ -72,11 +83,18 @@
             "title": "GGD-systeem voor soa-testen op veel locaties sinds vrijdag offline na mogelijke hack",
             "link": "https://nos.nl/l/2644149",
             "publishedDate": "16/12/2026 11:42",
-            "source": "nos.nl",
+            "source": "ad.nl, nos.nl",
             "category": "Landelijke Media",
             "feed_label": "NOS",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Voorlopig geen soa-tests in veel regio\u2019s vanwege datalek",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/binnenland/voorlopig-geen-soa-tests-in-veel-regios-vanwege-datalek~a38ff799c/",
+                    "publishedDate": "16/12/2026 08:50"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -218,11 +236,18 @@
             "title": "Enschede schrijft ruim \u20ac1 miljoen af, grootste deel door failliete zorginstelling",
             "link": "https://www.faillissementsdossier.nl/nieuws/35503/enschede-schrijft-ruim-1-miljoen-af-grootste-deel-door-failliete-zorginstelling",
             "publishedDate": "16/12/2026 10:36",
-            "source": "faillissementsdossier.nl",
+            "source": "faillissementsdossier.nl, twentefm.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
+                    "source": "twentefm.nl",
+                    "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
+                    "publishedDate": "15/12/2026 16:14"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -262,18 +287,11 @@
             "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
             "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
             "publishedDate": "16/12/2026 10:16",
-            "source": "hartstichting.nl, zorgkrant.nl",
+            "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-                    "source": "hartstichting.nl",
-                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-                    "publishedDate": "15/12/2026 18:01"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -463,32 +481,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Voorlopig geen soa-tests in veel regio\u2019s vanwege datalek",
-            "link": "https://www.ad.nl/binnenland/voorlopig-geen-soa-tests-in-veel-regios-vanwege-datalek~a38ff799c/",
-            "publishedDate": "16/12/2026 08:50",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Algemeen Dagblad",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "Uneedle haalt \u20ac5 miljoen op voor wereldwijde groei micronaalden - IO+",
             "link": "https://ioplus.nl/nl/posts/uneedle-haalt-5-miljoen-op-voor-wereldwijde-groei-micronaalden",
             "publishedDate": "16/12/2026 08:44",
-            "source": "ioplus.nl, oostnl.nl",
+            "source": "ioplus.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "5 miljoen voor internationale opschaling van silicium micronaalden door Uneedle - Oost NL",
-                    "source": "oostnl.nl",
-                    "link": "https://oostnl.nl/nieuws-overzicht/uneedle-rondt-investeringsronde-van-e-5-miljoen-af-om-internationale-opschaling-van-silicium-micronaalden-te-versnellen",
-                    "publishedDate": "15/12/2026 15:33"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -506,11 +506,36 @@
             "title": "Zottegem selecteert vzw De Bron als kandidaat voor samenwerking rond woonzorgcentrum Egmont",
             "link": "https://radiomig.be/streeknieuws/zottegem-selecteert-vzw-de-bron-als-kandidaat-voor-samenwerking-rond-woonzorgcentrum-egmont/",
             "publishedDate": "16/12/2026 08:00",
-            "source": "radiomig.be",
+            "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
+                    "publishedDate": "15/12/2026 21:34"
+                },
+                {
+                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+                    "publishedDate": "15/12/2026 20:24"
+                },
+                {
+                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:24"
+                },
+                {
+                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1047,17 +1072,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
-            "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
-            "publishedDate": "15/12/2026 21:34",
-            "source": "denderjournaal.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "'Hoodie-terreur' in Assen: etterende wonden vragen om krachtig medicijn - DVHN",
             "link": "https://www.dvhn.nl/weekbladen-drenthe/asser-courant/hoodie-terreur-in-assen-etterende-wonden-vragen-om-krachtig-medicijn/166181008.html",
             "publishedDate": "15/12/2026 21:30",
@@ -1097,17 +1111,6 @@
             "source": "twentefm.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-            "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-            "publishedDate": "15/12/2026 20:24",
-            "source": "denderjournaal.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1282,24 +1285,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-            "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
-            "publishedDate": "15/12/2026 18:24",
-            "source": "nieuwsblad.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:08"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "H.U.B., UMC Sint-Pieters en IZZ: groen licht voor ziekenhuisfusie - MediQuality",
             "link": "https://www.mediquality.net/nl/news/article/32086770/h-u-b-umc-sint-pieters-en-izz-groen-licht-voor-ziekenhuisfusie",
             "publishedDate": "15/12/2026 18:16",
@@ -1339,6 +1324,17 @@
             "source": "debunschoter-online.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+            "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+            "publishedDate": "15/12/2026 18:01",
+            "source": "hartstichting.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1538,17 +1534,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
-            "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
-            "publishedDate": "15/12/2026 16:14",
-            "source": "twentefm.nl",
-            "category": "Overig",
-            "feed_label": "Alert zorginstelling",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Campagne 'Wanneer belt u de huisartsenspoedpost?' gestart - Ede.nieuws.nl",
             "link": "https://ede.nieuws.nl/nieuws/campagne-wanneer-belt-u-de-huisartsenspoedpost-gestart",
             "publishedDate": "15/12/2026 16:05",
@@ -1632,6 +1617,17 @@
             "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "5 miljoen voor internationale opschaling van silicium micronaalden door Uneedle - Oost NL",
+            "link": "https://oostnl.nl/nieuws-overzicht/uneedle-rondt-investeringsronde-van-e-5-miljoen-af-om-internationale-opschaling-van-silicium-micronaalden-te-versnellen",
+            "publishedDate": "15/12/2026 15:33",
+            "source": "oostnl.nl",
+            "category": "Overig",
+            "feed_label": "Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1786,8 +1782,15 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Huisartsen die de verloskunde nog beoefenen, zijn zeldzaam geworden",
+                    "source": "rd.nl",
+                    "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden-1",
+                    "publishedDate": "15/12/2026 13:06"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1797,17 +1800,6 @@
             "source": "scherpenzeelsekrant.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Huisartsen die de verloskunde nog beoefenen, zijn zeldzaam geworden",
-            "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden-1",
-            "publishedDate": "15/12/2026 13:06",
-            "source": "rd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2172,6 +2164,17 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Blijvende onzekerheden over mogelijke risico\u2019s van siliconen borstimplantaten",
+            "link": "https://www.rivm.nl/nieuws/blijvende-onzekerheden-over-mogelijke-risicos-van-siliconen-borstimplantaten",
+            "publishedDate": "14/12/2026 15:19",
+            "source": "rivm.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "RIVM Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Cao Jeugdzorg 2026-2027 algemeen verbindend verklaard",
             "link": "https://www.lad.nl/cao-jeugdzorg-2026-2027-algemeen-verbindend-verklaard/",
             "publishedDate": "14/12/2026 13:58",
@@ -2439,17 +2442,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Huisartsenzorg stopt niet na vijf uur: waarom het ANW-tarief moet kloppen",
-            "link": "https://www.lhv.nl/nieuws/huisartsenzorg-stopt-niet-na-vijf-uur-waarom-het-anw-tarief-moet-kloppen/",
-            "publishedDate": "10/12/2026 04:27",
-            "source": "lhv.nl",
-            "category": "Brancheverenigingen",
-            "feed_label": "LHV Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[Nieuws] VWS-begroting krijgt voldoende steun: wat betekent dit voor zorgorganisaties?",
