@@ -200,14 +200,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
+            "link": "https://open.overheid.nl/details/cdfb4ed7-8131-46cf-adfd-4e3b60275319",
+            "publishedDate": "16/12/2026 13:05",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/cdfb4ed7-8131-46cf-adfd-4e3b60275319",
-                    "publishedDate": "16/12/2026 13:05"
-                },
                 {
                     "title": "Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
                     "source": "open.overheid.nl",
@@ -399,16 +404,22 @@
             "title": "Vijf doden na eten van besmet nijlpaardenvlees, onder wie twaalfjarig meisje - NU",
             "link": "https://www.nu.nl/buitenland/6420035/vijf-doden-na-eten-van-besmet-nijlpaardenvlees-onder-wie-twaalfjarig-meisje.html",
             "publishedDate": "16/12/2026 12:09",
-            "source": "nu.nl",
+            "source": "nos.nl, nu.nl",
             "category": "Landelijke Media",
             "feed_label": "Google Alert Ziekenhuis",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Vijf doden na eten van besmet nijlpaardenvlees, onder wie 12-jarig meisje",
                     "source": "nu.nl",
                     "link": "https://www.nu.nl/buitenland/6420035/vijf-doden-na-eten-van-besmet-nijlpaardenvlees-onder-wie-12-jarig-meisje.html",
                     "publishedDate": "16/12/2026 11:42"
+                },
+                {
+                    "title": "Vijf mensen in Kenia overleden na eten besmet nijlpaardenvlees",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/l/2644139",
+                    "publishedDate": "16/12/2026 11:01"
                 }
             ],
             "belangrijkheid": 0
@@ -532,14 +543,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Karin Krol wordt interim-bestuursvoorzitter Spijkenisse Medisch Centrum - LINQ Media",
-            "link": "https://www.linqmedia.nl/nieuws/karin-krol-wordt-interim-bestuursvoorzitter-spijkenisse-medisch-centrum",
+            "title": "Krol wordt interim-baas Spijkenisse Medisch Centrum: 'Vanwege belangrijke keuzes'",
+            "link": "https://www.bndestem.nl/hoeksche-waard/krol-wordt-interim-baas-spijkenisse-medisch-centrum-vanwege-belangrijke-keuzes~ac35bd92/",
             "publishedDate": "16/12/2026 11:04",
-            "source": "linqmedia.nl",
-            "category": "Overig",
-            "feed_label": "Googl Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "source": "bndestem.nl, linqmedia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Karin Krol wordt interim-bestuursvoorzitter Spijkenisse Medisch Centrum - LINQ Media",
+                    "source": "linqmedia.nl",
+                    "link": "https://www.linqmedia.nl/nieuws/karin-krol-wordt-interim-bestuursvoorzitter-spijkenisse-medisch-centrum",
+                    "publishedDate": "16/12/2026 11:04"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -549,17 +567,6 @@
             "source": "edestad.nl",
             "category": "Overig",
             "feed_label": "Google Alert Zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vijf mensen in Kenia overleden na eten besmet nijlpaardenvlees",
-            "link": "https://nos.nl/l/2644139",
-            "publishedDate": "16/12/2026 11:01",
-            "source": "nos.nl",
-            "category": "Landelijke Media",
-            "feed_label": "NOS",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -714,11 +721,18 @@
             "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
             "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
             "publishedDate": "16/12/2026 10:16",
-            "source": "zorgkrant.nl",
+            "source": "hartstichting.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Google Alert umc",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+                    "source": "hartstichting.nl",
+                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+                    "publishedDate": "15/12/2026 18:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -924,13 +938,19 @@
             "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
             "category": "Overig",
             "feed_label": "Google Alert Ouderenzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
                     "source": "denderjournaal.be",
                     "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
                     "publishedDate": "15/12/2026 21:34"
+                },
+                {
+                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+                    "publishedDate": "15/12/2026 20:24"
                 },
                 {
                     "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
@@ -987,17 +1007,6 @@
             "source": "nos.nl",
             "category": "Landelijke Media",
             "feed_label": "NOS",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Krol wordt interim-baas Spijkenisse Medisch Centrum: 'Vanwege belangrijke keuzes'",
-            "link": "https://www.bndestem.nl/hoeksche-waard/krol-wordt-interim-baas-spijkenisse-medisch-centrum-vanwege-belangrijke-keuzes~ac35bd92/",
-            "publishedDate": "16/12/2026 07:04",
-            "source": "bndestem.nl",
-            "category": "Regionale Media",
-            "feed_label": "Google Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1424,17 +1433,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-            "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-            "publishedDate": "15/12/2026 20:24",
-            "source": "denderjournaal.be",
-            "category": "Overig",
-            "feed_label": "Google Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Sidekick Caroline Brouwer vertrekt na 11 jaar bij Radio Veronica om voor haar ouders te zorgen",
             "link": "https://www.rtl.nl/boulevard/artikel/5670805/caroline-brouwer-neemt-afscheid-van-radio-veronica",
             "publishedDate": "15/12/2026 20:23",
@@ -1654,17 +1652,6 @@
             "source": "debunschoter-online.nl",
             "category": "Overig",
             "feed_label": "Google Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-            "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-            "publishedDate": "15/12/2026 18:01",
-            "source": "hartstichting.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2859,6 +2846,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Is euthanasie een geschikte mogelijkheid voor jonge mensen die psychisch lijden?",
+            "link": "https://fd.nl/samenleving/1622407/is-euthanasie-een-geschikte-mogelijkheid-voor-jonge-mensen-die-psychisch-lijden",
+            "publishedDate": "15/12/2026 06:00",
+            "source": "fd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Financieele Dagblad",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
             "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
             "publishedDate": "15/12/2026 06:00",
@@ -3052,8 +3050,27 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
+                    "publishedDate": "14/12/2026 17:32"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -3081,28 +3098,6 @@
         {
             "title": "RIVM Pilot Implementatie Informatiestandaarden Onderzoek en resultaten",
             "link": "https://open.overheid.nl/details/0445bb5c-193b-4802-9a78-acc60eda42f1",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -3147,17 +3142,6 @@
         {
             "title": "Kunstmatige oplossingen de ethiek van ai voor gezondheid en zorg",
             "link": "https://open.overheid.nl/details/1d4a257a-3e69-4ec7-8a83-0a4bc2ecbf47",
-            "publishedDate": "14/12/2026 17:32",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
             "publishedDate": "14/12/2026 17:32",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -5701,64 +5685,6 @@
             "source": "lad.nl",
             "category": "Vakbonden",
             "feed_label": "LAD (vakbond)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Afschrift Kamerbrief stand van zaken moties en toezeggingen Jeugd en aanbieding rapporten",
-            "link": "https://open.overheid.nl/details/e743dff4-1739-4ffe-984a-d9366c230129",
-            "publishedDate": "02/12/2026 14:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief reactie op rappel Eerste Kamer over toezeggingen en moties Volksgezondheid, Welzijn en Sport",
-            "link": "https://open.overheid.nl/details/ba362b9d-afa0-4a96-95bd-00193b614e2f",
-            "publishedDate": "02/12/2026 14:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief reactie op rappel Eerste Kamer over toezeggingen en moties Volksgezondheid, Welzijn en Sport",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/431eeb7b-2095-4dd9-ba04-5cd9b34d85c8",
-                    "publishedDate": "02/12/2026 14:42"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Afschrift samenhangende preventiestrategie",
-            "link": "https://open.overheid.nl/details/097b2bc3-5400-4593-b5a3-e3259dce2520",
-            "publishedDate": "02/12/2026 14:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Afschrift aanbiedingsbrief samenhangende preventiestrategie",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9527c35f-d1e2-4740-a8ad-40d88db08e15",
-                    "publishedDate": "02/12/2026 14:42"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Stand van zaken moties en toezeggingen Volksgezondheid, Welzijn en Sport",
-            "link": "https://open.overheid.nl/details/c8b58591-b5c7-4701-842b-569c0de28a5d",
-            "publishedDate": "02/12/2026 14:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
