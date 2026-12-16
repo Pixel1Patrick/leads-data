@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "[FNV] Zet wetsvoorstel nieuwe financiering kinderopvang door",
+            "link": "https://www.fnv.nl/nieuwsbericht/algemeen-nieuws/2026/12/zet-wetsvoorstel-nieuwe-financiering-kinderopvang",
+            "publishedDate": "16/12/2026 14:28",
+            "source": "fnv.nl",
+            "category": "Vakbonden",
+            "feed_label": "FNV zorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Martine van Os (69) naar het ziekenhuis voor Omroep MAX: \u2019Als kind droomde ik ervan om verpleegkundige te worden\u2019",
             "link": "https://www.telegraaf.nl/entertainment/media/martine-van-os-69-naar-het-ziekenhuis-voor-omroep-max-als-kind-droomde-ik-ervan-om-verpleegkundige-te-worden/166256479.html",
             "publishedDate": "16/12/2026 14:21",
@@ -189,14 +200,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
+            "link": "https://open.overheid.nl/details/cdfb4ed7-8131-46cf-adfd-4e3b60275319",
+            "publishedDate": "16/12/2026 13:05",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 2,
             "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/cdfb4ed7-8131-46cf-adfd-4e3b60275319",
-                    "publishedDate": "16/12/2026 13:05"
-                },
                 {
                     "title": "Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
                     "source": "open.overheid.nl",
@@ -522,14 +538,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Karin Krol wordt interim-bestuursvoorzitter Spijkenisse Medisch Centrum - LINQ Media",
-            "link": "https://www.linqmedia.nl/nieuws/karin-krol-wordt-interim-bestuursvoorzitter-spijkenisse-medisch-centrum",
+            "title": "Krol wordt interim-baas Spijkenisse Medisch Centrum: 'Vanwege belangrijke keuzes'",
+            "link": "https://www.bndestem.nl/hoeksche-waard/krol-wordt-interim-baas-spijkenisse-medisch-centrum-vanwege-belangrijke-keuzes~ac35bd92/",
             "publishedDate": "16/12/2026 11:04",
-            "source": "linqmedia.nl",
-            "category": "Overig",
-            "feed_label": "Googl Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "source": "bndestem.nl, linqmedia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert Ziekenhuis",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Karin Krol wordt interim-bestuursvoorzitter Spijkenisse Medisch Centrum - LINQ Media",
+                    "source": "linqmedia.nl",
+                    "link": "https://www.linqmedia.nl/nieuws/karin-krol-wordt-interim-bestuursvoorzitter-spijkenisse-medisch-centrum",
+                    "publishedDate": "16/12/2026 11:04"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -908,13 +931,19 @@
             "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
             "category": "Overig",
             "feed_label": "Google Alert Ouderenzorg",
-            "duplicate_count": 4,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
                     "source": "denderjournaal.be",
                     "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
                     "publishedDate": "15/12/2026 21:34"
+                },
+                {
+                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+                    "publishedDate": "15/12/2026 20:24"
                 },
                 {
                     "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
@@ -971,17 +1000,6 @@
             "source": "nos.nl",
             "category": "Landelijke Media",
             "feed_label": "NOS",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Krol wordt interim-baas Spijkenisse Medisch Centrum: 'Vanwege belangrijke keuzes'",
-            "link": "https://www.bndestem.nl/hoeksche-waard/krol-wordt-interim-baas-spijkenisse-medisch-centrum-vanwege-belangrijke-keuzes~ac35bd92/",
-            "publishedDate": "16/12/2026 07:04",
-            "source": "bndestem.nl",
-            "category": "Regionale Media",
-            "feed_label": "Google Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1408,17 +1426,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-            "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-            "publishedDate": "15/12/2026 20:24",
-            "source": "denderjournaal.be",
-            "category": "Overig",
-            "feed_label": "Google Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Sidekick Caroline Brouwer vertrekt na 11 jaar bij Radio Veronica om voor haar ouders te zorgen",
             "link": "https://www.rtl.nl/boulevard/artikel/5670805/caroline-brouwer-neemt-afscheid-van-radio-veronica",
             "publishedDate": "15/12/2026 20:23",
@@ -1430,14 +1437,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Inspectietoezicht bij GGz Centraal uit Amersfoort stopt, maar zorg moet nog altijd beter - AD",
-            "link": "https://www.ad.nl/amersfoort/inspectietoezicht-bij-ggz-centraal-uit-amersfoort-stopt-maar-zorg-moet-nog-altijd-beter~a07936cc/",
+            "title": "Einde verscherpt toezicht voor GGz Centraal, afdeling Kastanjehof G/H in Amersfoort",
+            "link": "https://www.igj.nl/actueel/nieuws/2026/12/14/einde-verscherpt-toezicht-voor-ggz-centraal-afdeling-kastanjehof-g-h-in-amersfoort",
             "publishedDate": "15/12/2026 20:21",
-            "source": "ad.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Google Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "source": "ad.nl, igj.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "IGJ Nieuws",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Inspectietoezicht bij GGz Centraal uit Amersfoort stopt, maar zorg moet nog altijd beter - AD",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/amersfoort/inspectietoezicht-bij-ggz-centraal-uit-amersfoort-stopt-maar-zorg-moet-nog-altijd-beter~a07936cc/",
+                    "publishedDate": "15/12/2026 20:21"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -3018,27 +3032,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
-                    "publishedDate": "14/12/2026 17:33"
-                },
-                {
-                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
-                    "publishedDate": "14/12/2026 17:33"
-                },
-                {
-                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
-                    "publishedDate": "14/12/2026 17:32"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -3075,21 +3070,47 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+            "publishedDate": "14/12/2026 17:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+            "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+            "publishedDate": "14/12/2026 17:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "LOINC implementatie advies",
             "link": "https://open.overheid.nl/details/0bb14631-7420-4431-b248-1dd81ac18531",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Onderzoek naar implementati van LOINC in Nederland",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
-                    "publishedDate": "14/12/2026 17:33"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Onderzoek naar implementati van LOINC in Nederland",
+            "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
+            "publishedDate": "14/12/2026 17:33",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -3106,6 +3127,17 @@
         {
             "title": "Kunstmatige oplossingen de ethiek van ai voor gezondheid en zorg",
             "link": "https://open.overheid.nl/details/1d4a257a-3e69-4ec7-8a83-0a4bc2ecbf47",
+            "publishedDate": "14/12/2026 17:32",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
             "publishedDate": "14/12/2026 17:32",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -3215,17 +3247,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
-        },
-        {
-            "title": "Einde verscherpt toezicht voor GGz Centraal, afdeling Kastanjehof G/H in Amersfoort",
-            "link": "https://www.igj.nl/actueel/nieuws/2026/12/14/einde-verscherpt-toezicht-voor-ggz-centraal-afdeling-kastanjehof-g-h-in-amersfoort",
-            "publishedDate": "14/12/2026 11:32",
-            "source": "igj.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "IGJ Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
         },
         {
             "title": "[FNV] Kinderopvang verdient echte waardering",
