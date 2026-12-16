@@ -1,9 +1,37 @@
 {
-  "bijgewerkt_op": "16-12-2026 11:06",
+  "bijgewerkt_op": "16-12-2026 11:53",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 1,
+  "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 4,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/astrazeneca-wil-meedoen-aan-markt-afslankmedicijnen/",
+      "title": "AstraZeneca wil meedoen aan markt afslankmedicijnen",
+      "author": "Suzanne Bremmers",
+      "pub_datum": "16-12-2026 11:52",
+      "pub_ts": 1797418363,
+      "woorden": 86,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat een storende naamsverwisseling in het citaat (Marc Dunoyer in plaats van Marc Dunoyer of een andere functionaris) en mist duiding over welke overname wordt besproken, aangezien Rhythm Pharmaceuticals plotseling wordt genoemd zonder introductie.",
+      "bevindingen": [
+        {
+          "type": "Inhoud",
+          "ernst": "Hoog",
+          "citaat": "Chief Strategy Officer bij AstraZeneca, Marc Dunoyeri:",
+          "uitleg": "De naam van de CSO van AstraZeneca is Marc Dunoyer. De 'i' achter zijn achternaam is een typefout (waarschijnlijk door een verbogen naamval uit een Engels bronartikel).",
+          "suggestie": "Chief Strategy Officer bij AstraZeneca, Marc Dunoyer:"
+        },
+        {
+          "type": "Inhoud",
+          "ernst": "Hoog",
+          "citaat": "Rhythm Pharmaceuticals is gespecialiseerd in afslankmedicijnen. De markt voor afslankmiddelen wordt nu beheerst door de farmaceuten Eli Lilly en Novo Nordisk.",
+          "uitleg": "Er ontbreekt cruciale context in de opening: het artikel suggereert dat AstraZeneca wil meedoen op deze markt, en het citaat heeft het over het 'verwelkomen van het team van Rhythm', wat impliceert dat AstraZeneca Rhythm wil overnemen. Dit verband wordt nergens expliciet gemaakt.",
+          "suggestie": "Voeg een introductiezin toe waaruit blijkt dat AstraZeneca het Amerikaanse biotechbedrijf Rhythm Pharmaceuticals wil overnemen om zo de markt voor afslankmedicijnen te betreden."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T10:53:08.117308+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/de-meerjarige-polis-zorgverzekeraars-willen-er-niet-aan/",
       "title": "De meerjarige polis? Zorgverzekeraars willen er niet aan",
@@ -237,19 +265,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.1-flash-lite",
       "gecheckt_op": "2026-12-15T15:46:37.470363+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/weer-minder-financiele-ruimte-voor-digitale-vernieuwing-bij-ziekenhuizen/",
-      "title": "Opnieuw minder financiële ruimte voor digitale vernieuwing bij ziekenhuizen",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "15-12-2026 11:42",
-      "pub_ts": 1797331347,
-      "woorden": 236,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig sterk geschreven volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T15:30:33.787128+00:00"
     }
   ]
 }
