@@ -1,9 +1,22 @@
 {
-  "bijgewerkt_op": "16-12-2026 18:47",
+  "bijgewerkt_op": "16-12-2026 21:27",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
   "aantal_kleine_punten": 2,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/rivm-griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren/",
+      "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren",
+      "author": "Skipr Redactie",
+      "pub_datum": "16-12-2026 21:17",
+      "pub_ts": 1797452279,
+      "woorden": 293,
+      "oordeel": "Goed",
+      "samenvatting": "Het artikel is helder, feitelijk consistent en taalkundig correct geschreven volgens de journalistieke standaarden van Skipr.",
+      "bevindingen": [],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T20:27:52.141762+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/hof-veroordeelt-erasmusschutter-fouad-l-tot-30-jaar-cel-en-tbs/",
       "title": "Hof veroordeelt ‘Erasmusschutter’ Fouad L. tot 30 jaar cel en tbs",
@@ -151,19 +164,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-16T11:10:00.882746+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/de-meerjarige-polis-zorgverzekeraars-willen-er-niet-aan/",
-      "title": "De meerjarige polis? Zorgverzekeraars willen er niet aan",
-      "author": "Suzanne Bremmers",
-      "pub_datum": "16-12-2026 10:58",
-      "pub_ts": 1797415125,
-      "woorden": 433,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig sterk en goed opgebouwd. Er zijn geen spelfouten of storende stijlfouten gevonden.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-16T13:32:09.323490+00:00"
     }
   ]
 }
