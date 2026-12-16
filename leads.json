@@ -1,6 +1,17 @@
 {
     "artikelen": [
         {
+            "title": "Ruime meerderheid aios stemt in met Cao SBOH",
+            "link": "https://www.lad.nl/ruime-meerderheid-aios-stemt-in-met-cao-sboh-2/",
+            "publishedDate": "16/12/2026 11:27",
+            "source": "lad.nl",
+            "category": "Vakbonden",
+            "feed_label": "LAD (vakbond)",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Noodmaatregelen bij huisartsenpost in Doetinchem door groot personeelstekort - De Gelderlander",
             "link": "https://www.gelderlander.nl/doetinchem/noodmaatregelen-bij-huisartsenpost-in-doetinchem-door-groot-personeelstekort~ac80cb26/",
             "publishedDate": "16/12/2026 10:58",
@@ -51,36 +62,22 @@
             "title": "Enschede schrijft ruim \u20ac1 miljoen af, grootste deel door failliete zorginstelling",
             "link": "https://www.faillissementsdossier.nl/nieuws/35503/enschede-schrijft-ruim-1-miljoen-af-grootste-deel-door-failliete-zorginstelling",
             "publishedDate": "16/12/2026 10:36",
-            "source": "faillissementsdossier.nl, twentefm.nl",
+            "source": "faillissementsdossier.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
-                    "publishedDate": "15/12/2026 16:14"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
             "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
             "publishedDate": "16/12/2026 10:16",
-            "source": "hartstichting.nl, zorgkrant.nl",
+            "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert medicijnen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-                    "source": "hartstichting.nl",
-                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-                    "publishedDate": "15/12/2026 18:01"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -384,12 +381,91 @@
             "title": "Vanaf 1 januari verandert de jeugdhulp in Oosterhout en dit betekent het voor gezinnen",
             "link": "https://oosterhout.nieuws.nl/gemeente/vanaf-1-januari-verandert-de-jeugdhulp-in-oosterhout-en-dit-betekent-het-voor-gezinnen",
             "publishedDate": "16/12/2026 06:56",
-            "source": "oosterhout.nieuws.nl",
+            "source": "ad.nl, bndestem.nl, breda.nl, digitaalburg.com, drimble.nl, geertruidenberg.nieuws.nl, hetkontakt.nl, omroepbrabant.nl, oosterhout.nieuws.nl, oosterhout.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
+            "duplicate_count": 14,
+            "extra_bronnen": [
+                {
+                    "title": "Ga naar:Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108922979/ga-naarvanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout.html",
+                    "publishedDate": "16/12/2026 00:13"
+                },
+                {
+                    "title": "Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout",
+                    "source": "oosterhout.nl",
+                    "link": "https://www.oosterhout.nl/nieuws/nieuwsberichten/nieuwsbericht/vanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout",
+                    "publishedDate": "15/12/2026 11:53"
+                },
+                {
+                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108921420/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
+                    "publishedDate": "15/12/2026 23:29"
+                },
+                {
+                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Regio | BN DeStem.nl",
+                    "source": "bndestem.nl",
+                    "link": "https://www.bndestem.nl/oosterhout/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs~aede0011/",
+                    "publishedDate": "15/12/2026 16:59"
+                },
+                {
+                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915654/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
+                    "publishedDate": "15/12/2026 14:08"
+                },
+                {
+                    "title": "WIJS!Breda biedt vanaf januari hulp aan gezinnen in heel Breda - Omroep Brabant",
+                    "source": "omroepbrabant.nl",
+                    "link": "https://www.omroepbrabant.nl/nieuws/6039016/wijsbreda-biedt-vanaf-januari-hulp-aan-gezinnen-in-heel-breda",
+                    "publishedDate": "15/12/2026 16:20"
+                },
+                {
+                    "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
+                    "source": "ad.nl",
+                    "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
+                    "publishedDate": "15/12/2026 15:28"
+                },
+                {
+                    "title": "Moerdijk stelt nieuwe regels voor jeugdhulp vast - Omroep Brabant",
+                    "source": "omroepbrabant.nl",
+                    "link": "https://www.omroepbrabant.nl/nieuws/6038878/moerdijk-stelt-nieuwe-regels-voor-jeugdhulp-vast",
+                    "publishedDate": "15/12/2026 14:19"
+                },
+                {
+                    "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
+                    "source": "drimble.nl",
+                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915473/jeugdhulp-bij-wijs-oosterhout.html",
+                    "publishedDate": "15/12/2026 13:44"
+                },
+                {
+                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
+                    "source": "breda.nl",
+                    "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
+                    "publishedDate": "15/12/2026 13:28"
+                },
+                {
+                    "title": "Jeugdhulp vanaf 2027 dichter bij huis: 'Niet meer van het kastje naar de muur' - Het Kontakt",
+                    "source": "hetkontakt.nl",
+                    "link": "https://www.hetkontakt.nl/altena/nieuws/489281/jeugdhulp-vanaf-2027-dichter-bij-huis-niet-meer-van-het-kastje-naar-de-muur",
+                    "publishedDate": "15/12/2026 12:27"
+                },
+                {
+                    "title": "Geertruidenberg brengt ondersteuning dichter bij gezinnen",
+                    "source": "geertruidenberg.nieuws.nl",
+                    "link": "https://geertruidenberg.nieuws.nl/gemeente/geertruidenberg-brengt-ondersteuning-dichter-bij-gezinnen",
+                    "publishedDate": "15/12/2026 12:19"
+                },
+                {
+                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders voor jeugdhulp terecht bij WIJS! Altena",
+                    "source": "digitaalburg.com",
+                    "link": "https://www.digitaalburg.com/rn02/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-voor-jeugdhulp-terecht-bij-wijs-altena/",
+                    "publishedDate": "15/12/2026 11:33"
+                }
+            ],
+            "belangrijkheid": 1
         },
         {
             "title": "Een arts in een baan om de aarde kan veel betekenen voor pati\u00ebnten thuis - NRC",
@@ -604,66 +680,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Ga naar:Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout | Breda - Drimble",
-            "link": "https://drimble.nl/regio/noord-brabant/breda/108922979/ga-naarvanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout.html",
-            "publishedDate": "16/12/2026 00:13",
-            "source": "ad.nl, bndestem.nl, breda.nl, drimble.nl, omroepbrabant.nl, oosterhout.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 9,
-            "extra_bronnen": [
-                {
-                    "title": "Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout",
-                    "source": "oosterhout.nl",
-                    "link": "https://www.oosterhout.nl/nieuws/nieuwsberichten/nieuwsbericht/vanaf-1-januari-2027-jeugdhulp-via-wijs-oosterhout",
-                    "publishedDate": "15/12/2026 11:53"
-                },
-                {
-                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/breda/108921420/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
-                    "publishedDate": "15/12/2026 23:29"
-                },
-                {
-                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Regio | BN DeStem.nl",
-                    "source": "bndestem.nl",
-                    "link": "https://www.bndestem.nl/oosterhout/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs~aede0011/",
-                    "publishedDate": "15/12/2026 16:59"
-                },
-                {
-                    "title": "Jeugdhulp in Oosterhout loopt vanaf januari via WIJS! | Breda - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915654/jeugdhulp-in-oosterhout-loopt-vanaf-januari-via-wijs.html",
-                    "publishedDate": "15/12/2026 14:08"
-                },
-                {
-                    "title": "WIJS!Breda biedt vanaf januari hulp aan gezinnen in heel Breda - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6039016/wijsbreda-biedt-vanaf-januari-hulp-aan-gezinnen-in-heel-breda",
-                    "publishedDate": "15/12/2026 16:20"
-                },
-                {
-                    "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
-                    "publishedDate": "15/12/2026 15:28"
-                },
-                {
-                    "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
-                    "source": "drimble.nl",
-                    "link": "https://drimble.nl/regio/noord-brabant/breda/108915473/jeugdhulp-bij-wijs-oosterhout.html",
-                    "publishedDate": "15/12/2026 13:44"
-                },
-                {
-                    "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders in heel Breda voor ondersteuning ...",
-                    "source": "breda.nl",
-                    "link": "https://www.breda.nl/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-heel-breda-voor-ondersteuning-terecht-bij-wijsbreda",
-                    "publishedDate": "15/12/2026 13:28"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Zorgverzekeraars zien geen heil in meerjarige zorgpolis - ESB.nu",
             "link": "https://esb.nu/zorgverzekeraars-zien-geen-heil-in-meerjarige-zorgpolis/",
             "publishedDate": "16/12/2026 00:12",
@@ -872,18 +888,11 @@
             "title": "Inspectietoezicht bij GGz Centraal uit Amersfoort stopt, maar zorg moet nog altijd beter - AD",
             "link": "https://www.ad.nl/amersfoort/inspectietoezicht-bij-ggz-centraal-uit-amersfoort-stopt-maar-zorg-moet-nog-altijd-beter~a07936cc/",
             "publishedDate": "15/12/2026 20:21",
-            "source": "ad.nl, igj.nl",
+            "source": "ad.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Einde verscherpt toezicht voor GGz Centraal, afdeling Kastanjehof G/H in Amersfoort",
-                    "source": "igj.nl",
-                    "link": "https://www.igj.nl/actueel/nieuws/2026/12/14/einde-verscherpt-toezicht-voor-ggz-centraal-afdeling-kastanjehof-g-h-in-amersfoort",
-                    "publishedDate": "14/12/2026 11:32"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -1148,6 +1157,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+            "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+            "publishedDate": "15/12/2026 18:01",
+            "source": "hartstichting.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Meerdere factoren spelen bij keuze rentevaste periode - VVP online -",
             "link": "https://vvponline.nl/nieuws/meerdere-factoren-spelen-bij-keuze-rentevaste-periode/",
             "publishedDate": "15/12/2026 17:32",
@@ -1371,6 +1391,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
+            "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
+            "publishedDate": "15/12/2026 16:14",
+            "source": "twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Campagne 'Wanneer belt u de huisartsenspoedpost?' gestart - Ede.nieuws.nl",
             "link": "https://ede.nieuws.nl/nieuws/campagne-wanneer-belt-u-de-huisartsenspoedpost-gestart",
             "publishedDate": "15/12/2026 16:05",
@@ -1573,17 +1604,6 @@
                     "publishedDate": "15/12/2026 14:19"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Moerdijk stelt nieuwe regels voor jeugdhulp vast - Omroep Brabant",
-            "link": "https://www.omroepbrabant.nl/nieuws/6038878/moerdijk-stelt-nieuwe-regels-voor-jeugdhulp-vast",
-            "publishedDate": "15/12/2026 14:19",
-            "source": "omroepbrabant.nl",
-            "category": "Regionale Media",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1807,17 +1827,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Jeugdhulp vanaf 2027 dichter bij huis: 'Niet meer van het kastje naar de muur' - Het Kontakt",
-            "link": "https://www.hetkontakt.nl/altena/nieuws/489281/jeugdhulp-vanaf-2027-dichter-bij-huis-niet-meer-van-het-kastje-naar-de-muur",
-            "publishedDate": "15/12/2026 12:27",
-            "source": "hetkontakt.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 1
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Verkenning naar een toekomstige organisatie van de kinderpalliatieve zorg",
             "link": "https://open.overheid.nl/details/05286a92-75c0-40d6-accc-1f543ebaefe3",
             "publishedDate": "15/12/2026 12:23",
@@ -1839,17 +1848,6 @@
                     "publishedDate": "15/12/2026 12:23"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Geertruidenberg brengt ondersteuning dichter bij gezinnen",
-            "link": "https://geertruidenberg.nieuws.nl/gemeente/geertruidenberg-brengt-ondersteuning-dichter-bij-gezinnen",
-            "publishedDate": "15/12/2026 12:19",
-            "source": "geertruidenberg.nieuws.nl",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1955,30 +1953,37 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vanaf 1 januari kunnen kinderen, jongeren en ouders voor jeugdhulp terecht bij WIJS! Altena",
-            "link": "https://www.digitaalburg.com/rn02/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-voor-jeugdhulp-terecht-bij-wijs-altena/",
-            "publishedDate": "15/12/2026 11:33",
-            "source": "digitaalburg.com",
-            "category": "Overig",
-            "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Appreciatie moties",
             "link": "https://open.overheid.nl/details/f7066140-a8f2-4d02-9f38-9e3c86c745a3",
             "publishedDate": "15/12/2026 11:32",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Appreciatie moties",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/d7d6d1d7-935d-48ff-819a-f400c027fb4e",
                     "publishedDate": "15/12/2026 11:32"
+                },
+                {
+                    "title": "Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8ab127a3-faad-4026-9d62-9b8480911db6",
+                    "publishedDate": "14/12/2026 10:39"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9492ee10-3f6b-4819-88ce-ec2546b2f694",
+                    "publishedDate": "14/12/2026 10:35"
+                },
+                {
+                    "title": "Advies Programma Fundament onder IV en Toezicht",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8e77b7bd-bd14-41e1-aab4-ce3835d5a931",
+                    "publishedDate": "14/12/2026 10:35"
                 }
             ],
             "belangrijkheid": 0
@@ -2735,6 +2740,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Einde verscherpt toezicht voor GGz Centraal, afdeling Kastanjehof G/H in Amersfoort",
+            "link": "https://www.igj.nl/actueel/nieuws/2026/12/14/einde-verscherpt-toezicht-voor-ggz-centraal-afdeling-kastanjehof-g-h-in-amersfoort",
+            "publishedDate": "14/12/2026 11:32",
+            "source": "igj.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "IGJ Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "[FNV] Kinderopvang verdient echte waardering",
             "link": "https://www.fnv.nl/nieuwsbericht/sectornieuws/zorg-welzijn/2026/12/kinderopvang-verdient-echte-waardering",
             "publishedDate": "14/12/2026 11:26",
@@ -2743,30 +2759,6 @@
             "feed_label": "FNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
-            "link": "https://open.overheid.nl/details/8ab127a3-faad-4026-9d62-9b8480911db6",
-            "publishedDate": "14/12/2026 10:39",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9492ee10-3f6b-4819-88ce-ec2546b2f694",
-                    "publishedDate": "14/12/2026 10:35"
-                },
-                {
-                    "title": "Advies Programma Fundament onder IV en Toezicht",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/8e77b7bd-bd14-41e1-aab4-ce3835d5a931",
-                    "publishedDate": "14/12/2026 10:35"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
