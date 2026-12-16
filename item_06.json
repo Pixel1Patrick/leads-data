@@ -1,9 +1,37 @@
 {
-  "bijgewerkt_op": "16-12-2026 09:14",
+  "bijgewerkt_op": "16-12-2026 11:06",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
-  "aantal_kleine_punten": 3,
+  "aantal_kleine_punten": 4,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/de-meerjarige-polis-zorgverzekeraars-willen-er-niet-aan/",
+      "title": "De meerjarige polis? Zorgverzekeraars willen er niet aan",
+      "author": "Suzanne Bremmers",
+      "pub_datum": "16-12-2026 10:58",
+      "pub_ts": 1797415125,
+      "woorden": 433,
+      "oordeel": "Kleine punten",
+      "samenvatting": "Het artikel is inhoudelijk sterk en helder geschreven, maar bevat een kleine stijlonvolkomenheid met een dubbele 'bovendien' en een ontbrekende spatie bij een gedachtenstreepje.",
+      "bevindingen": [
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "markt- gevraagd",
+          "uitleg": "Er ontbreekt een spatie na het gedachtenstreepje voor de sluitende haak/spatie.",
+          "suggestie": "markt – gevraagd"
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Bovendien past een meerjarige polis... Bovendien hoeven ze dan niet...",
+          "uitleg": "Het woord 'bovendien' wordt in opeenvolgende alinea's achter elkaar gebruikt, wat storend leest.",
+          "suggestie": "Vervang de tweede 'Bovendien' door bijvoorbeeld 'Daarnaast'."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T10:06:39.923696+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/ggd-friesland-annuleert-soa-testafspraken-om-mogelijk-datalek/",
       "title": "GGD Friesland annuleert soa-testafspraken om mogelijk datalek",
@@ -222,19 +250,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-15T15:30:33.787128+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/rivm-veel-onduidelijk-over-impact-pfas-verbod-op-medische-producten/",
-      "title": "RIVM: veel onduidelijk over impact pfas-verbod op medische producten",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "15-12-2026 11:08",
-      "pub_ts": 1797329287,
-      "woorden": 331,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, taalkundig sterk en goed opgebouwd volgens de Skipr-journalistieke standaarden. Er zijn geen harde fouten of storende stijlfouten aangetroffen.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T14:42:08.153983+00:00"
     }
   ]
 }
