@@ -47,8 +47,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Besluit Inspectie Gezondheidszorg en Jeugd van 10 december 2026, kenmerk 2026-3219684/IT2113471, houdende de verlenging van de verleende vrijstelling voor het afleveren van een geneesmiddel zonder handelsvergunning in Nederland vanwege een tekort aan Haloperidol CF 1 mg (RVG 55776) en Haloperidol CF 5 mg (RVG 55601)",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/oep-ob-745fb74531ff2da1faa11be6aff151b19a54e37c_1",
+                    "publishedDate": "14/12/2026 18:02"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -66,10 +73,10 @@
             "title": "Griepgolf in Nederland eerder begonnen dan in voorgaande jaren",
             "link": "https://nos.nl/l/2644204",
             "publishedDate": "16/12/2026 17:53",
-            "source": "ad.nl, bd.nl, ed.nl, leidschdagblad.nl, metronieuws.nl, noordhollandsdagblad.nl, nos.nl, nu.nl, telegraaf.nl",
+            "source": "ad.nl, bd.nl, ed.nl, gva.be, leidschdagblad.nl, metronieuws.nl, nos.nl, nu.nl, telegraaf.nl",
             "category": "Landelijke Media",
             "feed_label": "NOS",
-            "duplicate_count": 12,
+            "duplicate_count": 11,
             "extra_bronnen": [
                 {
                     "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren - Metro Nieuws",
@@ -114,10 +121,10 @@
                     "publishedDate": "16/12/2026 16:25"
                 },
                 {
-                    "title": "Landelijk grijpen de luchtweginfecties en virussen om zich heen, maar ... - Noordhollands Dagblad",
-                    "source": "noordhollandsdagblad.nl",
-                    "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/landelijk-grijpen-de-luchtweginfecties-en-virussen-om-zich-heen-maar-verzorgingshuizen-nemen-nog-geen-extra-maatregelen/165799388.html",
-                    "publishedDate": "16/12/2026 16:57"
+                    "title": "Sciensano: griepepidemie is officieel begonnen - GVA",
+                    "source": "gva.be",
+                    "link": "https://www.gva.be/binnenland/sciensano-griepepidemie-is-officieel-begonnen/166278646.html",
+                    "publishedDate": "16/12/2026 17:05"
                 },
                 {
                     "title": "Griepgolf komt deze winter vroeg: relatief veel mensen met klachten | Gezondheid | NU.nl",
@@ -169,19 +176,31 @@
             "belangrijkheid": 0
         },
         {
-            "title": "College heeft geen zicht op Purmerendse jongeren die lang wachten op jeugdhulp",
-            "link": "https://groot-waterland.nl/2026/12/16/college-heeft-geen-zicht-op-purmerendse-jongeren-die-lang-wachten-op-jeugdhulp/",
+            "title": "Steeds meer onbenutte capaciteit in de gesloten jeugdhulp",
+            "link": "https://www.nza.nl/actueel/nieuws/2026/12/14/steeds-meer-onbenutte-capaciteit-in-de-gesloten-jeugdhulp",
             "publishedDate": "16/12/2026 17:09",
-            "source": "groot-waterland.nl, regiopurmerend.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert Jeugdhulp",
-            "duplicate_count": 3,
+            "source": "binnenlandsbestuur.nl, ggznieuws.nl, groot-waterland.nl, nza.nl",
+            "category": "Toezichthouders/Instituten",
+            "feed_label": "NZa Nieuws",
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
-                    "title": "Zorgfraude: Twee ontslagen bij Purmerendse zorginstelling na onderzoek naar urendeclaraties",
-                    "source": "regiopurmerend.nl",
-                    "link": "https://regiopurmerend.nl/zorgfraude-twee-ontslagen-bij-purmerendse-zorginstelling-na-onderzoek-naar-urendeclaraties/",
-                    "publishedDate": "15/12/2026 18:45"
+                    "title": "College heeft geen zicht op Purmerendse jongeren die lang wachten op jeugdhulp",
+                    "source": "groot-waterland.nl",
+                    "link": "https://groot-waterland.nl/2026/12/16/college-heeft-geen-zicht-op-purmerendse-jongeren-die-lang-wachten-op-jeugdhulp/",
+                    "publishedDate": "16/12/2026 17:09"
+                },
+                {
+                    "title": "Leegstand in gesloten jeugdhulp neemt verder toe, meer vraag naar alternatieven",
+                    "source": "binnenlandsbestuur.nl",
+                    "link": "https://www.binnenlandsbestuur.nl/sociaal/leegstand-in-gesloten-jeugdhulp-neemt-verder-toe",
+                    "publishedDate": "16/12/2026 13:00"
+                },
+                {
+                    "title": "NZa: steeds meer onbenutte capaciteit in de gesloten jeugdhulp - - GGZ nieuws",
+                    "source": "ggznieuws.nl",
+                    "link": "https://www.ggznieuws.nl/nza-steeds-meer-onbenutte-capaciteit-in-de-gesloten-jeugdhulp/",
+                    "publishedDate": "15/12/2026 07:02"
                 }
             ],
             "belangrijkheid": 0
@@ -190,12 +209,42 @@
             "title": "Zorgverzekering 2027: 1 op 6 65-plussers stapt over - Welingelichte Kringen",
             "link": "https://www.welingelichtekringen.nl/samenleving/ben-je-65-plus-en-zit-je-al-jaren-bij-dezelfde-zorgverzekeraar-een-op-de-zes-leeftijdsgenoten-stapt-nu-over-en-het-pre",
             "publishedDate": "16/12/2026 17:09",
-            "source": "welingelichtekringen.nl",
+            "source": "longfonds.nl, patientenfederatie.nl, vvponline.nl, welingelichtekringen.nl",
             "category": "Overig",
             "feed_label": "Google Alert Zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "Zorgverzekering 2027: wat verandert er? - Longfonds",
+                    "source": "longfonds.nl",
+                    "link": "https://www.longfonds.nl/nieuws/zorgverzekering-2027-wat-verandert-er",
+                    "publishedDate": "15/12/2026 16:28"
+                },
+                {
+                    "title": "Drie procent stapt over op andere zorgverzekeraar - VVP online -",
+                    "source": "vvponline.nl",
+                    "link": "https://vvponline.nl/nieuws/drie-procent-stapt-over-op-andere-zorgverzekeraar/",
+                    "publishedDate": "15/12/2026 14:56"
+                },
+                {
+                    "title": "Je zorgverzekering kiezen: 'Denk niet te snel dat overstappen voor\u2026",
+                    "source": "patientenfederatie.nl",
+                    "link": "https://www.patientenfederatie.nl/ervaringen/je-zorgverzekering-kiezen-denk-niet-te-snel-dat-overstappen-voor-jou-niet-kan",
+                    "publishedDate": "15/12/2026 00:11"
+                }
+            ],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Landelijk grijpen de luchtweginfecties en virussen om zich heen, maar ... - Noordhollands Dagblad",
+            "link": "https://www.noordhollandsdagblad.nl/regio/zaanstreek-waterland/waterland/landelijk-grijpen-de-luchtweginfecties-en-virussen-om-zich-heen-maar-verzorgingshuizen-nemen-nog-geen-extra-maatregelen/165799388.html",
+            "publishedDate": "16/12/2026 16:57",
+            "source": "noordhollandsdagblad.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert huisarts",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "GGD-systeem voor soa-testen op veel locaties sinds vrijdag offline na mogelijke hack",
@@ -321,6 +370,48 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Anders Geraardsbergen vraagt aanpak van leegstaande assistentiewoningen en kamers",
+            "link": "https://radiomig.be/streeknieuws/anders-geraardsbergen-vraagt-aanpak-van-leegstaande-assistentiewoningen-en-kamers/",
+            "publishedDate": "16/12/2026 16:13",
+            "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
+            "category": "Overig",
+            "feed_label": "Googl Alert Ziekenhuizen",
+            "duplicate_count": 6,
+            "extra_bronnen": [
+                {
+                    "title": "Zottegem selecteert vzw De Bron als kandidaat voor samenwerking rond woonzorgcentrum Egmont",
+                    "source": "radiomig.be",
+                    "link": "https://radiomig.be/streeknieuws/zottegem-selecteert-vzw-de-bron-als-kandidaat-voor-samenwerking-rond-woonzorgcentrum-egmont/",
+                    "publishedDate": "16/12/2026 08:00"
+                },
+                {
+                    "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
+                    "publishedDate": "15/12/2026 21:34"
+                },
+                {
+                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+                    "publishedDate": "15/12/2026 20:24"
+                },
+                {
+                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:24"
+                },
+                {
+                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:08"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Verslavingskliniek Brasami heeft jongerenafdeling gesloten en behandelt geen vrouwen",
             "link": "https://www.curacao.nu/nieuws/gezondheidszorg/99919/verslavingskliniek-brasami-heeft-jongerenafdeling-gesloten-en-behandelt-geen-vrouwen",
             "publishedDate": "16/12/2026 16:09",
@@ -388,18 +479,11 @@
             "title": "Reistijd naar dichtstbijzijnde ziekenhuis in Zevenaar kost gemiddeld 6 minuten",
             "link": "https://zevenaar.nieuws.nl/nieuws/reistijd-naar-dichtstbijzijnde-ziekenhuis-in-zevenaar-kost-gemiddeld-6-minuten",
             "publishedDate": "16/12/2026 16:04",
-            "source": "wza.nl, zevenaar.nieuws.nl",
+            "source": "zevenaar.nieuws.nl",
             "category": "Overig",
             "feed_label": "Google Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Extra begeleiding na een CVA met thuismetenapp - Wilhelmina Ziekenhuis Assen",
-                    "source": "wza.nl",
-                    "link": "https://www.wza.nl/actueel/nieuws/extra-begeleiding-na-een-cva-met-thuismetenapp",
-                    "publishedDate": "16/12/2026 15:47"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -414,14 +498,27 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Nederlands enige legale medicinale cannabisteler is failliet: \u2018De overheid dondert ons gewoon in de vuilnisbak\u2019",
-            "link": "https://fd.nl/samenleving/1622073/nederlands-enige-legale-teler-van-medicinale-cannabis-is-failliet-de-overheid-dondert-ons-gewoon-in-de-vuilnisbak",
+            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Ontwikkelingen Medicinale Cannabis",
+            "link": "https://open.overheid.nl/details/b44d87bb-a8dd-4164-9e91-3b65b4904a77",
             "publishedDate": "16/12/2026 16:00",
-            "source": "fd.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Financieele Dagblad",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "source": "fd.nl, open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Nederlands enige legale medicinale cannabisteler is failliet: \u2018De overheid dondert ons gewoon in de vuilnisbak\u2019",
+                    "source": "fd.nl",
+                    "link": "https://fd.nl/samenleving/1622073/nederlands-enige-legale-teler-van-medicinale-cannabis-is-failliet-de-overheid-dondert-ons-gewoon-in-de-vuilnisbak",
+                    "publishedDate": "16/12/2026 16:00"
+                },
+                {
+                    "title": "Kamerbrief over Ontwikkelingen Medicinale Cannabis",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3e6301ca-563b-434c-a5f4-9457ec60228e",
+                    "publishedDate": "14/12/2026 18:10"
+                }
+            ],
             "belangrijkheid": 1
         },
         {
@@ -431,37 +528,50 @@
             "source": "nivel.nl",
             "category": "Overig",
             "feed_label": "Google Alert huisarts",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Infographic: Steeds vaker voor de overgang naar de huisarts. - Nivel",
+                    "source": "nivel.nl",
+                    "link": "https://www.nivel.nl/nl/publicatie/infographic-steeds-vaker-voor-de-overgang-naar-de-huisarts",
+                    "publishedDate": "16/12/2026 15:49"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
             "title": "Zorgvoorziening Cliniques de l'Europe - Europa Ziekenhuizen - CoBRHA Viewer",
             "link": "https://publiek.departementzorg.be/Cobrha/Institutions/Institution/WVG_VAZG/206347",
             "publishedDate": "16/12/2026 15:59",
-            "source": "mediquality.net, publiek.departementzorg.be",
+            "source": "publiek.departementzorg.be",
             "category": "Overig",
             "feed_label": "Googl Alert Ziekenhuizen",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "H.U.B., UMC Sint-Pieters en IZZ: groen licht voor ziekenhuisfusie - MediQuality",
-                    "source": "mediquality.net",
-                    "link": "https://www.mediquality.net/nl/news/article/32086770/h-u-b-umc-sint-pieters-en-izz-groen-licht-voor-ziekenhuisfusie",
-                    "publishedDate": "15/12/2026 18:16"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
             "title": "Hersenstichting investeert \u20ac 1,2 miljoen in DepressieNet voor betere depressiezorg",
             "link": "https://www.hersenstichting.nl/nieuws/hersenstichting-investeert-in-depressienet-voor-betere-depressiezorg/",
             "publishedDate": "16/12/2026 15:59",
-            "source": "hersenstichting.nl",
+            "source": "hartstichting.nl, hersenstichting.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Google Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 4,
+            "extra_bronnen": [
+                {
+                    "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
+                    "source": "zorgkrant.nl",
+                    "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
+                    "publishedDate": "16/12/2026 10:16"
+                },
+                {
+                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+                    "source": "hartstichting.nl",
+                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+                    "publishedDate": "15/12/2026 18:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -483,10 +593,10 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Infographic: Steeds vaker voor de overgang naar de huisarts. - Nivel",
-            "link": "https://www.nivel.nl/nl/publicatie/infographic-steeds-vaker-voor-de-overgang-naar-de-huisarts",
+            "title": "Drenthe helpt zorgverleners met \u20ac 5 miljoen voor geschikte praktijkruimtes",
+            "link": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2027/december/drenthe-helpt-zorgverleners-5-miljoen/",
             "publishedDate": "16/12/2026 15:49",
-            "source": "nivel.nl",
+            "source": "provincie.drenthe.nl",
             "category": "Overig",
             "feed_label": "Google Alert huisarts",
             "duplicate_count": 1,
@@ -494,12 +604,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Drenthe helpt zorgverleners met \u20ac 5 miljoen voor geschikte praktijkruimtes",
-            "link": "https://www.provincie.drenthe.nl/actueel/nieuwsberichten/2027/december/drenthe-helpt-zorgverleners-5-miljoen/",
-            "publishedDate": "16/12/2026 15:49",
-            "source": "provincie.drenthe.nl",
+            "title": "Extra begeleiding na een CVA met thuismetenapp - Wilhelmina Ziekenhuis Assen",
+            "link": "https://www.wza.nl/actueel/nieuws/extra-begeleiding-na-een-cva-met-thuismetenapp",
+            "publishedDate": "16/12/2026 15:47",
+            "source": "wza.nl",
             "category": "Overig",
-            "feed_label": "Google Alert huisarts",
+            "feed_label": "Google Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -599,39 +709,14 @@
             "belangrijkheid": 1
         },
         {
-            "title": "Steeds meer onbenutte capaciteit in de gesloten jeugdhulp",
-            "link": "https://www.nza.nl/actueel/nieuws/2026/12/14/steeds-meer-onbenutte-capaciteit-in-de-gesloten-jeugdhulp",
+            "title": "Steenwijkerland tegen eigen bijdrage voor jeugdzorg: slecht plan | Steenwijker Courant",
+            "link": "https://www.steenwijkercourant.nl/steenwijkerland/steenwijkerland-eigen-bijdrage-vragen-voor-jeugdzorg-is-een-slecht-plan/166224656.html",
             "publishedDate": "16/12/2026 15:12",
-            "source": "binnenlandsbestuur.nl, ggznieuws.nl, nza.nl, steenwijkercourant.nl, streekgids.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "NZa Nieuws",
-            "duplicate_count": 8,
-            "extra_bronnen": [
-                {
-                    "title": "ACHTERHOEK \u2014 Gezinsopname blijft onderdeel van specialistische jeugdhulp in Gelderland",
-                    "source": "streekgids.nl",
-                    "link": "https://streekgids.nl/gezinsopname-blijft-onderdeel-van-specialistische-jeugdhulp-in-gelderland/",
-                    "publishedDate": "16/12/2026 14:34"
-                },
-                {
-                    "title": "Steenwijkerland tegen eigen bijdrage voor jeugdzorg: slecht plan | Steenwijker Courant",
-                    "source": "steenwijkercourant.nl",
-                    "link": "https://www.steenwijkercourant.nl/steenwijkerland/steenwijkerland-eigen-bijdrage-vragen-voor-jeugdzorg-is-een-slecht-plan/166224656.html",
-                    "publishedDate": "16/12/2026 15:12"
-                },
-                {
-                    "title": "Leegstand in gesloten jeugdhulp neemt verder toe, meer vraag naar alternatieven",
-                    "source": "binnenlandsbestuur.nl",
-                    "link": "https://www.binnenlandsbestuur.nl/sociaal/leegstand-in-gesloten-jeugdhulp-neemt-verder-toe",
-                    "publishedDate": "16/12/2026 13:00"
-                },
-                {
-                    "title": "NZa: steeds meer onbenutte capaciteit in de gesloten jeugdhulp - - GGZ nieuws",
-                    "source": "ggznieuws.nl",
-                    "link": "https://www.ggznieuws.nl/nza-steeds-meer-onbenutte-capaciteit-in-de-gesloten-jeugdhulp/",
-                    "publishedDate": "15/12/2026 07:02"
-                }
-            ],
+            "source": "steenwijkercourant.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert Jeugdzorg",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -641,13 +726,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief met reactie op brief over menselijkheid en financi\u00eble steun Stichting Muk tegen Kinderdementie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/f8c7ab1c-a572-4560-bdb4-32b8362e885d",
                     "publishedDate": "16/12/2026 15:12"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op brief over ouderenzorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f2ae976b-63c4-48f4-b377-2828c0e501f0",
+                    "publishedDate": "15/12/2026 12:42"
+                },
+                {
+                    "title": "Kamerbrief met reactie op brief over ouderenzorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/b673948a-5258-4f23-921f-bc1b97a9fd89",
+                    "publishedDate": "15/12/2026 12:42"
                 }
             ],
             "belangrijkheid": 0
@@ -670,13 +767,25 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief met reactie op brief over kosten bij uitgifte medicijnen, terhandstelling met begeleidingsgesprek",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/a1e39459-17b8-41c3-ae22-e360bca00eea",
                     "publishedDate": "16/12/2026 14:57"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamervragen over het bericht 'Apothekers voeren campagne tegen inkoopbeleid zorgverzekeraars'",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/2572477b-2a24-4818-9b15-b504ca0461f3",
+                    "publishedDate": "14/12/2026 15:09"
+                },
+                {
+                    "title": "[WOO] Antwoorden op Kamervragen over het bericht 'Apothekers voeren campagne tegen inkoopbeleid zorgverzekeraars'",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/2ec34b62-995c-4f48-a1f1-f15e593a61ba",
+                    "publishedDate": "14/12/2026 15:09"
                 }
             ],
             "belangrijkheid": 0
@@ -689,6 +798,17 @@
             "category": "Overig",
             "feed_label": "Google Alert huisarts",
             "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "ACHTERHOEK \u2014 Gezinsopname blijft onderdeel van specialistische jeugdhulp in Gelderland",
+            "link": "https://streekgids.nl/gezinsopname-blijft-onderdeel-van-specialistische-jeugdhulp-in-gelderland/",
+            "publishedDate": "16/12/2026 14:34",
+            "source": "streekgids.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert Geestelijke gezondheidszorg",
+            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -740,19 +860,12 @@
             "title": "Praktijktest onderzoekt inloggen met NL Wallet in de zorg - ICT&amp;health",
             "link": "https://www.icthealth.nl/nieuws/praktijktest-onderzoekt-inloggen-met-nl-wallet-in-de-zorg",
             "publishedDate": "16/12/2026 14:07",
-            "source": "icthealth.nl, research-portal.uu.nl",
+            "source": "icthealth.nl",
             "category": "Overig",
             "feed_label": "Google Alert Zorgorganisatie",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "'Amerikanen kunnen meelezen in data van onze ziekenhuizen' - Utrecht University",
-                    "source": "research-portal.uu.nl",
-                    "link": "https://research-portal.uu.nl/en/clippings/amerikanen-kunnen-meelezen-in-data-van-onze-ziekenhuizen/",
-                    "publishedDate": "16/12/2026 10:40"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Ontregelen: Bewust bekwaam en werkplekleren voor minder administratie en meer werkplezier | NVZ",
@@ -761,15 +874,8 @@
             "source": "nvz-ziekenhuizen.nl",
             "category": "Brancheverenigingen",
             "feed_label": "Googl Alert Ziekenhuizen",
-            "duplicate_count": 5,
-            "extra_bronnen": [
-                {
-                    "title": "Laat zorgprofessionals zorgen en robots bezorgen",
-                    "source": "nvz-ziekenhuizen.nl",
-                    "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/laat-zorgprofessionals-zorgen-en-robots-bezorgen",
-                    "publishedDate": "16/12/2026 13:59"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -784,27 +890,25 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Laat zorgprofessionals zorgen en robots bezorgen",
+            "link": "https://nvz-ziekenhuizen.nl/actualiteit-en-opinie/laat-zorgprofessionals-zorgen-en-robots-bezorgen",
+            "publishedDate": "16/12/2026 13:59",
+            "source": "nvz-ziekenhuizen.nl",
+            "category": "Brancheverenigingen",
+            "feed_label": "NVZ Nieuws",
+            "duplicate_count": 3,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zeven ggz-praktijken failliet: waarom volle agenda's niet genoeg zijn | Leeuwarder Courant",
             "link": "https://www.lc.nl/regio/friesland/leeuwarden/een-volle-agenda-en-toch-failliet-zeven-failliete-ggz-praktijken-op-een-rij/166167367.html",
             "publishedDate": "16/12/2026 13:57",
-            "source": "faillissementsdossier.nl, lc.nl, twentefm.nl",
+            "source": "lc.nl",
             "category": "Regionale Media",
             "feed_label": "Google Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Enschede schrijft ruim \u20ac1 miljoen af, grootste deel door failliete zorginstelling",
-                    "source": "faillissementsdossier.nl",
-                    "link": "https://www.faillissementsdossier.nl/nieuws/35503/enschede-schrijft-ruim-1-miljoen-af-grootste-deel-door-failliete-zorginstelling",
-                    "publishedDate": "16/12/2026 10:36"
-                },
-                {
-                    "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
-                    "publishedDate": "15/12/2026 16:14"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -852,33 +956,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Leerlingen waarschuwen docenten dat er brand is op dak naastgelegen zorginstelling in Hengelo",
-            "link": "https://www.tubantia.nl/hengelo/leerlingen-waarschuwen-docenten-dat-er-brand-is-op-dak-naastgelegen-zorginstelling-in-hengelo~a99f0f28/",
+            "title": "Grote brand op dak van zorginstelling; brandweer schaalt groot op | 112 Nieuws Nederland",
+            "link": "https://112nieuws.net/2026/12/16/grote-brand-op-dak-van-zorginstelling-brandweer-schaalt-groot-op/",
             "publishedDate": "16/12/2026 13:34",
-            "source": "112nieuws.net, cedarnews.net, tubantia.nl, twentefm.nl",
-            "category": "Regionale Media",
+            "source": "112nieuws.net",
+            "category": "Overig",
             "feed_label": "Google Alert zorginstelling",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Brand bij zorginstelling in Hengelo: naastgelegen basisschool tijdelijk ontruimd",
-                    "source": "cedarnews.net",
-                    "link": "https://cedarnews.net/nederlands/1291484/brand-zorginstelling-hengelo-naastgelegen-basisschool-tijdelijk-ontruimd/",
-                    "publishedDate": "16/12/2026 13:21"
-                },
-                {
-                    "title": "Brand bij zorginstelling in Hengelo: naastgelegen basisschool tijdelijk ontruimd - 1Twente",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6479917/brand-bij-zorginstelling-in-hengelo-naastgelegen-basisschool-tijdelijk-ontruimd-",
-                    "publishedDate": "16/12/2026 13:16"
-                },
-                {
-                    "title": "Grote brand op dak van zorginstelling; brandweer schaalt groot op | 112 Nieuws Nederland",
-                    "source": "112nieuws.net",
-                    "link": "https://112nieuws.net/2026/12/16/grote-brand-op-dak-van-zorginstelling-brandweer-schaalt-groot-op/",
-                    "publishedDate": "16/12/2026 13:34"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 1
         },
         {
@@ -901,6 +986,24 @@
             "feed_label": "Google Alert Ziekenhuis",
             "duplicate_count": 1,
             "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Brand bij zorginstelling in Hengelo: naastgelegen basisschool tijdelijk ontruimd",
+            "link": "https://cedarnews.net/nederlands/1291484/brand-zorginstelling-hengelo-naastgelegen-basisschool-tijdelijk-ontruimd/",
+            "publishedDate": "16/12/2026 13:21",
+            "source": "cedarnews.net, twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert zorginstelling",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Brand bij zorginstelling in Hengelo: naastgelegen basisschool tijdelijk ontruimd - 1Twente",
+                    "source": "twentefm.nl",
+                    "link": "https://www.twentefm.nl/artikel/6479917/brand-bij-zorginstelling-in-hengelo-naastgelegen-basisschool-tijdelijk-ontruimd-",
+                    "publishedDate": "16/12/2026 13:16"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -933,13 +1036,24 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Leerlingen waarschuwen docenten dat er brand is op dak naastgelegen zorginstelling in Hengelo",
+            "link": "https://www.tubantia.nl/hengelo/leerlingen-waarschuwen-docenten-dat-er-brand-is-op-dak-naastgelegen-zorginstelling-in-hengelo~a99f0f28/",
+            "publishedDate": "16/12/2026 13:12",
+            "source": "tubantia.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "[Beslisnota] Beslisnota bij Aanbiedingsbrief Informatiekaart Zorgverzekeringen 2027",
             "link": "https://open.overheid.nl/details/e1b5e818-b0ec-486e-95a2-71b9a585c367",
             "publishedDate": "16/12/2026 13:07",
-            "source": "open.overheid.nl",
+            "source": "lc.nl, open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Informatiekaart Zorgverzekeringen 2027",
@@ -952,6 +1066,12 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/c1f1de61-1aa0-408e-aa88-f021d1b5019f",
                     "publishedDate": "16/12/2026 13:07"
+                },
+                {
+                    "title": "Zet grote Friese spaarpot slim in: help de zorg - Leeuwarder Courant",
+                    "source": "lc.nl",
+                    "link": "https://www.lc.nl/opinie/commentaar/de-reserves-van-provincie-fryslan-kunnen-boven-1-miljard-euro-uitkomen-terwijl-zorg-vastloopt-leen-een-deel-van-dit-geld-uit-zodat-je-de-psychische-zorg-jeugdzorg-en-opvang-van-daklozen-kunt-uitbreiden/166163491.html",
+                    "publishedDate": "16/12/2026 10:56"
                 }
             ],
             "belangrijkheid": 0
@@ -963,7 +1083,7 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[Beslisnota] Beslisnota bij Kamerbrief inzake Aanbieding tweede voortgangsrapportage convenant gehoorschade en factsheet gehoorklachten onder jongeren en jongvolwassen",
@@ -982,22 +1102,16 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/46b6e667-7582-475f-a5c9-54249513da9f",
                     "publishedDate": "16/12/2026 13:05"
-                },
-                {
-                    "title": "Condoomgebruik onder jongeren ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
-                    "publishedDate": "15/12/2026 10:28"
                 }
             ],
             "belangrijkheid": 0
         },
         {
-            "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
-            "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
+            "title": "WIJS! neemt jeugdhulptaken over in Geertruidenberg - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/6039137/wijs-neemt-jeugdhulptaken-over-in-geertruidenberg",
             "publishedDate": "16/12/2026 12:59",
-            "source": "ad.nl, bndestem.nl, drimble.nl, drimmelen.nieuws.nl, omroepbrabant.nl",
-            "category": "Landelijke Media",
+            "source": "bndestem.nl, drimble.nl, drimmelen.nieuws.nl, omroepbrabant.nl, oosterhout.nieuws.nl",
+            "category": "Regionale Media",
             "feed_label": "Google Alert Jeugdhulp",
             "duplicate_count": 10,
             "extra_bronnen": [
@@ -1006,6 +1120,12 @@
                     "source": "drimmelen.nieuws.nl",
                     "link": "https://drimmelen.nieuws.nl/gemeente/vanaf-1-januari-kunnen-kinderen-jongeren-en-ouders-voor-jeugdhulp-terecht-bij-wijs-drimmelen",
                     "publishedDate": "16/12/2026 12:59"
+                },
+                {
+                    "title": "Vanaf 1 januari verandert de jeugdhulp in Oosterhout en dit betekent het voor gezinnen",
+                    "source": "oosterhout.nieuws.nl",
+                    "link": "https://oosterhout.nieuws.nl/gemeente/vanaf-1-januari-verandert-de-jeugdhulp-in-oosterhout-en-dit-betekent-het-voor-gezinnen",
+                    "publishedDate": "16/12/2026 06:56"
                 },
                 {
                     "title": "Ga naar:Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout | Breda - Drimble",
@@ -1042,12 +1162,6 @@
                     "source": "omroepbrabant.nl",
                     "link": "https://www.omroepbrabant.nl/nieuws/6039016/wijsbreda-biedt-vanaf-januari-hulp-aan-gezinnen-in-heel-breda",
                     "publishedDate": "15/12/2026 16:20"
-                },
-                {
-                    "title": "WIJS! neemt jeugdhulptaken over in Geertruidenberg - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6039137/wijs-neemt-jeugdhulptaken-over-in-geertruidenberg",
-                    "publishedDate": "16/12/2026 11:41"
                 },
                 {
                     "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
@@ -1087,37 +1201,19 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake vervolg maatregelen gunstbetoon",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/ff446a13-9e18-499a-a3da-3bdb1150df64",
                     "publishedDate": "16/12/2026 12:28"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Rapport IVM Evaluatie Transparantieregister Zorg 2025",
-            "link": "https://open.overheid.nl/details/1dcb7940-8e1e-4832-b6aa-f415c93aaf2e",
-            "publishedDate": "16/12/2026 12:28",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Technische bijlage bij eindrapport kaderwetevaluatie Zorginstituut Nederland 2020-2025",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/fd5b679e-4915-429c-a572-1668d07494dd",
-                    "publishedDate": "15/12/2026 12:15"
                 },
                 {
-                    "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "title": "Rapport IVM Evaluatie Transparantieregister Zorg 2025",
                     "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
-                    "publishedDate": "15/12/2026 12:15"
+                    "link": "https://open.overheid.nl/details/1dcb7940-8e1e-4832-b6aa-f415c93aaf2e",
+                    "publishedDate": "16/12/2026 12:28"
                 }
             ],
             "belangrijkheid": 0
@@ -1170,27 +1266,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Onderzoek naar een persoonlijkere behandeling van kanker - UMC Utrecht",
-            "link": "https://www.umcutrecht.nl/nieuws/onderzoek-naar-een-persoonlijkere-behandeling-van-kanker",
+            "title": "PreHEART-score houdt meer pati\u00ebnten met pijn op de borst veilig thuis | NTVG",
+            "link": "https://www.ntvg.nl/artikelen/preheart-score-houdt-meer-patienten-met-pijn-op-de-borst-veilig-thuis",
             "publishedDate": "16/12/2026 12:17",
-            "source": "ntvg.nl, omroepbrabant.nl, umcutrecht.nl",
-            "category": "Zorgaanbieders",
-            "feed_label": "Google Alert umc",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "PreHEART-score houdt meer pati\u00ebnten met pijn op de borst veilig thuis | NTVG",
-                    "source": "ntvg.nl",
-                    "link": "https://www.ntvg.nl/artikelen/preheart-score-houdt-meer-patienten-met-pijn-op-de-borst-veilig-thuis",
-                    "publishedDate": "16/12/2026 12:17"
-                },
-                {
-                    "title": "Eindhovense onderzoeker wint pitchwedstrijd met idee voor kankerzorg - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6039090/eindhovense-onderzoeker-wint-pitchwedstrijd-met-idee-voor-kankerzorg",
-                    "publishedDate": "16/12/2026 09:23"
-                }
-            ],
+            "source": "ntvg.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert seh",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1328,36 +1411,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Meer grieppati\u00ebnten in Friese ziekenhuizen, ook personeel valt uit: 'We hebben het onder controle'",
-            "link": "https://www.lc.nl/regio/friesland/frisius-mc-griepvirus-patienten/166168906.html",
+            "title": "RSV veroorzaakt grote drukte bij ziekenhuizen: &quot;Piek valt samen met griep en covid&quot; | GVA",
+            "link": "https://www.gva.be/atv/rsv-veroorzaakt-grote-drukte-bij-ziekenhuizen-piek-valt-samen-met-griep-en-covid/166223484.html",
             "publishedDate": "16/12/2026 11:00",
-            "source": "gva.be, lc.nl",
-            "category": "Regionale Media",
+            "source": "gva.be",
+            "category": "Overig",
             "feed_label": "Googl Alert Ziekenhuizen",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "RSV veroorzaakt grote drukte bij ziekenhuizen: &quot;Piek valt samen met griep en covid&quot; | GVA",
-                    "source": "gva.be",
-                    "link": "https://www.gva.be/atv/rsv-veroorzaakt-grote-drukte-bij-ziekenhuizen-piek-valt-samen-met-griep-en-covid/166223484.html",
-                    "publishedDate": "16/12/2026 11:00"
-                },
-                {
-                    "title": "RSV piekt, maar minder bij baby's: \u201cZonder antistoffen hadden we een groot probleem gehad\u201d | GVA",
-                    "source": "gva.be",
-                    "link": "https://www.gva.be/gezondheid/rsv-piekt-maar-minder-bij-babys-zonder-antistoffen-hadden-we-een-groot-probleem-gehad/166216753.html",
-                    "publishedDate": "16/12/2026 03:06"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zet grote Friese spaarpot slim in: help de zorg - Leeuwarder Courant",
-            "link": "https://www.lc.nl/opinie/commentaar/de-reserves-van-provincie-fryslan-kunnen-boven-1-miljard-euro-uitkomen-terwijl-zorg-vastloopt-leen-een-deel-van-dit-geld-uit-zodat-je-de-psychische-zorg-jeugdzorg-en-opvang-van-daklozen-kunt-uitbreiden/166163491.html",
-            "publishedDate": "16/12/2026 10:56",
-            "source": "lc.nl",
-            "category": "Regionale Media",
-            "feed_label": "Google Alert Jeugdzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1398,15 +1457,55 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 5,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Meerjarenbeleidsplan IGJ 2027-2030 en jaarplan 2027",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/3ffc8c21-835a-4d29-a8d4-889f78daa773",
                     "publishedDate": "16/12/2026 10:40"
+                },
+                {
+                    "title": "Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8ab127a3-faad-4026-9d62-9b8480911db6",
+                    "publishedDate": "14/12/2026 10:39"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9492ee10-3f6b-4819-88ce-ec2546b2f694",
+                    "publishedDate": "14/12/2026 10:35"
+                },
+                {
+                    "title": "Advies Programma Fundament onder IV en Toezicht",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/8e77b7bd-bd14-41e1-aab4-ce3835d5a931",
+                    "publishedDate": "14/12/2026 10:35"
                 }
             ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "'Amerikanen kunnen meelezen in data van onze ziekenhuizen' - Utrecht University",
+            "link": "https://research-portal.uu.nl/en/clippings/amerikanen-kunnen-meelezen-in-data-van-onze-ziekenhuizen/",
+            "publishedDate": "16/12/2026 10:40",
+            "source": "research-portal.uu.nl",
+            "category": "Overig",
+            "feed_label": "Googl Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "Enschede schrijft ruim \u20ac1 miljoen af, grootste deel door failliete zorginstelling",
+            "link": "https://www.faillissementsdossier.nl/nieuws/35503/enschede-schrijft-ruim-1-miljoen-af-grootste-deel-door-failliete-zorginstelling",
+            "publishedDate": "16/12/2026 10:36",
+            "source": "faillissementsdossier.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1476,24 +1575,6 @@
             "belangrijkheid": 1
         },
         {
-            "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
-            "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
-            "publishedDate": "16/12/2026 10:16",
-            "source": "hartstichting.nl, zorgkrant.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert umc",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-                    "source": "hartstichting.nl",
-                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-                    "publishedDate": "15/12/2026 18:01"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Hartafwijkingen en hersenontwikkeling kinderen - UMC Utrecht",
             "link": "https://www.umcutrecht.nl/nieuws/hartafwijkingen-en-hersenontwikkeling-bij-kinderen",
             "publishedDate": "16/12/2026 10:13",
@@ -1511,26 +1592,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief inzake Diverse onderwerpen met betrekking tot het vaccinatiebeleid",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/5bf5c2fe-9796-42a3-a166-430e37d434a2",
                     "publishedDate": "16/12/2026 10:12"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Vaccinatiegraad Nationaal Programma Pneumokokkenvaccinatie Volwassenen (NPPV) 2025",
-            "link": "https://open.overheid.nl/details/9b633f10-dd98-41b3-b072-e7e8e7a6e64a",
-            "publishedDate": "16/12/2026 10:12",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Monitor Vaccinatiegraad Nationaal Programma Pneumokokkenvaccinatie Volwassenen (NPPV) 2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/9b633f10-dd98-41b3-b072-e7e8e7a6e64a",
+                    "publishedDate": "16/12/2026 10:12"
+                },
                 {
                     "title": "Monitor Vaccinatiegraad Nationaal Programma Grieppreventie (NPG) 2025",
                     "source": "open.overheid.nl",
@@ -1563,70 +1638,26 @@
             "belangrijkheid": 1
         },
         {
+            "title": "Meer grieppati\u00ebnten in Friese ziekenhuizen, ook personeel valt uit: 'We hebben het onder controle'",
+            "link": "https://www.lc.nl/regio/friesland/frisius-mc-griepvirus-patienten/166168906.html",
+            "publishedDate": "16/12/2026 09:50",
+            "source": "lc.nl",
+            "category": "Regionale Media",
+            "feed_label": "Googl Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Stelling: \u2019Bijna gratis\u2019 kinderopvang goed plan",
             "link": "https://www.telegraaf.nl/wat-u-zegt/stelling-bijna-gratis-kinderopvang-goed-plan/166226742.html",
             "publishedDate": "16/12/2026 09:48",
-            "source": "ad.nl, eenvandaag.avrotros.nl, fd.nl, nos.nl, rtl.nl, telegraaf.nl, trouw.nl, volkskrant.nl",
+            "source": "telegraaf.nl",
             "category": "Landelijke Media",
             "feed_label": "Telegraaf",
-            "duplicate_count": 10,
-            "extra_bronnen": [
-                {
-                    "title": "Gehate kinderopvangtoeslag verdwijnt: voor de meeste ouders pakt dat een stuk goedkoper uit",
-                    "source": "ad.nl",
-                    "link": "https://www.ad.nl/politiek/gehate-kinderopvangtoeslag-verdwijnt-voor-de-meeste-ouders-pakt-dat-een-stuk-goedkoper-uit~a17838e1/",
-                    "publishedDate": "16/12/2026 07:28"
-                },
-                {
-                    "title": "Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer",
-                    "source": "nos.nl",
-                    "link": "https://nos.nl/l/2644112",
-                    "publishedDate": "16/12/2026 07:22"
-                },
-                {
-                    "title": "Kinderopvang wordt voor werkende ouders 'bijna gratis': dit verandert er",
-                    "source": "eenvandaag.avrotros.nl",
-                    "link": "https://eenvandaag.avrotros.nl/artikelen/kinderopvang-wordt-voor-werkende-ouders-bijna-gratis-dit-verandert-er-165668",
-                    "publishedDate": "16/12/2026 06:30"
-                },
-                {
-                    "title": "Sloopt gratis kinderopvang de sector?",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/economie/1622780/sloopt-gratis-kinderopvang-de-sector",
-                    "publishedDate": "16/12/2026 05:00"
-                },
-                {
-                    "title": "Kinderopvang \u2018bijna gratis\u2019 door hervorming van het systeem, maar lage inkomens leveren wel iets in",
-                    "source": "volkskrant.nl",
-                    "link": "https://www.volkskrant.nl/politiek/kinderopvang-bijna-gratis-door-hervorming-van-het-systeem-maar-lage-inkomens-leveren-wel-iets-in~be22e7d7/",
-                    "publishedDate": "16/12/2026 05:00"
-                },
-                {
-                    "title": "Bijna gratis kinderopvang vanaf 2029, maar zorgen over wachtlijsten",
-                    "source": "rtl.nl",
-                    "link": "https://www.rtl.nl/nieuws/politiek/artikel/5670809/bijna-gratis-kinderopvang-vanaf-2029-maar-zorgen-over-wachtlijsten",
-                    "publishedDate": "16/12/2026 03:54"
-                },
-                {
-                    "title": "Kabinet: winstmarge van maximaal 7,5% voor ondernemers bij invoeren gratis kinderopvang",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/politiek/1622465/kabinet-winstmarge-van-maximaal-7-5-voor-ondernemers-bij-invoeren-gratis-kinderopvang",
-                    "publishedDate": "16/12/2026 00:30"
-                },
-                {
-                    "title": "De \u2018bijna gratis\u2019 kinderopvang volgens Aartsen en Eerenberg: \u2018Dit draagt enorm bij aan de economie\u2019",
-                    "source": "fd.nl",
-                    "link": "https://fd.nl/politiek/1622424/de-bijna-gratis-kinderopvang-volgens-aartsen-en-eerenberg-dit-draagt-enorm-bij-aan-de-economie",
-                    "publishedDate": "16/12/2026 00:30"
-                },
-                {
-                    "title": "Kabinet wil kinderopvang \u2018bijna gratis\u2019 maken, vooral ouders met hoog inkomen gaan erop vooruit",
-                    "source": "trouw.nl",
-                    "link": "https://www.trouw.nl/politiek/kabinet-wil-kinderopvang-bijna-gratis-maken-maar-vooral-ouders-met-hoog-inkomen-gaan-erop-vooruit~b7d67ddc/",
-                    "publishedDate": "15/12/2026 22:00"
-                }
-            ],
-            "belangrijkheid": 1
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Eerst samen naar een zes, dan verder voor een tien - FMT Gezondheidszorg",
@@ -1635,6 +1666,17 @@
             "source": "fmtgezondheidszorg.nl",
             "category": "Overig",
             "feed_label": "Google Alert Ziekenhuis",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Eindhovense onderzoeker wint pitchwedstrijd met idee voor kankerzorg - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/6039090/eindhovense-onderzoeker-wint-pitchwedstrijd-met-idee-voor-kankerzorg",
+            "publishedDate": "16/12/2026 09:23",
+            "source": "omroepbrabant.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert medicijnen",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1679,40 +1721,76 @@
             "source": "open.overheid.nl, zorginstituutnederland.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 8,
             "extra_bronnen": [
                 {
-                    "title": "Zorginstituut wil meer landelijke regie op kwaliteit van zorg",
-                    "source": "zorginstituutnederland.nl",
-                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/16/zorginstituut-wil-meer-landelijke-regie-op-kwaliteit-van-zorg",
-                    "publishedDate": "16/12/2026 07:00"
-                }
-            ],
-            "belangrijkheid": 1
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding advies Zorginstituut herijken kwaliteitstaken",
-            "link": "https://open.overheid.nl/details/d1e461b7-eddc-447d-8ddd-dccf566fbe3e",
-            "publishedDate": "16/12/2026 09:05",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding advies Zorginstituut herijken kwaliteitstaken",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/d1e461b7-eddc-447d-8ddd-dccf566fbe3e",
+                    "publishedDate": "16/12/2026 09:05"
+                },
                 {
                     "title": "Kamerbrief over aanbieding advies Zorginstituut herijken kwaliteitstaken",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/4cd55575-32dc-4514-9a93-c7d594013e85",
                     "publishedDate": "16/12/2026 09:05"
+                },
+                {
+                    "title": "Zorginstituut wil meer landelijke regie op kwaliteit van zorg",
+                    "source": "zorginstituutnederland.nl",
+                    "link": "https://www.zorginstituutnederland.nl/actueel/nieuws/2026/12/16/zorginstituut-wil-meer-landelijke-regie-op-kwaliteit-van-zorg",
+                    "publishedDate": "16/12/2026 07:00"
+                },
+                {
+                    "title": "Technische bijlage bij eindrapport kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/fd5b679e-4915-429c-a572-1668d07494dd",
+                    "publishedDate": "15/12/2026 12:15"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/130dc70f-78f9-4b07-993b-3b1cbbf13576",
+                    "publishedDate": "15/12/2026 12:15"
+                },
+                {
+                    "title": "Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/200fc5e3-b254-4e6b-8ec4-340a3c9cf237",
+                    "publishedDate": "15/12/2026 12:15"
+                },
+                {
+                    "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
+                    "publishedDate": "15/12/2026 12:15"
                 }
             ],
-            "belangrijkheid": 0
+            "belangrijkheid": 1
         },
         {
             "title": "Uneedle haalt \u20ac5 miljoen op voor wereldwijde groei micronaalden - IO+",
             "link": "https://ioplus.nl/nl/posts/uneedle-haalt-5-miljoen-op-voor-wereldwijde-groei-micronaalden",
             "publishedDate": "16/12/2026 08:44",
-            "source": "ioplus.nl",
+            "source": "ioplus.nl, oostnl.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert medicijnen",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "5 miljoen voor internationale opschaling van silicium micronaalden door Uneedle - Oost NL",
+                    "source": "oostnl.nl",
+                    "link": "https://oostnl.nl/nieuws-overzicht/uneedle-rondt-investeringsronde-van-e-5-miljoen-af-om-internationale-opschaling-van-silicium-micronaalden-te-versnellen",
+                    "publishedDate": "15/12/2026 15:33"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Marokko verlaagt prijzen van bijna 300 medicijnen met maximaal 70 procent",
+            "link": "https://nieuws.marokko.nl/117553/marokko-verlaagt-prijzen-van-bijna-300-medicijnen-met-maximaal-70-procent/s/01a59e458d56705eb58f4dbfaa9007f4/",
+            "publishedDate": "16/12/2026 08:31",
+            "source": "nieuws.marokko.nl",
             "category": "Overig",
             "feed_label": "Google Alert medicijnen",
             "duplicate_count": 1,
@@ -1720,63 +1798,14 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Marokko verlaagt prijzen van bijna 300 medicijnen met maximaal 70 procent",
-            "link": "https://nieuws.marokko.nl/117553/marokko-verlaagt-prijzen-van-bijna-300-medicijnen-met-maximaal-70-procent/s/01a59e458d56705eb58f4dbfaa9007f4/",
-            "publishedDate": "16/12/2026 08:31",
-            "source": "bladna.nl, nieuws.marokko.nl",
+            "title": "Protest in Marrakech na onzekerheid over levering en beschikbaarheid insuline | Marokko Nieuws",
+            "link": "https://nieuws.marokko.nl/117763/protest-in-marrakech-na-onzekerheid-over-levering-en-beschikbaarheid-insuline/s/01a59e458d56705eb58f4dbfaa9007f4/",
+            "publishedDate": "16/12/2026 08:29",
+            "source": "nieuws.marokko.nl",
             "category": "Overig",
             "feed_label": "Google Alert medicijnen",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Protest in Marrakech na onzekerheid over levering en beschikbaarheid insuline | Marokko Nieuws",
-                    "source": "nieuws.marokko.nl",
-                    "link": "https://nieuws.marokko.nl/117763/protest-in-marrakech-na-onzekerheid-over-levering-en-beschikbaarheid-insuline/s/01a59e458d56705eb58f4dbfaa9007f4/",
-                    "publishedDate": "16/12/2026 08:29"
-                },
-                {
-                    "title": "3 jaar Gaza-genocide: meer dan helft dialysepati\u00ebnten overleden door Isra\u00eblische blokkade",
-                    "source": "nieuws.marokko.nl",
-                    "link": "https://nieuws.marokko.nl/117956/meer-dan-de-helft-van-dialysepatienten-in-gaza-overleden-tijdens-genocide/s/52754d30bdb4152715af0f1c371c2b07/",
-                    "publishedDate": "16/12/2026 04:22"
-                },
-                {
-                    "title": "Met medicijnen naar Marokko reizen: dit moet je v\u00f3\u00f3r vertrek regelen - Bladna.nl",
-                    "source": "bladna.nl",
-                    "link": "https://www.bladna.nl/medicijnen-marokko-reizen-vertrek-regelen,74588.html",
-                    "publishedDate": "15/12/2026 16:58"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zottegem selecteert vzw De Bron als kandidaat voor samenwerking rond woonzorgcentrum Egmont",
-            "link": "https://radiomig.be/streeknieuws/zottegem-selecteert-vzw-de-bron-als-kandidaat-voor-samenwerking-rond-woonzorgcentrum-egmont/",
-            "publishedDate": "16/12/2026 08:00",
-            "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
-            "category": "Overig",
-            "feed_label": "Google Alert Ouderenzorg",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
-                    "source": "denderjournaal.be",
-                    "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
-                    "publishedDate": "15/12/2026 21:34"
-                },
-                {
-                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:24"
-                },
-                {
-                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:08"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1786,6 +1815,17 @@
             "source": "nl.headtopics.com",
             "category": "Overig",
             "feed_label": "Googl Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Gehate kinderopvangtoeslag verdwijnt: voor de meeste ouders pakt dat een stuk goedkoper uit",
+            "link": "https://www.ad.nl/politiek/gehate-kinderopvangtoeslag-verdwijnt-voor-de-meeste-ouders-pakt-dat-een-stuk-goedkoper-uit~a17838e1/",
+            "publishedDate": "16/12/2026 07:28",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Algemeen Dagblad",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1802,12 +1842,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vanaf 1 januari verandert de jeugdhulp in Oosterhout en dit betekent het voor gezinnen",
-            "link": "https://oosterhout.nieuws.nl/gemeente/vanaf-1-januari-verandert-de-jeugdhulp-in-oosterhout-en-dit-betekent-het-voor-gezinnen",
-            "publishedDate": "16/12/2026 06:56",
-            "source": "oosterhout.nieuws.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert Jeugdhulp",
+            "title": "Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer",
+            "link": "https://nos.nl/l/2644112",
+            "publishedDate": "16/12/2026 07:22",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "NOS",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1822,6 +1862,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Kinderopvang wordt voor werkende ouders 'bijna gratis': dit verandert er",
+            "link": "https://eenvandaag.avrotros.nl/artikelen/kinderopvang-wordt-voor-werkende-ouders-bijna-gratis-dit-verandert-er-165668",
+            "publishedDate": "16/12/2026 06:30",
+            "source": "eenvandaag.avrotros.nl",
+            "category": "Landelijke Media",
+            "feed_label": "EenVandaag",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Een arts in een baan om de aarde kan veel betekenen voor pati\u00ebnten thuis - NRC",
@@ -1846,27 +1897,36 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Sloopt gratis kinderopvang de sector?",
+            "link": "https://fd.nl/economie/1622780/sloopt-gratis-kinderopvang-de-sector",
+            "publishedDate": "16/12/2026 05:00",
+            "source": "fd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Financieele Dagblad",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Kinderopvang \u2018bijna gratis\u2019 door hervorming van het systeem, maar lage inkomens leveren wel iets in",
+            "link": "https://www.volkskrant.nl/politiek/kinderopvang-bijna-gratis-door-hervorming-van-het-systeem-maar-lage-inkomens-leveren-wel-iets-in~be22e7d7/",
+            "publishedDate": "16/12/2026 05:00",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Alzheimercaf\u00e9 Altena: Huisarts en diagnose. - Alzheimer Nederland",
             "link": "https://www.alzheimer-nederland.nl/regios/breda-en-omstreken/activiteit/alzheimercafe-altena-huisarts-en-diagnose",
             "publishedDate": "16/12/2026 04:36",
             "source": "alzheimer-nederland.nl",
             "category": "Overig",
             "feed_label": "Google Alert huisarts",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Alzheimer Caf\u00e9 Oss: Dementie en medicatie",
-                    "source": "alzheimer-nederland.nl",
-                    "link": "https://www.alzheimer-nederland.nl/regios/noordoost-brabant/activiteit/alzheimer-cafe-oss-dementie-en-medicatie",
-                    "publishedDate": "16/12/2026 04:09"
-                },
-                {
-                    "title": "Wat kan de huisarts betekenen wanneer dementie vermoed of vastgesteld wordt?",
-                    "source": "alzheimer-nederland.nl",
-                    "link": "https://www.alzheimer-nederland.nl/regios/amstelland-en-meerlanden/activiteit/wat-kan-de-huisarts-betekenen-wanneer-dementie-vermoed",
-                    "publishedDate": "15/12/2026 22:56"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1881,10 +1941,54 @@
             "belangrijkheid": 0
         },
         {
+            "title": "3 jaar Gaza-genocide: meer dan helft dialysepati\u00ebnten overleden door Isra\u00eblische blokkade",
+            "link": "https://nieuws.marokko.nl/117956/meer-dan-de-helft-van-dialysepatienten-in-gaza-overleden-tijdens-genocide/s/52754d30bdb4152715af0f1c371c2b07/",
+            "publishedDate": "16/12/2026 04:22",
+            "source": "nieuws.marokko.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Alzheimer Caf\u00e9 Oss: Dementie en medicatie",
+            "link": "https://www.alzheimer-nederland.nl/regios/noordoost-brabant/activiteit/alzheimer-cafe-oss-dementie-en-medicatie",
+            "publishedDate": "16/12/2026 04:09",
+            "source": "alzheimer-nederland.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Bijna gratis kinderopvang vanaf 2029, maar zorgen over wachtlijsten",
+            "link": "https://www.rtl.nl/nieuws/politiek/artikel/5670809/bijna-gratis-kinderopvang-vanaf-2029-maar-zorgen-over-wachtlijsten",
+            "publishedDate": "16/12/2026 03:54",
+            "source": "rtl.nl",
+            "category": "Landelijke Media",
+            "feed_label": "RTL Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "GACS-verplichting ziekenhuizen: eisen en quickscan",
             "link": "https://gacsnederland.nl/gacs-voor-ziekenhuizen/",
             "publishedDate": "16/12/2026 03:42",
             "source": "gacsnederland.nl",
+            "category": "Overig",
+            "feed_label": "Googl Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "RSV piekt, maar minder bij baby's: \u201cZonder antistoffen hadden we een groot probleem gehad\u201d | GVA",
+            "link": "https://www.gva.be/gezondheid/rsv-piekt-maar-minder-bij-babys-zonder-antistoffen-hadden-we-een-groot-probleem-gehad/166216753.html",
+            "publishedDate": "16/12/2026 03:06",
+            "source": "gva.be",
             "category": "Overig",
             "feed_label": "Googl Alert Ziekenhuizen",
             "duplicate_count": 1,
@@ -1980,6 +2084,28 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Kabinet: winstmarge van maximaal 7,5% voor ondernemers bij invoeren gratis kinderopvang",
+            "link": "https://fd.nl/politiek/1622465/kabinet-winstmarge-van-maximaal-7-5-voor-ondernemers-bij-invoeren-gratis-kinderopvang",
+            "publishedDate": "16/12/2026 00:30",
+            "source": "fd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Financieele Dagblad",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
+            "title": "De \u2018bijna gratis\u2019 kinderopvang volgens Aartsen en Eerenberg: \u2018Dit draagt enorm bij aan de economie\u2019",
+            "link": "https://fd.nl/politiek/1622424/de-bijna-gratis-kinderopvang-volgens-aartsen-en-eerenberg-dit-draagt-enorm-bij-aan-de-economie",
+            "publishedDate": "16/12/2026 00:30",
+            "source": "fd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Financieele Dagblad",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Zuur over suikertaks",
             "link": "https://fd.nl/opinie/1622784/zuur-over-suikertaks",
             "publishedDate": "16/12/2026 00:30",
@@ -2060,6 +2186,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Wat kan de huisarts betekenen wanneer dementie vermoed of vastgesteld wordt?",
+            "link": "https://www.alzheimer-nederland.nl/regios/amstelland-en-meerlanden/activiteit/wat-kan-de-huisarts-betekenen-wanneer-dementie-vermoed",
+            "publishedDate": "15/12/2026 22:56",
+            "source": "alzheimer-nederland.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Aangiften over misstanden bij ConnyZorg in Sittard leiden tot politieonderzoek, ook ... - De Limburger",
             "link": "https://www.limburger.nl/regio/sittard-geleen/aangiften-over-misstanden-bij-connyzorg-in-sittard-leiden-tot-politieonderzoek-ook-twee-meldingen-bij-de-inspectie/166190354.html",
             "publishedDate": "15/12/2026 22:43",
@@ -2093,6 +2230,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Kabinet wil kinderopvang \u2018bijna gratis\u2019 maken, vooral ouders met hoog inkomen gaan erop vooruit",
+            "link": "https://www.trouw.nl/politiek/kabinet-wil-kinderopvang-bijna-gratis-maken-maar-vooral-ouders-met-hoog-inkomen-gaan-erop-vooruit~b7d67ddc/",
+            "publishedDate": "15/12/2026 22:00",
+            "source": "trouw.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Trouw",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
+        },
+        {
             "title": "Schisis had grote impact op Jan Jaap van der Wal: 'Je cre\u00ebert een soort overlevingsmechanisme'",
             "link": "https://www.rtl.nl/boulevard/artikel/5670721/jan-jaap-van-der-wal-volle-zalen-overlevingsmechanisme",
             "publishedDate": "15/12/2026 21:13",
@@ -2104,30 +2252,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Huisarts Henk Veentjer draagt praktijk na 36 jaar over | Dagblad van het Noorden - DVHN",
-            "link": "https://www.dvhn.nl/weekbladen-groningen/veendammer/huisarts-en-voormalig-clubarts-bv-veendam-henk-veentjer-draagt-praktijk-over.-maar-als-ze-roepen-sta-ik-direct-klaar/165986585.html",
+            "title": "In roerige tijd neemt Marieke Nijhof afscheid als voorzitter Twentse huisartsen - 1Twente",
+            "link": "https://www.twentefm.nl/artikel/6478972/in-roerige-tijd-neemt-marieke-nijhof-afscheid-als-voorzitter-twentse-huisartsen-tekort-is-minder-groot-maar-niet-opgelost",
             "publishedDate": "15/12/2026 21:00",
-            "source": "dvhn.nl, twentefm.nl",
-            "category": "Regionale Media",
-            "feed_label": "Google Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "In roerige tijd neemt Marieke Nijhof afscheid als voorzitter Twentse huisartsen - 1Twente",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6478972/in-roerige-tijd-neemt-marieke-nijhof-afscheid-als-voorzitter-twentse-huisartsen-tekort-is-minder-groot-maar-niet-opgelost",
-                    "publishedDate": "15/12/2026 21:00"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-            "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-            "publishedDate": "15/12/2026 20:24",
-            "source": "denderjournaal.be",
+            "source": "twentefm.nl",
             "category": "Overig",
-            "feed_label": "Google Alert Ouderenzorg",
+            "feed_label": "Google Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2269,6 +2399,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Zorgfraude: Twee ontslagen bij Purmerendse zorginstelling na onderzoek naar urendeclaraties",
+            "link": "https://regiopurmerend.nl/zorgfraude-twee-ontslagen-bij-purmerendse-zorginstelling-na-onderzoek-naar-urendeclaraties/",
+            "publishedDate": "15/12/2026 18:45",
+            "source": "regiopurmerend.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert zorginstelling",
+            "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "'Niemand mocht onze verzorgingshuizen meer in en uit. Er waren bewoners die opnieuw ...",
             "link": "https://www.noordhollandsdagblad.nl/regio/noordkop/noordkop-schagen/niemand-mocht-onze-verzorgingshuizen-meer-in-en-uit.-er-waren-bewoners-die-opnieuw-het-gevoel-van-oorlog-ervaarden.-caroline-beentjes-blikt-terug-op-tien-jaar-bij-zorgorganisatie-samen/165484195.html",
             "publishedDate": "15/12/2026 18:41",
@@ -2276,6 +2417,17 @@
             "category": "Regionale Media",
             "feed_label": "Google Alert Zorgorganisatie",
             "duplicate_count": 2,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "H.U.B., UMC Sint-Pieters en IZZ: groen licht voor ziekenhuisfusie - MediQuality",
+            "link": "https://www.mediquality.net/nl/news/article/32086770/h-u-b-umc-sint-pieters-en-izz-groen-licht-voor-ziekenhuisfusie",
+            "publishedDate": "15/12/2026 18:16",
+            "source": "mediquality.net",
+            "category": "Overig",
+            "feed_label": "Google Alert umc",
+            "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -2297,8 +2449,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Samenwerken met informele zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/373f0e12-b706-4ebd-ab0c-73108e006b0c",
+                    "publishedDate": "15/12/2026 13:51"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -2410,6 +2569,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Met medicijnen naar Marokko reizen: dit moet je v\u00f3\u00f3r vertrek regelen - Bladna.nl",
+            "link": "https://www.bladna.nl/medicijnen-marokko-reizen-vertrek-regelen,74588.html",
+            "publishedDate": "15/12/2026 16:58",
+            "source": "bladna.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert medicijnen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Mavera GGZ huurt kantoorvilla in Rotterdam - Vastgoeddata",
             "link": "https://www.vastgoeddata.nl/article/fbba7dcf-f863-11f1-b96f-464e1662e283/mavera-ggz-huurt-kantoorvilla-in-rotterdam",
             "publishedDate": "15/12/2026 16:35",
@@ -2428,17 +2598,6 @@
             "category": "Overig",
             "feed_label": "Google Alert umc",
             "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Zorgverzekering 2027: wat verandert er? - Longfonds",
-            "link": "https://www.longfonds.nl/nieuws/zorgverzekering-2027-wat-verandert-er",
-            "publishedDate": "15/12/2026 16:28",
-            "source": "longfonds.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert medicijnen",
-            "duplicate_count": 2,
             "extra_bronnen": [],
             "belangrijkheid": 0
         },
@@ -2471,6 +2630,17 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
+            "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
+            "publishedDate": "15/12/2026 16:14",
+            "source": "twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Google Alert zorginstelling",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2553,10 +2723,10 @@
             "belangrijkheid": 0
         },
         {
-            "title": "5 miljoen voor internationale opschaling van silicium micronaalden door Uneedle - Oost NL",
-            "link": "https://oostnl.nl/nieuws-overzicht/uneedle-rondt-investeringsronde-van-e-5-miljoen-af-om-internationale-opschaling-van-silicium-micronaalden-te-versnellen",
-            "publishedDate": "15/12/2026 15:33",
-            "source": "oostnl.nl",
+            "title": "Nivel: snelle stijging aantal voorschriften voor semaglutide | PW Vakblad voor apothekers",
+            "link": "https://www.pw.nl/nieuws/algemeen-nieuws/2026-12/nivel-snelle-stijging-aantal-voorschriften-voor-semaglutide",
+            "publishedDate": "15/12/2026 15:29",
+            "source": "pw.nl",
             "category": "Overig",
             "feed_label": "Google Alert medicijnen",
             "duplicate_count": 1,
@@ -2564,12 +2734,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Nivel: snelle stijging aantal voorschriften voor semaglutide | PW Vakblad voor apothekers",
-            "link": "https://www.pw.nl/nieuws/algemeen-nieuws/2026-12/nivel-snelle-stijging-aantal-voorschriften-voor-semaglutide",
-            "publishedDate": "15/12/2026 15:29",
-            "source": "pw.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert medicijnen",
+            "title": "Wijs! Drimmelen wordt nieuw aanspreekpunt voor jeugdhulp | Regio | AD.nl",
+            "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
+            "publishedDate": "15/12/2026 15:28",
+            "source": "ad.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Google Alert Jeugdhulp",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2586,6 +2756,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Huisarts Henk Veentjer draagt praktijk na 36 jaar over | Dagblad van het Noorden - DVHN",
+            "link": "https://www.dvhn.nl/weekbladen-groningen/veendammer/huisarts-en-voormalig-clubarts-bv-veendam-henk-veentjer-draagt-praktijk-over.-maar-als-ze-roepen-sta-ik-direct-klaar/165986585.html",
+            "publishedDate": "15/12/2026 15:17",
+            "source": "dvhn.nl",
+            "category": "Regionale Media",
+            "feed_label": "Google Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Minister slaat alarm: zieke werknemers moeten nog langer wachten op keuring",
             "link": "https://www.nrc.nl/nieuws/2026/12/15/minister-slaat-alarm-zieke-werknemers-moeten-nog-langer-wachten-op-keuring-a4943854",
             "publishedDate": "15/12/2026 15:12",
@@ -2595,17 +2776,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "Drie procent stapt over op andere zorgverzekeraar - VVP online -",
-            "link": "https://vvponline.nl/nieuws/drie-procent-stapt-over-op-andere-zorgverzekeraar/",
-            "publishedDate": "15/12/2026 14:56",
-            "source": "vvponline.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert Zorgverzekeraar",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
         },
         {
             "title": "Stad werkt verder aan centrale wachtlijst voor inwoners zonder huisarts - GVA",
@@ -2676,26 +2846,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "[WOO] Aanbiedingsbrief PGT jaarverslag 2025",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/be25e7f6-90a0-4307-9bd1-7683c97118ce",
                     "publishedDate": "15/12/2026 13:59"
+                },
+                {
+                    "title": "30 jaar PGT in Nederland - Jaarverslag 2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/969e3636-acd5-4bb3-9c9e-ade894260ec6",
+                    "publishedDate": "15/12/2026 13:59"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "30 jaar PGT in Nederland - Jaarverslag 2025",
-            "link": "https://open.overheid.nl/details/969e3636-acd5-4bb3-9c9e-ade894260ec6",
-            "publishedDate": "15/12/2026 13:59",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2710,12 +2875,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Samenwerken met informele zorg",
-            "link": "https://open.overheid.nl/details/373f0e12-b706-4ebd-ab0c-73108e006b0c",
-            "publishedDate": "15/12/2026 13:51",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
+            "title": "Onderzoek naar een persoonlijkere behandeling van kanker - UMC Utrecht",
+            "link": "https://www.umcutrecht.nl/nieuws/onderzoek-naar-een-persoonlijkere-behandeling-van-kanker",
+            "publishedDate": "15/12/2026 13:52",
+            "source": "umcutrecht.nl",
+            "category": "Zorgaanbieders",
+            "feed_label": "Google Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2760,26 +2925,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Veegbrief 2026",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/df116b12-54be-44f5-932c-54ac26f96e34",
                     "publishedDate": "15/12/2026 13:24"
+                },
+                {
+                    "title": "Overzicht beleidsmatige mutaties na 2e suppletoire begroting 2026 van het Ministerie VWS",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/55a6f557-31ca-41cf-a521-9d84283f20d1",
+                    "publishedDate": "15/12/2026 13:24"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Overzicht beleidsmatige mutaties na 2e suppletoire begroting 2026 van het Ministerie VWS",
-            "link": "https://open.overheid.nl/details/55a6f557-31ca-41cf-a521-9d84283f20d1",
-            "publishedDate": "15/12/2026 13:24",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2825,24 +2985,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief met reactie op brief over ouderenzorg",
-            "link": "https://open.overheid.nl/details/f2ae976b-63c4-48f4-b377-2828c0e501f0",
-            "publishedDate": "15/12/2026 12:42",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief met reactie op brief over ouderenzorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/b673948a-5258-4f23-921f-bc1b97a9fd89",
-                    "publishedDate": "15/12/2026 12:42"
-                }
-            ],
-            "belangrijkheid": 0
         },
         {
             "title": "Wat vind jij? - Zorg+Welzijn",
@@ -2904,24 +3046,6 @@
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/a14f561c-a1aa-4d0b-888b-5e81969b1d0b",
                     "publishedDate": "15/12/2026 12:18"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
-            "link": "https://open.overheid.nl/details/130dc70f-78f9-4b07-993b-3b1cbbf13576",
-            "publishedDate": "15/12/2026 12:15",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/200fc5e3-b254-4e6b-8ec4-340a3c9cf237",
-                    "publishedDate": "15/12/2026 12:15"
                 }
             ],
             "belangrijkheid": 0
@@ -2995,26 +3119,20 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief reactie op advies over niet-geanonimiseerd contact na stamceldonatie",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/54c0e675-26c6-4f08-be9b-ed599573e966",
                     "publishedDate": "15/12/2026 10:58"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Niet-geanonimiseerd contact na stamceldonatie",
-            "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
-            "publishedDate": "15/12/2026 10:58",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
+                },
+                {
+                    "title": "Niet-geanonimiseerd contact na stamceldonatie",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/3b7bfc49-6bf3-4f02-bf36-f38732ed85a0",
+                    "publishedDate": "15/12/2026 10:58"
+                },
                 {
                     "title": "Niet-geanonimiseerd contact na stamceldonatie - Samenvatting",
                     "source": "open.overheid.nl",
@@ -3031,68 +3149,67 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Resultaten Programma Duurzaamheid en Gezondheid",
-            "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
-            "publishedDate": "15/12/2026 10:55",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
-            "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
-            "publishedDate": "15/12/2026 10:53",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
-            "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
-            "publishedDate": "15/12/2026 10:51",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
-            "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
-            "publishedDate": "15/12/2026 10:41",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
-            "link": "https://open.overheid.nl/details/234b3c81-5d92-4681-a8fd-be9c369a3b67",
-            "publishedDate": "15/12/2026 10:26",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 7,
             "extra_bronnen": [
+                {
+                    "title": "Resultaten Programma Duurzaamheid en Gezondheid",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/b6ea32d1-7d86-4732-90cd-fea1434082e6",
+                    "publishedDate": "15/12/2026 10:55"
+                },
+                {
+                    "title": "Succesverhalen - Zo verduurzaamt de Green Deal de zorgsector",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a85f9fe1-b47e-4048-bdbc-d224e6de434a",
+                    "publishedDate": "15/12/2026 10:53"
+                },
+                {
+                    "title": "Eindbeeld \u2013 VWS Uitvoeringsprogramma verduurzaming publieke zorg en welzijn 2024-2026",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/299b6cef-2a88-4ffc-9b92-7f08b48afeb4",
+                    "publishedDate": "15/12/2026 10:51"
+                },
+                {
+                    "title": "Monitor Duurzaamheid  en Gezondheid -0 1-meting",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/26a9a519-3046-4329-b4ad-b6221b9dcdc8",
+                    "publishedDate": "15/12/2026 10:41"
+                },
+                {
+                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/234b3c81-5d92-4681-a8fd-be9c369a3b67",
+                    "publishedDate": "15/12/2026 10:26"
+                },
                 {
                     "title": "Kamerbrief over afsluiting programmatische aanpak Duurzaamheid en Gezondheid bij VWS",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/6d4a9908-df18-4b69-98e5-c1a6a3475c3d",
                     "publishedDate": "15/12/2026 10:26"
+                }
+            ],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Condoomgebruik onder jongeren ",
+            "link": "https://open.overheid.nl/details/f256e80e-6f75-4020-84ed-2580e6cb23ef",
+            "publishedDate": "15/12/2026 10:28",
+            "source": "open.overheid.nl, rijksoverheid.nl, volkskrant.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Bij seks met nieuwe partner gebruikt bijna de helft van de jongeren nooit een condoom",
+                    "source": "volkskrant.nl",
+                    "link": "https://www.volkskrant.nl/binnenland/bij-seks-met-nieuwe-partner-gebruikt-bijna-de-helft-van-de-jongeren-nooit-een-condoom~b5cfe717/",
+                    "publishedDate": "15/12/2026 06:00"
+                },
+                {
+                    "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
+                    "source": "rijksoverheid.nl",
+                    "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
+                    "publishedDate": "15/12/2026 06:00"
                 }
             ],
             "belangrijkheid": 0
@@ -3321,17 +3438,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Bij seks met nieuwe partner gebruikt bijna de helft van de jongeren nooit een condoom",
-            "link": "https://www.volkskrant.nl/binnenland/bij-seks-met-nieuwe-partner-gebruikt-bijna-de-helft-van-de-jongeren-nooit-een-condoom~b5cfe717/",
-            "publishedDate": "15/12/2026 06:00",
-            "source": "volkskrant.nl",
-            "category": "Landelijke Media",
-            "feed_label": "Volkskrant (bin)",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Is euthanasie een geschikte mogelijkheid voor jonge mensen die psychisch lijden?",
             "link": "https://fd.nl/samenleving/1622407/is-euthanasie-een-geschikte-mogelijkheid-voor-jonge-mensen-die-psychisch-lijden",
             "publishedDate": "15/12/2026 06:00",
@@ -3343,34 +3449,12 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Nieuwe overheidscampagne voor veilige seks: gebruik van condooms moet weer normaal worden",
-            "link": "https://www.rijksoverheid.nl/actueel/nieuws/2026/12/15/nieuwe-overheidscampagne-voor-veilige-seks-gebruik-van-condooms-moet-weer-normaal-worden",
-            "publishedDate": "15/12/2026 06:00",
-            "source": "rijksoverheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Nieuws",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Drummers verlost van 'vloek': zangers van metalbands lopen groter risico op voortijdige dood",
             "link": "https://www.volkskrant.nl/wetenschap/drummers-verlost-van-vloek-zangers-van-metalbands-lopen-groter-risico-op-voortijdige-dood~b63ac03f/",
             "publishedDate": "15/12/2026 05:00",
             "source": "volkskrant.nl",
             "category": "Landelijke Media",
             "feed_label": "Volkskrant",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Je zorgverzekering kiezen: 'Denk niet te snel dat overstappen voor\u2026",
-            "link": "https://www.patientenfederatie.nl/ervaringen/je-zorgverzekering-kiezen-denk-niet-te-snel-dat-overstappen-voor-jou-niet-kan",
-            "publishedDate": "15/12/2026 00:11",
-            "source": "patientenfederatie.nl",
-            "category": "Overig",
-            "feed_label": "Google Alert Zorgverzekeraar",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -3483,61 +3567,45 @@
             "belangrijkheid": 0
         },
         {
-            "title": "[Beslisnota] Beslisnota bij Kamerbrief over Ontwikkelingen Medicinale Cannabis",
-            "link": "https://open.overheid.nl/details/b44d87bb-a8dd-4164-9e91-3b65b4904a77",
-            "publishedDate": "14/12/2026 18:10",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Kamerbrief over Ontwikkelingen Medicinale Cannabis",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/3e6301ca-563b-434c-a5f4-9457ec60228e",
-                    "publishedDate": "14/12/2026 18:10"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Besluit Inspectie Gezondheidszorg en Jeugd van 10 december 2026, kenmerk 2026-3219684/IT2113471, houdende de verlenging van de verleende vrijstelling voor het afleveren van een geneesmiddel zonder handelsvergunning in Nederland vanwege een tekort aan Haloperidol CF 1 mg (RVG 55776) en Haloperidol CF 5 mg (RVG 55601)",
-            "link": "https://open.overheid.nl/details/oep-ob-745fb74531ff2da1faa11be6aff151b19a54e37c_1",
-            "publishedDate": "14/12/2026 18:02",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "[Beslisnota] Beslisnota bij Kamerbrief over Data en AI",
             "link": "https://open.overheid.nl/details/be186561-96cf-40cf-910a-a6d5c5810476",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 6,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over Data en AI",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/b98a1975-1539-4326-bd29-18c96b07223f",
                     "publishedDate": "14/12/2026 17:32"
+                },
+                {
+                    "title": "VALIDATIEVERSLAG - Uitkomsten van de validatie van het onderzoek naar be\u00efnvloedingsfactoren van datakwaliteit in de zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/57686402-3d92-42a6-8f93-a0e8fc318272",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+                    "publishedDate": "14/12/2026 17:33"
+                },
+                {
+                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
+                    "publishedDate": "14/12/2026 17:32"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "VALIDATIEVERSLAG - Uitkomsten van de validatie van het onderzoek naar be\u00efnvloedingsfactoren van datakwaliteit in de zorg",
-            "link": "https://open.overheid.nl/details/57686402-3d92-42a6-8f93-a0e8fc318272",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -3574,47 +3642,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Rapport Aandacht voor datakwaliteit in Nederlandse zorginstellingen",
-            "link": "https://open.overheid.nl/details/f605b1d4-8be3-4134-ab23-9e8ea30e80f0",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "LOINC implementatie advies",
             "link": "https://open.overheid.nl/details/0bb14631-7420-4431-b248-1dd81ac18531",
             "publishedDate": "14/12/2026 17:33",
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Onderzoek naar implementati van LOINC in Nederland",
-            "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
-            "publishedDate": "14/12/2026 17:33",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Onderzoek naar implementati van LOINC in Nederland",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/af14e338-0d73-4bbd-8648-88f6c0a33a22",
+                    "publishedDate": "14/12/2026 17:33"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -3631,17 +3673,6 @@
         {
             "title": "Kunstmatige oplossingen de ethiek van ai voor gezondheid en zorg",
             "link": "https://open.overheid.nl/details/1d4a257a-3e69-4ec7-8a83-0a4bc2ecbf47",
-            "publishedDate": "14/12/2026 17:32",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
             "publishedDate": "14/12/2026 17:32",
             "source": "open.overheid.nl",
             "category": "VWS",
@@ -3682,24 +3713,6 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
-        },
-        {
-            "title": "[Beslisnota] Beslisnota bij Kamervragen over het bericht 'Apothekers voeren campagne tegen inkoopbeleid zorgverzekeraars'",
-            "link": "https://open.overheid.nl/details/2572477b-2a24-4818-9b15-b504ca0461f3",
-            "publishedDate": "14/12/2026 15:09",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "[WOO] Antwoorden op Kamervragen over het bericht 'Apothekers voeren campagne tegen inkoopbeleid zorgverzekeraars'",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/2ec34b62-995c-4f48-a1f1-f15e593a61ba",
-                    "publishedDate": "14/12/2026 15:09"
-                }
-            ],
-            "belangrijkheid": 0
         },
         {
             "title": "Cao Jeugdzorg 2026-2027 algemeen verbindend verklaard",
@@ -3750,30 +3763,6 @@
             "feed_label": "FNV zorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
-            "link": "https://open.overheid.nl/details/8ab127a3-faad-4026-9d62-9b8480911db6",
-            "publishedDate": "14/12/2026 10:39",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "[Beslisnota] Beslisnota bij Kamerbrief over advies programma Fundament onder IV en Toezicht IGJ",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/9492ee10-3f6b-4819-88ce-ec2546b2f694",
-                    "publishedDate": "14/12/2026 10:35"
-                },
-                {
-                    "title": "Advies Programma Fundament onder IV en Toezicht",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/8e77b7bd-bd14-41e1-aab4-ce3835d5a931",
-                    "publishedDate": "14/12/2026 10:35"
-                }
-            ],
             "belangrijkheid": 0
         },
         {
