@@ -236,18 +236,11 @@
             "title": "Enschede schrijft ruim \u20ac1 miljoen af, grootste deel door failliete zorginstelling",
             "link": "https://www.faillissementsdossier.nl/nieuws/35503/enschede-schrijft-ruim-1-miljoen-af-grootste-deel-door-failliete-zorginstelling",
             "publishedDate": "16/12/2026 10:36",
-            "source": "faillissementsdossier.nl, twentefm.nl",
+            "source": "faillissementsdossier.nl",
             "category": "Overig",
             "feed_label": "Alert zorginstelling",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
-                    "source": "twentefm.nl",
-                    "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
-                    "publishedDate": "15/12/2026 16:14"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -287,11 +280,18 @@
             "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
             "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
             "publishedDate": "16/12/2026 10:16",
-            "source": "zorgkrant.nl",
+            "source": "hartstichting.nl, zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 2,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+                    "source": "hartstichting.nl",
+                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+                    "publishedDate": "15/12/2026 18:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -509,19 +509,13 @@
             "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 5,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
                     "source": "denderjournaal.be",
                     "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
                     "publishedDate": "15/12/2026 21:34"
-                },
-                {
-                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-                    "source": "denderjournaal.be",
-                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-                    "publishedDate": "15/12/2026 20:24"
                 },
                 {
                     "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
@@ -652,10 +646,10 @@
             "title": "Vanaf 1 januari verandert de jeugdhulp in Oosterhout en dit betekent het voor gezinnen",
             "link": "https://oosterhout.nieuws.nl/gemeente/vanaf-1-januari-verandert-de-jeugdhulp-in-oosterhout-en-dit-betekent-het-voor-gezinnen",
             "publishedDate": "16/12/2026 06:56",
-            "source": "ad.nl, bndestem.nl, breda.nl, drimble.nl, geertruidenberg.nieuws.nl, hetkontakt.nl, omroepbrabant.nl, oosterhout.nieuws.nl, oosterhout.nl",
+            "source": "ad.nl, bndestem.nl, breda.nl, drimble.nl, geertruidenberg.nieuws.nl, hetkontakt.nl, nza.nl, omroepbrabant.nl, oosterhout.nieuws.nl, oosterhout.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 14,
+            "duplicate_count": 17,
             "extra_bronnen": [
                 {
                     "title": "Ga naar:Vanaf 1 januari 2027: jeugdhulp via WIJS! Oosterhout | Breda - Drimble",
@@ -688,6 +682,12 @@
                     "publishedDate": "15/12/2026 14:08"
                 },
                 {
+                    "title": "Vergoedingsstatus blijft achter in ziekenhuizen en wijkverpleging, ggz ligt hoger",
+                    "source": "nza.nl",
+                    "link": "https://www.nza.nl/actueel/nieuws/2026/12/15/vergoedingsstatus-blijft-achter-in-ziekenhuizen-en-wijkverpleging-ggz-ligt-hoger",
+                    "publishedDate": "15/12/2026 19:00"
+                },
+                {
                     "title": "Jeugdhulp in Drimmelen krijgt vanaf januari \u00e9\u00e9n vast aanspreekpunt - Omroep Brabant",
                     "source": "omroepbrabant.nl",
                     "link": "https://www.omroepbrabant.nl/nieuws/6039052/jeugdhulp-in-drimmelen-krijgt-vanaf-januari-een-vast-aanspreekpunt",
@@ -704,12 +704,6 @@
                     "source": "ad.nl",
                     "link": "https://www.ad.nl/drimmelen/wijs-drimmelen-wordt-nieuw-aanspreekpunt-voor-jeugdhulp~a8d9cfe7/",
                     "publishedDate": "15/12/2026 15:28"
-                },
-                {
-                    "title": "Moerdijk stelt nieuwe regels voor jeugdhulp vast - Omroep Brabant",
-                    "source": "omroepbrabant.nl",
-                    "link": "https://www.omroepbrabant.nl/nieuws/6038878/moerdijk-stelt-nieuwe-regels-voor-jeugdhulp-vast",
-                    "publishedDate": "15/12/2026 14:19"
                 },
                 {
                     "title": "Jeugdhulp bij WIJS! Oosterhout | Breda - Drimble",
@@ -770,6 +764,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "Kinderopvang \u2018bijna gratis\u2019 door hervorming van het systeem, maar lage inkomens leveren wel iets in",
+            "link": "https://www.volkskrant.nl/politiek/kinderopvang-bijna-gratis-door-hervorming-van-het-systeem-maar-lage-inkomens-leveren-wel-iets-in~be22e7d7/",
+            "publishedDate": "16/12/2026 05:00",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "Alzheimercaf\u00e9 Altena: Huisarts en diagnose. - Alzheimer Nederland",
@@ -1002,16 +1007,22 @@
             "title": "Update onderhandelingen CAO Gehandicaptenzorg - CNV",
             "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-gehandicaptenzorg/nieuws/update-onderhandelingen-cao-gehandicaptenzorg-2026-12-15/",
             "publishedDate": "15/12/2026 23:36",
-            "source": "cnv.nl",
+            "source": "cnv.nl, nu91.nl",
             "category": "Vakbonden",
             "feed_label": "Alert Gehandicaptenzorg",
-            "duplicate_count": 3,
+            "duplicate_count": 4,
             "extra_bronnen": [
                 {
                     "title": "[CNV] Update onderhandelingen cao Kraamzorg",
                     "source": "cnv.nl",
                     "link": "https://www.cnv.nl/zorg-en-welzijn/zorg/cao-kraamzorg/nieuws/update-onderhandelingen-cao-kraamzorg-2026-12-15/",
                     "publishedDate": "15/12/2026 10:12"
+                },
+                {
+                    "title": "[NU'91] VGN werkt aan nieuw bod cao gehandicaptenzorg",
+                    "source": "nu91.nl",
+                    "link": "https://nu91.nl/nieuws/780-vgn-werkt-aan-nieuw-bod-cao-gehandicaptenzorg",
+                    "publishedDate": "15/12/2026 09:10"
                 }
             ],
             "belangrijkheid": 0
@@ -1111,6 +1122,17 @@
             "source": "twentefm.nl",
             "category": "Overig",
             "feed_label": "Alert huisarts",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+            "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+            "publishedDate": "15/12/2026 20:24",
+            "source": "denderjournaal.be",
+            "category": "Overig",
+            "feed_label": "Alert Ouderenzorg",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1241,17 +1263,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "Vergoedingsstatus blijft achter in ziekenhuizen en wijkverpleging, ggz ligt hoger",
-            "link": "https://www.nza.nl/actueel/nieuws/2026/12/15/vergoedingsstatus-blijft-achter-in-ziekenhuizen-en-wijkverpleging-ggz-ligt-hoger",
-            "publishedDate": "15/12/2026 19:00",
-            "source": "nza.nl",
-            "category": "Toezichthouders/Instituten",
-            "feed_label": "Alert Geestelijke gezondheidszorg",
-            "duplicate_count": 4,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
             "title": "Achter iedere voordeur een verhaal - Medisch Contact",
             "link": "https://www.medischcontact.nl/opinie/blogs-columns/blog/achter-iedere-voordeur-een-verhaal",
             "publishedDate": "15/12/2026 18:54",
@@ -1324,17 +1335,6 @@
             "source": "debunschoter-online.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-            "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-            "publishedDate": "15/12/2026 18:01",
-            "source": "hartstichting.nl",
-            "category": "Overig",
-            "feed_label": "Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1534,6 +1534,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Enschede ziet tonnen aan subsidie in rook opgaan na faillissement zorgpartij, tientallen ...",
+            "link": "https://www.twentefm.nl/artikel/6477745/enschede-ziet-tonnen-aan-subsidie-in-rook-opgaan-na-faillissement-zorgpartij-tientallen-andere-schulden-worden-ook-niet-betaald",
+            "publishedDate": "15/12/2026 16:14",
+            "source": "twentefm.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorginstelling",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Campagne 'Wanneer belt u de huisartsenspoedpost?' gestart - Ede.nieuws.nl",
             "link": "https://ede.nieuws.nl/nieuws/campagne-wanneer-belt-u-de-huisartsenspoedpost-gestart",
             "publishedDate": "15/12/2026 16:05",
@@ -1721,6 +1732,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Moerdijk stelt nieuwe regels voor jeugdhulp vast - Omroep Brabant",
+            "link": "https://www.omroepbrabant.nl/nieuws/6038878/moerdijk-stelt-nieuwe-regels-voor-jeugdhulp-vast",
+            "publishedDate": "15/12/2026 14:19",
+            "source": "omroepbrabant.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "DSW maakt als eerste zorgpremie bekend - VVP online -",
             "link": "https://vvponline.nl/nieuws/dsw-maakt-als-eerste-zorgpremie-bekend/",
             "publishedDate": "15/12/2026 14:14",
@@ -1782,15 +1804,8 @@
             "source": "rd.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert huisarts",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Huisartsen die de verloskunde nog beoefenen, zijn zeldzaam geworden",
-                    "source": "rd.nl",
-                    "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden-1",
-                    "publishedDate": "15/12/2026 13:06"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -1800,6 +1815,17 @@
             "source": "scherpenzeelsekrant.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Huisartsen die de verloskunde nog beoefenen, zijn zeldzaam geworden",
+            "link": "https://www.rd.nl/artikel/huisartsen-die-de-verloskunde-nog-beoefenen-zijn-zeldzaam-geworden-1",
+            "publishedDate": "15/12/2026 13:06",
+            "source": "rd.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Alert huisarts",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -1882,6 +1908,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Thian (25) belandde op zijn zestiende in een gesloten kliniek: \u2018Ik was depressief en wilde weg uit mijn omgeving om weer blij te worden\u2019",
+            "link": "https://www.volkskrant.nl/mensen/thian-25-belandde-op-zijn-zestiende-in-een-gesloten-kliniek-ik-was-depressief-en-wilde-weg-uit-mijn-omgeving-om-weer-blij-te-worden~b4bb8a6d/",
+            "publishedDate": "15/12/2026 11:56",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Stimuleringssubsidie voor opleiden van een VS en/of PA",
             "link": "https://www.lhv.nl/nieuws/stimuleringssubsidie-voor-opleiden-van-een-vs-en-of-pa/",
             "publishedDate": "15/12/2026 11:19",
@@ -1943,17 +1980,6 @@
             "source": "vvponline.nl",
             "category": "Overig",
             "feed_label": "Alert seh",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "[NU'91] VGN werkt aan nieuw bod cao gehandicaptenzorg",
-            "link": "https://nu91.nl/nieuws/780-vgn-werkt-aan-nieuw-bod-cao-gehandicaptenzorg",
-            "publishedDate": "15/12/2026 09:10",
-            "source": "nu91.nl",
-            "category": "Vakbonden",
-            "feed_label": "NU91",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2131,6 +2157,17 @@
             "belangrijkheid": 0
         },
         {
+            "title": "Drummers verlost van 'vloek': zangers van metalbands lopen groter risico op voortijdige dood",
+            "link": "https://www.volkskrant.nl/wetenschap/drummers-verlost-van-vloek-zangers-van-metalbands-lopen-groter-risico-op-voortijdige-dood~b63ac03f/",
+            "publishedDate": "15/12/2026 05:00",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Je zorgverzekering kiezen: 'Denk niet te snel dat overstappen voor\u2026",
             "link": "https://www.patientenfederatie.nl/ervaringen/je-zorgverzekering-kiezen-denk-niet-te-snel-dat-overstappen-voor-jou-niet-kan",
             "publishedDate": "15/12/2026 00:11",
@@ -2243,6 +2280,17 @@
             "source": "rivm.nl",
             "category": "Toezichthouders/Instituten",
             "feed_label": "RIVM Nieuws",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Yvon Jaspers stond in haar documentaire over pesticiden en parkinson tussen twee kampen, maar ziet: \u2018Uiteindelijk willen we hetzelfde\u2019",
+            "link": "https://www.volkskrant.nl/films/yvon-jaspers-stond-in-haar-documentaire-over-pesticiden-en-parkinson-tussen-twee-kampen-maar-ziet-uiteindelijk-willen-we-hetzelfde~b6c5925f/",
+            "publishedDate": "14/12/2026 05:00",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -2409,6 +2457,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 1
+        },
+        {
+            "title": "Nieuwe Utrechtse ambassadeur voor mensenrechten: \u2018Het gaat om betaalbare woningen, toegang tot zorg en jezelf kunnen zijn\u2019",
+            "link": "https://www.volkskrant.nl/binnenland/nieuwe-utrechtse-ambassadeur-voor-mensenrechten-het-gaat-om-betaalbare-woningen-toegang-tot-zorg-en-jezelf-kunnen-zijn~b3a24219/",
+            "publishedDate": "10/12/2026 14:48",
+            "source": "volkskrant.nl",
+            "category": "Landelijke Media",
+            "feed_label": "Volkskrant",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
         },
         {
             "title": "Zorgkantoren nemen meer regie en onderbouwen hun zorgplicht beter",
