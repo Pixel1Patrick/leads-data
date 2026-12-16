@@ -1,9 +1,30 @@
 {
-  "bijgewerkt_op": "16-12-2026 14:32",
+  "bijgewerkt_op": "16-12-2026 16:08",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
   "aantal_kleine_punten": 3,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/bergman-clinics-wil-eigen-complicaties-die-ontstaan-na-kantoortijd-zelf-oplossen/",
+      "title": "Bergman Clinics wil eigen complicaties die ontstaan na kantoortijd zelf oplossen",
+      "author": "Suzanne Bremmers",
+      "pub_datum": "16-12-2026 16:00",
+      "pub_ts": 1797433209,
+      "woorden": 317,
+      "oordeel": "Kleine punten",
+      "samenvatting": "Het artikel is helder en correct geschreven, maar bevat een kleine stijlonvolkomenheid in de derde alinea ('komt nogal wat bij kijken').",
+      "bevindingen": [
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Bij de uitbreiding van de 24-uurszorg in Naarden komt nogal wat bij kijken, blijkt uit het verslag.",
+          "uitleg": "Het woord 'nogal' is wat informeel voor een journalistiek vakblad als Skipr en het ontbrekend voornaamwoord in 'komt er nogal wat bij kijken' maakt de zin wat slordig.",
+          "suggestie": "Bij de uitbreiding van de 24-uurszorg in Naarden komt het nodige kijken, blijkt uit het verslag."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-16T15:07:59.575977+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/wachttijd-gynaecologie-bijna-verdubbeld-in-vier-jaar/",
       "title": "Wachttijd gynaecologie bijna verdubbeld in vier jaar",
@@ -172,41 +193,6 @@
       ],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-15T17:36:50.652314+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/igj-legt-boete-op-aan-excellent-care-clinics-international-voor-medicijnreclame/",
-      "title": "IGJ legt boete op aan Excellent Care Clinics International voor medicijnreclame",
-      "author": "Wouter van den Elsen",
-      "pub_datum": "15-12-2026 16:06",
-      "pub_ts": 1797347165,
-      "woorden": 165,
-      "oordeel": "Kleine punten",
-      "samenvatting": "Het artikel is helder en correct geschreven, maar bevat een enkele kleine stijl- en spelfout (samenstelling en hoofdlettergebruik wetgeving).",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Laag",
-          "citaat": "Geneesmiddelenwet",
-          "uitleg": "Wetnamen schrijf je in het Nederlands met een hoofdletter.",
-          "suggestie": "Geneesmiddelenwet"
-        },
-        {
-          "type": "Taal & spelling",
-          "ernst": "Laag",
-          "citaat": "email",
-          "uitleg": "Volgens de officiële spelling is het e-mail (met een koppelteken).",
-          "suggestie": "e-mail"
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Laag",
-          "citaat": "lidocaïne spuiten",
-          "uitleg": "Dit is een samenstelling en moet aan elkaar worden geschreven om leesverwarring te voorkomen.",
-          "suggestie": "lidocaïnespuiten"
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-15T18:08:44.481102+00:00"
     }
   ]
 }
