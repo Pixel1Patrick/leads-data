@@ -1,6 +1,28 @@
 {
     "artikelen": [
         {
+            "title": "ACM komt vandaag met antwoord op de vraag of boodschappen in Nederland echt duurder ...",
+            "link": "https://www.ed.nl/economie/acm-komt-vandaag-met-antwoord-op-de-vraag-of-boodschappen-in-nederland-echt-duurder-zijn-dan-in-het-buitenland~a6695dda/",
+            "publishedDate": "16/12/2026 07:09",
+            "source": "ed.nl",
+            "category": "Regionale Media",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Steeds meer klikfraude: wat betekent dit voor jou? - Plusonline - Plus Magazine",
+            "link": "https://www.plusonline.nl/veilig-online/steeds-meer-klikfraude-wat-betekent-dit-voor-jou/",
+            "publishedDate": "16/12/2026 07:02",
+            "source": "plusonline.nl",
+            "category": "Overig",
+            "feed_label": "Alert zorgverzekeraar",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
             "title": "Bij brand Leeuwarden 4 mensen naar ziekenhuis en 30 ge\u00ebvacueerd",
             "link": "https://www.rd.nl/artikel/bij-brand-leeuwarden-4-mensen-naar-ziekenhuis-en-30-geevacueerd",
             "publishedDate": "16/12/2026 06:59",
@@ -55,11 +77,18 @@
             "title": "Video: Bestelbus belandt in het water, slachtoffer naar ziekenhuis - 112 Nederland",
             "link": "https://112nederland.nl/video/bestelbus-belandt-in-het-water-slachtoffer-naar-ziekenhuis/",
             "publishedDate": "16/12/2026 04:28",
-            "source": "112nederland.nl",
+            "source": "112nederland.nl, src.fm",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Bestelbus te water in Culemborg, \u00e9\u00e9n persoon naar het ziekenhuis - SRC FM",
+                    "source": "src.fm",
+                    "link": "https://www.src.fm/regionieuws/63236/bestelbus-te-water-in-culemborg-een-persoon-naar-het-ziekenhuis",
+                    "publishedDate": "15/12/2026 21:22"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -388,18 +417,11 @@
             "title": "Bewoonster naar ziekenhuis na woningbrand in Tiel | Regio | De Gelderlander.nl",
             "link": "https://www.gelderlander.nl/tiel/bewoonster-naar-ziekenhuis-na-woningbrand-in-tiel~afdeeb2c/",
             "publishedDate": "15/12/2026 22:02",
-            "source": "gelderlander.nl, src.fm",
+            "source": "gelderlander.nl",
             "category": "Regionale Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 2,
-            "extra_bronnen": [
-                {
-                    "title": "Bestelbus te water in Culemborg, \u00e9\u00e9n persoon naar het ziekenhuis - SRC FM",
-                    "source": "src.fm",
-                    "link": "https://www.src.fm/regionieuws/63236/bestelbus-te-water-in-culemborg-een-persoon-naar-het-ziekenhuis",
-                    "publishedDate": "15/12/2026 21:22"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -428,24 +450,11 @@
             "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
             "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
             "publishedDate": "15/12/2026 21:34",
-            "source": "denderjournaal.be, nieuwsblad.be",
+            "source": "denderjournaal.be",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:24"
-                },
-                {
-                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:08"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -496,11 +505,18 @@
             "title": "Groen licht van de Belgische Mededingingsautoriteit voor de Academische Ziekenhuizen Brussel",
             "link": "https://www.his-izz.be/nl/nieuws/groen-licht-van-de-belgische-mededingingsautoriteit-voor-de-academische-ziekenhuizen-brussel",
             "publishedDate": "15/12/2026 20:50",
-            "source": "his-izz.be",
+            "source": "bma-abc.be, his-izz.be",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "PERSBERICHT - Belgische Mededingingsautoriteit",
+                    "source": "bma-abc.be",
+                    "link": "https://www.bma-abc.be/sites/default/files/content/download/files/20261215_Persbericht_47_BMA.pdf",
+                    "publishedDate": "15/12/2026 18:27"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -750,14 +766,21 @@
             "belangrijkheid": 0
         },
         {
-            "title": "PERSBERICHT - Belgische Mededingingsautoriteit",
-            "link": "https://www.bma-abc.be/sites/default/files/content/download/files/20261215_Persbericht_47_BMA.pdf",
-            "publishedDate": "15/12/2026 18:27",
-            "source": "bma-abc.be",
+            "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+            "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
+            "publishedDate": "15/12/2026 18:24",
+            "source": "nieuwsblad.be",
             "category": "Overig",
-            "feed_label": "Alert Ziekenhuizen",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "feed_label": "Alert Ouderenzorg",
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -1669,26 +1692,21 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 2,
+            "duplicate_count": 3,
             "extra_bronnen": [
                 {
                     "title": "Kamerbrief over aanbieding kaderwetevaluatie Zorginstituut Nederland 2020-2025",
                     "source": "open.overheid.nl",
                     "link": "https://open.overheid.nl/details/200fc5e3-b254-4e6b-8ec4-340a3c9cf237",
                     "publishedDate": "15/12/2026 12:15"
+                },
+                {
+                    "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
+                    "publishedDate": "15/12/2026 12:15"
                 }
             ],
-            "belangrijkheid": 0
-        },
-        {
-            "title": "Kaderwetevaluatie Zorginstituut Nederland 2020-2025",
-            "link": "https://open.overheid.nl/details/e18ce1d7-439f-45d4-ab8e-6f2fdc55f106",
-            "publishedDate": "15/12/2026 12:15",
-            "source": "open.overheid.nl",
-            "category": "VWS",
-            "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2379,8 +2397,15 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 2,
+            "extra_bronnen": [
+                {
+                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
+                    "source": "open.overheid.nl",
+                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
+                    "publishedDate": "14/12/2026 17:33"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -2423,21 +2448,8 @@
             "source": "open.overheid.nl",
             "category": "VWS",
             "feed_label": "VWS Open Overheid",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "Onderzoeksrapport Be\u00efnvloedingsfactoren Datakwaliteit Zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/a97b7d68-47f3-4465-81bd-efa2fe44641a",
-                    "publishedDate": "14/12/2026 17:33"
-                },
-                {
-                    "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
-                    "source": "open.overheid.nl",
-                    "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
-                    "publishedDate": "14/12/2026 17:32"
-                }
-            ],
+            "duplicate_count": 1,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -2476,6 +2488,17 @@
         {
             "title": "Kunstmatige oplossingen de ethiek van ai voor gezondheid en zorg",
             "link": "https://open.overheid.nl/details/1d4a257a-3e69-4ec7-8a83-0a4bc2ecbf47",
+            "publishedDate": "14/12/2026 17:32",
+            "source": "open.overheid.nl",
+            "category": "VWS",
+            "feed_label": "VWS Open Overheid",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Beleidsadviesrapport Be\u00efnvloeding Datakwaliteit Zorg",
+            "link": "https://open.overheid.nl/details/ae48c812-04aa-46f8-bc78-5e908e48384e",
             "publishedDate": "14/12/2026 17:32",
             "source": "open.overheid.nl",
             "category": "VWS",
