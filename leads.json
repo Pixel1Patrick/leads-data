@@ -4,11 +4,24 @@
             "title": "Vijf doden na eten van besmet nijlpaardenvlees, onder wie twaalfjarig meisje - NU",
             "link": "https://www.nu.nl/buitenland/6420035/vijf-doden-na-eten-van-besmet-nijlpaardenvlees-onder-wie-twaalfjarig-meisje.html",
             "publishedDate": "16/12/2026 12:09",
-            "source": "nu.nl",
+            "source": "nos.nl, nu.nl",
             "category": "Landelijke Media",
             "feed_label": "Alert Ziekenhuis",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 3,
+            "extra_bronnen": [
+                {
+                    "title": "Vijf doden na eten van besmet nijlpaardenvlees, onder wie 12-jarig meisje",
+                    "source": "nu.nl",
+                    "link": "https://www.nu.nl/buitenland/6420035/vijf-doden-na-eten-van-besmet-nijlpaardenvlees-onder-wie-12-jarig-meisje.html",
+                    "publishedDate": "16/12/2026 11:42"
+                },
+                {
+                    "title": "Vijf mensen in Kenia overleden na eten besmet nijlpaardenvlees",
+                    "source": "nos.nl",
+                    "link": "https://nos.nl/l/2644139",
+                    "publishedDate": "16/12/2026 11:01"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -43,6 +56,17 @@
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
+        },
+        {
+            "title": "GGD-systeem voor soa-testen op veel locaties sinds vrijdag offline na mogelijke hack",
+            "link": "https://nos.nl/l/2644149",
+            "publishedDate": "16/12/2026 11:42",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "NOS",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 1
         },
         {
             "title": "[CNV] Start onderhandelingen nieuwe cao Huisartsenzorg",
@@ -234,18 +258,11 @@
             "title": "Voor toponderzoek hart- en vaatzieken 3,9 miljoen euro aan Dekkerbeurzen toegekend",
             "link": "https://www.zorgkrant.nl/wetenschap-en-onderwijs/21792-voor-toponderzoek-hart-en-vaatzieken-3-9-miljoen-euro-aan-dekkerbeurzen-toegekend",
             "publishedDate": "16/12/2026 10:16",
-            "source": "hartstichting.nl, zorgkrant.nl",
+            "source": "zorgkrant.nl",
             "category": "Overig",
             "feed_label": "Alert umc",
-            "duplicate_count": 3,
-            "extra_bronnen": [
-                {
-                    "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
-                    "source": "hartstichting.nl",
-                    "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
-                    "publishedDate": "15/12/2026 18:01"
-                }
-            ],
+            "duplicate_count": 2,
+            "extra_bronnen": [],
             "belangrijkheid": 0
         },
         {
@@ -456,11 +473,36 @@
             "title": "Zottegem selecteert vzw De Bron als kandidaat voor samenwerking rond woonzorgcentrum Egmont",
             "link": "https://radiomig.be/streeknieuws/zottegem-selecteert-vzw-de-bron-als-kandidaat-voor-samenwerking-rond-woonzorgcentrum-egmont/",
             "publishedDate": "16/12/2026 08:00",
-            "source": "radiomig.be",
+            "source": "denderjournaal.be, nieuwsblad.be, radiomig.be",
             "category": "Overig",
             "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 1,
-            "extra_bronnen": [],
+            "duplicate_count": 5,
+            "extra_bronnen": [
+                {
+                    "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
+                    "publishedDate": "15/12/2026 21:34"
+                },
+                {
+                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
+                    "source": "denderjournaal.be",
+                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
+                    "publishedDate": "15/12/2026 20:24"
+                },
+                {
+                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:24"
+                },
+                {
+                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
+                    "source": "nieuwsblad.be",
+                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
+                    "publishedDate": "15/12/2026 18:08"
+                }
+            ],
             "belangrijkheid": 0
         },
         {
@@ -492,6 +534,17 @@
             "source": "nl.linkedin.com",
             "category": "Overig",
             "feed_label": "Alert Ziekenhuizen",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "Na jaren discussie gaat plan voor 'bijna gratis kinderopvang' naar de Tweede Kamer",
+            "link": "https://nos.nl/l/2644112",
+            "publishedDate": "16/12/2026 07:22",
+            "source": "nos.nl",
+            "category": "Landelijke Media",
+            "feed_label": "NOS",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
@@ -951,36 +1004,6 @@
             "belangrijkheid": 0
         },
         {
-            "title": "De Bron en woonzorgcentrum Egmont starten in 2027 gesprekken over mogelijke samenwerking.",
-            "link": "https://denderjournaal.be/de-bron-en-woonzorgcentrum-egmont-starten-in-2027-gesprekken-over-mogelijke-samenwerking/",
-            "publishedDate": "15/12/2026 21:34",
-            "source": "denderjournaal.be, nieuwsblad.be",
-            "category": "Overig",
-            "feed_label": "Alert Ouderenzorg",
-            "duplicate_count": 4,
-            "extra_bronnen": [
-                {
-                    "title": "Vooruit trekt aan de alarmbel over hogere verblijfskosten in WZC Egmont: \u201cOuderenzorg ...",
-                    "source": "denderjournaal.be",
-                    "link": "https://denderjournaal.be/vooruit-trekt-aan-de-alarmbel-over-hogere-verblijfskosten-in-wzc-egmont-ouderenzorg-mag-geen-luxeproduct-worden/",
-                    "publishedDate": "15/12/2026 20:24"
-                },
-                {
-                    "title": "De Bron mogelijk partner voor woonzorgcentrum Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/de-bron-mogelijk-partner-voor-woonzorgcentrum-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:24"
-                },
-                {
-                    "title": "Vzw De Bron mogelijk partner voor wzc Egmont: \u201cWe nemen de tijd\u201d - Nieuwsblad",
-                    "source": "nieuwsblad.be",
-                    "link": "https://www.nieuwsblad.be/regio/oost-vlaanderen/vlaamse-ardennen/zottegem/vzw-de-bron-mogelijk-partner-voor-wzc-egmont-we-nemen-de-tijd/166204329.html",
-                    "publishedDate": "15/12/2026 18:08"
-                }
-            ],
-            "belangrijkheid": 0
-        },
-        {
             "title": "'Hoodie-terreur' in Assen: etterende wonden vragen om krachtig medicijn - DVHN",
             "link": "https://www.dvhn.nl/weekbladen-drenthe/asser-courant/hoodie-terreur-in-assen-etterende-wonden-vragen-om-krachtig-medicijn/166181008.html",
             "publishedDate": "15/12/2026 21:30",
@@ -1244,6 +1267,17 @@
             "source": "debunschoter-online.nl",
             "category": "Overig",
             "feed_label": "Alert Jeugdhulp",
+            "duplicate_count": 1,
+            "extra_bronnen": [],
+            "belangrijkheid": 0
+        },
+        {
+            "title": "3,9 miljoen euro voor toponderzoek hart- en vaatziekten toegekend | Hartstichting",
+            "link": "https://www.hartstichting.nl/nieuws/39-miljoen-euro-voor-toponderzoek-hart-en-vaatziekten-toegekend",
+            "publishedDate": "15/12/2026 18:01",
+            "source": "hartstichting.nl",
+            "category": "Overig",
+            "feed_label": "Alert umc",
             "duplicate_count": 1,
             "extra_bronnen": [],
             "belangrijkheid": 0
