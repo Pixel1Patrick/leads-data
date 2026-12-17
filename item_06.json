@@ -1,9 +1,44 @@
 {
-  "bijgewerkt_op": "16-12-2026 21:27",
+  "bijgewerkt_op": "17-12-2026 09:38",
   "aantal_artikelen": 10,
   "aantal_actie_nodig": 1,
   "aantal_kleine_punten": 2,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/318748/",
+      "title": "Amsterdam UMC waarschuwt: mogelijk geen zorgcontract met Zilveren Kruis",
+      "author": "Wilbert Zuil",
+      "pub_datum": "17-12-2026 09:03",
+      "pub_ts": 1797494580,
+      "woorden": 354,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat relevante nieuwsfeiten en een heldere opbouw, maar heeft een aantal grammaticaal onjuiste constructies en ontbrekende zinsdelen in een citaat die gecorrigeerd moeten worden.",
+      "bevindingen": [
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "dus begrijpen niet goed waarom het ziekenhuis op deze manier patiënten informeert. Op dit moment.",
+          "uitleg": "In de geciteerde zin ontbreekt het onderwerp ('we') en 'Op dit moment.' staat als een losse, afgekapte zinsfragment in de tekst.",
+          "suggestie": "“We hebben elkaar ook nodig, dus we begrijpen niet goed waarom het ziekenhuis op dit moment op deze manier patiënten informeert.”"
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "Ook behandelingen die in 2026 zijn gestart krijgen de zorg in 2027 vergoed",
+          "uitleg": "Kromme zinsbouw: 'behandelingen' kunnen zelf geen zorg vergoed krijgen (dat krijgen patiënten of de zorg wordt vergoed).",
+          "suggestie": "Ook bij behandelingen die in 2026 zijn gestart, wordt de zorg in 2027 vergoed"
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "Dat meldt het ziekenhuis. Het ziekenhuis waarschuwt",
+          "uitleg": "Storende herhaling van 'het ziekenhuis' in opeenvolgende korte zinnen.",
+          "suggestie": "Dat meldt de instelling, die waarschuwt dat dit gevolgen kan hebben voor de vergoeding van de zorg."
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash",
+      "gecheckt_op": "2026-12-17T08:38:04.393714+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/rivm-griepgolf-in-nederland-eerder-begonnen-dan-in-vorige-jaren/",
       "title": "RIVM: griepgolf in Nederland, eerder begonnen dan in vorige jaren",
@@ -136,34 +171,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-16T12:59:53.268267+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/astrazeneca-wil-meedoen-aan-markt-afslankmedicijnen/",
-      "title": "AstraZeneca wil meedoen aan markt afslankmedicijnen",
-      "author": "Suzanne Bremmers",
-      "pub_datum": "16-12-2026 11:52",
-      "pub_ts": 1797418363,
-      "woorden": 101,
-      "oordeel": "Actie nodig",
-      "samenvatting": "Het artikel bevat een storende typefout in de achternaam van een geciteerde functionaris en een stijlfout met betrekking tot het voornaamwoord 'Ze'.",
-      "bevindingen": [
-        {
-          "type": "Taal & spelling",
-          "ernst": "Hoog",
-          "citaat": "Marc Dunoyeri",
-          "uitleg": "De achternaam van de Chief Strategy Officer is Marc Dunoyer (zonder 'i' aan het einde).",
-          "suggestie": "Marc Dunoyer"
-        },
-        {
-          "type": "Stijl",
-          "ernst": "Middel",
-          "citaat": "Ze betalen daarvoor 10,4 miljard euro.",
-          "uitleg": "Het voornaamwoord 'Ze' verwijst naar het enkelvoudige 'Farmaceut AstraZeneca'. Dat kan beter 'Het bedrijf' of 'AstraZeneca' zijn.",
-          "suggestie": "AstraZeneca betaalt daarvoor 10,4 miljard euro."
-        }
-      ],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-16T11:10:00.882746+00:00"
     }
   ]
 }
