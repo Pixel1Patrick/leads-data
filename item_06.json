@@ -1,9 +1,51 @@
 {
-  "bijgewerkt_op": "17-12-2026 09:56",
+  "bijgewerkt_op": "17-12-2026 10:12",
   "aantal_artikelen": 10,
-  "aantal_actie_nodig": 1,
+  "aantal_actie_nodig": 2,
   "aantal_kleine_punten": 2,
   "artikelen": [
+    {
+      "link": "https://www.skipr.nl/nieuws/akkoord-bereikt-dit-staat-er-in-het-aanvullende-hlo/",
+      "title": "Voorlopig akkoord bereikt: dit staat er in het Aanvullend HLO",
+      "author": "Laura van Elst",
+      "pub_datum": "17-12-2026 10:00",
+      "pub_ts": 1797498000,
+      "woorden": 550,
+      "oordeel": "Actie nodig",
+      "samenvatting": "Het artikel bevat enkele storende grammaticale en stijlfouten, waaronder een fout in de congruentie bij de opsomming van organisaties en een verwijzing naar een concurrent in de broodtekst.",
+      "bevindingen": [
+        {
+          "type": "Inhoud",
+          "ernst": "Hoog",
+          "citaat": "Ontdek op Zorgvisie meer over de afspraken en de reacties: Extra investeringen, maar ook zorgen: dit staat er in het voorlopige Aanvullend HLO",
+          "uitleg": "Het is redactioneel ongebruikelijk en niet netjes om in een Skipr-artikel direct te verwijzen naar een concurrent (Zorgvisie) in de opening van de tekst.",
+          "suggestie": "Verwijder deze zin uit de broodtekst."
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Hoog",
+          "citaat": "de druk op het zorgpersoneel moet verminderen.",
+          "uitleg": "Het onderwerp is meervoud ('de bestaande en aanvullende HLO-afspraken... de zorgkosten beheersbaar moeten houden, moeten aansluiten... en de druk... moet verminderen'), of beter gezegd: de laatste clausule mist de juiste grammaticale aansluiting. 'De druk' is enkelvoud, maar het werkwoord 'moet' hoort bij de reeks die in het meervoud staat (of herschreven te worden naar 'moeten verminderen'). Beter is: 'en de druk op het zorgpersoneel moeten verminderen' of 'en dat de druk op het zorgpersoneel vermindert'.",
+          "suggestie": "en de druk op het zorgpersoneel moet verminderen -> en de druk op het zorgpersoneel vermindert"
+        },
+        {
+          "type": "Taal & spelling",
+          "ernst": "Middel",
+          "citaat": "De aanvullende afspraken zijn op vastgesteld door",
+          "uitleg": "Er staat een overtollig woord ('op').",
+          "suggestie": "De aanvullende afspraken zijn op vastgesteld door -> De aanvullende afspraken zijn vastgesteld door"
+        },
+        {
+          "type": "Stijl",
+          "ernst": "Laag",
+          "citaat": "de Nederlandse Zorg autoriteit (NZA)",
+          "uitleg": "'Zorgautoriteit' is één woord en de afkorting is NZa met een kleine letter a.",
+          "suggestie": "Nederlandse Zorg autoriteit (NZA) -> Nederlandse Zorgautoriteit (NZa)"
+        }
+      ],
+      "model": "Gemini/gemini-3.5-flash-lite",
+      "gecheckt_op": "2026-12-17T09:11:25.330310+00:00"
+    },
     {
       "link": "https://www.skipr.nl/nieuws/318748/",
       "title": "Amsterdam UMC waarschuwt: mogelijk geen zorgcontract met Zilveren Kruis",
@@ -151,19 +193,6 @@
       "bevindingen": [],
       "model": "Gemini/gemini-3.5-flash-lite",
       "gecheckt_op": "2026-12-16T12:25:58.066858+00:00"
-    },
-    {
-      "link": "https://www.skipr.nl/nieuws/canoy-verlaat-acm/",
-      "title": "Canoy verlaat ACM",
-      "author": "Suzanne Bremmers",
-      "pub_datum": "16-12-2026 12:08",
-      "pub_ts": 1797419322,
-      "woorden": 74,
-      "oordeel": "Goed",
-      "samenvatting": "Het artikel is helder, foutloos en consistent geschreven volgens de journalistieke standaarden van Skipr.",
-      "bevindingen": [],
-      "model": "Gemini/gemini-3.5-flash-lite",
-      "gecheckt_op": "2026-12-16T12:59:53.268267+00:00"
     }
   ]
 }
